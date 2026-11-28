@@ -133,9 +133,11 @@ jobs:
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
             cd "$GW"
             make defconfig
-            echo "===== KERNEL OLDCONFIG (handle new 6.6.163 symbols) ====="
-            make kernel_oldconfig
-            echo "===== KERNEL OLDCONFIG DONE ====="
+            echo "===== KERNEL OLDCONFIG (yes-pipe for NEW symbols) ====="
+            yes '' | make kernel_oldconfig
+            echo "===== PREPARE KERNEL (checkpoint) ====="
+            make target/linux/prepare
+            echo "===== PREPARE OK ====="
             make download -j$(nproc)
             make -j$(nproc) || make -j1 V=s
             echo "===== BUILD OK ====="
