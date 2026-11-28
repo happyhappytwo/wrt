@@ -1,0 +1,142 @@
+===== CLONE OUR TREE =====
+Cloning into '/home/runner/work/wrt/wrt/OpenWrt'...
+===== PREPARE KERNEL 6.6.163 =====
+===== REPLACE 3 PATCH DIRS WITH OFFICIAL 24.10 =====
+backport-6.6: official=407 our=218 our-only=27
+hack-6.6: official=51 our=51 our-only=1
+pending-6.6: official=150 our=140 our-only=18
+===== DRY-RUN ALL PATCH DIRS =====
+FAIL backport-6.6/612-v6.9-net-get-stats64-if-device-if-driver-is-configured.patch
+Hunk #1 FAILED at 10797.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/702-01-v6.7-net-phy-aquantia-move-to-separate-directory.patch
+Hunk #1 FAILED at 35.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/713-v6.9-01-net-phy-move-at803x-PHY-driver-to-dedicated-director.patch
+Hunk #1 FAILED at 36.
+Hunk #2 FAILED at 82.
+FAIL backport-6.6/751-01-STABLE-net-ethernet-mediatek-split-tx-and-rx-fields-in-mtk_.patch
+Hunk #29 FAILED at 3216.
+1 out of 41 hunks FAILED
+FAIL backport-6.6/751-01-v6.8-net-ethernet-mediatek-split-tx-and-rx-fields-in-mtk_.patch
+Hunk #29 FAILED at 3236.
+1 out of 41 hunks FAILED
+FAIL backport-6.6/751-02-STABLE-net-ethernet-mediatek-use-QDMA-instead-of-ADMAv2-on-.patch
+Hunk #7 FAILED at 5167.
+Hunk #8 FAILED at 5193.
+FAIL backport-6.6/751-02-v6.8-net-ethernet-mediatek-use-QDMA-instead-of-ADMAv2-on-.patch
+Hunk #7 FAILED at 5244.
+Hunk #8 FAILED at 5270.
+FAIL backport-6.6/752-03-v6.7-net-ethernet-mtk_eth_soc-rely-on-mtk_pse_port-defini.patch
+FAIL backport-6.6/752-04-v6.6-net-ethernet-mtk_wed-check-update_wo_rx_stats-in-mtk.patch
+FAIL backport-6.6/752-24-v6.8-net-ethernet-mtk_wed-add-support-for-devices-with-mo.patch
+Hunk #1 FAILED at 1158.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/752-25-v6.10-net-ethernet-mtk_eth_soc-handle-dma-buffer-size-soc-.patch
+Hunk #2 FAILED at 1142.
+Hunk #9 FAILED at 5126.
+FAIL backport-6.6/752-26-v6.10-net-ethernet-mtk_eth_soc-ppe-add-support-for-multipl.patch
+Hunk #18 FAILED at 5351.
+1 out of 18 hunks FAILED
+FAIL backport-6.6/752-27-v6.10-net-ethernet-mtk_eth_soc-ppe-prevent-ppe-update-for-.patch
+Hunk #1 FAILED at 270.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/752-28-v6.10-net-ethernet-mediatek-Allow-gaps-in-MAC-allocation.patch
+Hunk #1 FAILED at 3425.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/770-v6.7-net-introduce-napi_is_scheduled-helper.patch
+FAIL backport-6.6/780-05-v6.8-r8169-add-support-for-LED-s-on-RTL8168-RTL8101.patch
+Hunk #1 FAILED at 7.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/780-06-v6.8-r8169-fix-building-with-CONFIG_LEDS_CLASS-m.patch
+Hunk #1 FAILED at 5417.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/780-08-v6.9-r8169-add-support-for-RTL8126A.patch
+FAIL backport-6.6/780-09-v6.9-r8169-improve-checking-for-valid-LED-modes.patch
+FAIL backport-6.6/780-11-v6.9-r8169-add-LED-support-for-RTL8125-RTL8126.patch
+Hunk #1 FAILED at 85.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/780-15-v6.9-r8169-add-MODULE_FIRMWARE-entry-for-RTL8126A.patch
+FAIL backport-6.6/780-16-v6.9-r8169-fix-LED-related-deadlock-on-module-removal.patch
+FAIL backport-6.6/780-17-v6.9-r8169-add-missing-conditional-compiling-for-call-to-.patch
+FAIL backport-6.6/780-18-v6.10-r8169-add-support-for-RTL8168M.patch
+FAIL backport-6.6/780-25-v6.13-r8169-remove-original-workaround-for-RTL8125-broken-.patch
+FAIL backport-6.6/785-06-v7.0-net-sfp-add-quirks-for-Hisense-and-HSGQ-GPON-ONT-SFP.patch
+FAIL backport-6.6/787-v7.3-net-usb-qmi_wwan-add-Quectel-EG120K-EA.patch
+FAIL backport-6.6/790-41-v6.10-net-dsa-mt7530-rename-mt753x_bpdu_port_fw-enum-to-mt.patch
+Hunk #1 FAILED at 1107.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/798-v6.10-net-phy-air_en8811h-Add-the-Airoha-EN8811H-PHY-drive.patch
+which already exists!  Skipping patch.
+FAIL backport-6.6/799-v6.10-net-phy-air_en8811h-fix-some-error-codes.patch
+FAIL backport-6.6/801-v6.11-gpio-mmio-do-not-calculate-bgpio_bits-via-ngpios.patch
+FAIL backport-6.6/818-v6.8-of-device-Export-of_device_make_bus_id.patch
+FAIL backport-6.6/819-v6.8-0001-nvmem-Move-of_nvmem_layout_get_container-in-another-.patch
+Hunk #1 FAILED at 838.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/819-v6.8-0002-nvmem-Create-a-header-for-internal-sharing.patch
+which already exists!  Skipping patch.
+FAIL backport-6.6/819-v6.8-0003-nvmem-Simplify-the-add_cells-hook.patch
+Hunk #1 FAILED at 816.
+1 out of 1 hunk FAILED
+FAIL backport-6.6/819-v6.8-0004-nvmem-Move-and-rename-fixup_cell_info.patch
+Hunk #1 FAILED at 583.
+Hunk #2 FAILED at 619.
+FAIL backport-6.6/819-v6.8-0005-nvmem-core-Rework-layouts-to-become-regular-devices.patch
+which already exists!  Skipping patch.
+FAIL backport-6.6/819-v6.8-0010-nvmem-core-add-nvmem_dev_size-helper.patch
+FAIL backport-6.6/819-v6.8-0011-nvmem-u-boot-env-use-nvmem_add_one_cell-nvmem-subsys.patch
+FAIL backport-6.6/819-v6.8-0012-nvmem-u-boot-env-use-nvmem-device-helpers.patch
+Hunk #1 FAILED at 127.
+Hunk #2 FAILED at 169.
+FAIL backport-6.6/819-v6.8-0013-nvmem-u-boot-env-improve-coding-style.patch
+Hunk #1 FAILED at 132.
+Hunk #2 FAILED at 143.
+FAIL backport-6.6/900-v6.11-net-free_netdev-exit-earlier-if-dummy.patch
+FAIL hack-6.6/750-net-pcs-mtk-lynxi-workaround-2500BaseX-no-an.patch
+Hunk #1 FAILED at 114.
+1 out of 3 hunks FAILED
+FAIL pending-6.6/360-selftests-bpf-portability-of-unprivileged-tests.patch
+FAIL pending-6.6/620-net_sched-codel-do-not-defer-queue-length-update.patch
+Hunk #1 FAILED at 95.
+1 out of 1 hunk FAILED
+FAIL pending-6.6/704-netfilter-nf_tables-fix-bidirectional-offload-regres.patch
+FAIL pending-6.6/710-bridge-add-knob-for-filtering-rx-tx-BPDU-pack.patch
+Hunk #1 FAILED at 61.
+1 out of 1 hunk FAILED
+FAIL pending-6.6/721-net-phy-realtek-rtl8221-allow-to-configure-SERDES-mo.patch
+can't find file to patch at input line 26
+FAIL pending-6.6/722-net-phy-realtek-support-switching-between-SGMII-and-.patch
+can't find file to patch at input line 19
+FAIL pending-6.6/724-net-phy-realtek-use-genphy_soft_reset-for-2.5G-PHYs.patch
+can't find file to patch at input line 18
+FAIL pending-6.6/725-net-phy-realtek-disable-SGMII-in-band-AN-for-2-5G-PHYs.patch
+can't find file to patch at input line 22
+FAIL pending-6.6/726-net-phy-realtek-make-sure-paged-read-is-protected-by.patch
+can't find file to patch at input line 21
+FAIL pending-6.6/727-net-phy-realtek-use-inline-functions-for-10GbE-adver.patch
+can't find file to patch at input line 17
+FAIL pending-6.6/728-net-phy-realtek-check-validity-of-10GbE-link-partner.patch
+can't find file to patch at input line 18
+FAIL pending-6.6/729-net-phy-realtek-introduce-rtl822x_probe.patch
+can't find file to patch at input line 16
+FAIL pending-6.6/730-net-phy-realtek-detect-early-version-of-RTL8221B.patch
+can't find file to patch at input line 16
+FAIL pending-6.6/734-net-ethernet-mediatek-Allow-gaps-in-MAC-allocation.patch
+Hunk #1 FAILED at 3431.
+1 out of 1 hunk FAILED
+FAIL pending-6.6/735-net-ethernet-mtk_eth_soc-fix-memory-corruption-durin.patch
+Hunk #1 FAILED at 1172.
+1 out of 1 hunk FAILED
+FAIL pending-6.6/738-01-net-ethernet-mtk_eth_soc-reduce-rx-ring-size-for-older.patch
+Hunk #1 FAILED at 5448.
+Hunk #2 FAILED at 5476.
+FAIL pending-6.6/741-net-phy-realtek-support-interrupt-of-RTL8221B.patch
+can't find file to patch at input line 15
+FAIL pending-6.6/742-net-phy-air_en8811h-reset-netdev-rules-when-LED-is-s.patch
+FAIL pending-6.6/802-nvmem-u-boot-env-align-endianness-of-crc32-values.patch
+Hunk #1 FAILED at 181.
+1 out of 1 hunk FAILED
+FAIL pending-6.6/980-tools-thermal-tmon-Fix-compilation-warning-for-wrong.patch
+TOTAL_FAILED=63
+===== DIAG DONE =====
