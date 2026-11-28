@@ -14,33 +14,6 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
-    - name: Free Disk Space
-      uses: endersonmenezes/free-disk-space@main
-      with:
-        remove_android: true
-        remove_dotnet: true
-        remove_haskell: true
-        remove_tool_cache: true
-        remove_swap: true
-        remove_packages: "android* azure* clang* dotnet* firefox* ghc* golang* google* libclang* libgl1* lld* llvm* \
-          microsoft* mongodb* mono* mysql* nodejs* openjdk* php* postgresql* powershell* snap* temurin* yarn* zulu*"
-        remove_packages_one_command: true
-        remove_folders: "/etc/apt/sources.list.d* /etc/mono* /etc/mysql* /usr/include/linux/android* /usr/lib/llvm* /usr/lib/mono* \
-          /usr/local/lib/android* /usr/local/lib/node_modules* /usr/local/share/chromium* /usr/local/share/powershell* \
-          /usr/local/share/vcpkg/ports/azure* /usr/local/share/vcpkg/ports/google* /usr/local/share/vcpkg/ports/libpq/android* \
-          /usr/local/share/vcpkg/ports/llvm* /usr/local/share/vcpkg/ports/mysql* /usr/local/share/vcpkg/ports/snap* \
-          /usr/share/azure* /usr/share/dotnet* /usr/share/glade* /usr/share/miniconda* /usr/share/php* /usr/share/swift \
-          /var/lib/mysql* /var/log/azure*"
-        testing: false
-
-    - name: Cache Dependencies
-      uses: actions/cache@v4
-      with:
-        path: ~/.cache
-        key: ${{ runner.os }}-build-${{ hashFiles('**/build.sh') }}
-        restore-keys: |
-          ${{ runner.os }}-build-
-
     - name: Initialization Environment
       env:
         DEBIAN_FRONTEND: noninteractive
@@ -48,53 +21,55 @@ jobs:
         sudo -E apt -yqq update
         sudo -E apt -yqq full-upgrade
         sudo -E apt -yqq autoremove --purge
-        sudo -E apt -yqq autoclean
-        sudo -E apt -yqq clean
-        sudo -E apt -yqq install dos2unix
-        sudo -E apt -yqq install libfuse-dev
+        sudo -E apt -yqq install dos2unix libfuse-dev
         sudo bash -c 'bash <(curl -sL https://build-scripts.immortalwrt.org/init_build_environment.sh)'
-        sudo -E systemctl daemon-reload
-        sudo -E timedatectl set-timezone "Asia/Shanghai"
 
-    - name: Refresh patches and Build Firmware
+    - name: Prepare source and diagnose patches
       run: |
         set +e
         (
           set -e
           BASE_PATH=$(pwd)
-          cp -f deconfig/zn_m2_libwrt.config /dev/null 2>/dev/null
-          # prepare source tree exactly like build.sh, stopping after defconfig
-          ./update.sh "https://github.com/happyhappytwo/openwrt-66.x.git" "kernel-6.6.163-upgrade" "$BASE_PATH/OpenWrt" "none"
-          cp -f deconfig/zn_m2_libwrt.config "$BASE_PATH/OpenWrt/.config"
+          git clone --depth 1 -b kernel-6.6.163-upgrade https://github.com/happyhappytwo/openwrt-66.x.git "$BASE_PATH/OpenWrt"
           cd "$BASE_PATH/OpenWrt"
-          make defconfig
-          echo "===== REFRESH KERNEL PATCHES ====="
-          make target/linux/refresh
-          echo "===== PATCH REFRESH DONE, START BUILD ====="
-          make download -j$(nproc)
-          make -j$(nproc) || make -j1 V=s
-        ) > build.log 2>&1
+          VER=$(awk -F'= ' '/^LINUX_VERSION-6.6/{print $2}' include/kernel-6.6)
+          echo "KERNEL_VERSION=$VER"
+          mkdir -p /tmp/ksrc
+          tar -xf dl/linux-6.6.163.tar.xz -C /tmp/ksrc 2>/dev/null || {
+            echo "downloading kernel tarball..."
+            curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
+            tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
+          }
+          KSRC=$(find /tmp/ksrc -maxdepth 1 -type d -name 'linux-*')
+          echo "KSRC=$KSRC"
+          cp -fpR target/linux/generic/files/. "$KSRC"/
+          cd "$KSRC"
+          echo "===== BACKPORT PATCH DIAGNOSIS ====="
+          for p in "$BASE_PATH/OpenWrt"/target/linux/generic/backport-6.6/*.patch; do
+            name=$(basename "$p")
+            if patch -p1 --dry-run --batch --forward < "$p" >/tmp/p.out 2>&1; then
+              patch -p1 --batch --forward < "$p" >/dev/null 2>&1
+              echo "OK   $name"
+            else
+              echo "FAIL $name"
+              grep -E 'FAILED|already exists|does not exist' /tmp/p.out | head -3
+            fi
+          done
+          echo "===== DIAGNOSIS DONE ====="
+        ) > diagnose.log 2>&1
         rc=$?
-        tail -n 900 build.log > build-tail.log
+        tail -n 400 diagnose.log > diagnose-tail.log
         echo "exit_code=$rc"
         exit $rc
 
-    - name: Save build log
+    - name: Save diagnosis
       if: always()
       run: |
-        if [ ! -f build-tail.log ]; then echo "no build log generated" > build-tail.log; fi
+        if [ ! -f diagnose-tail.log ]; then echo "no log" > diagnose-tail.log; fi
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
         git checkout -B ci-zn-m2-log
-        cp build-tail.log build-tail.txt
-        git add -f build-tail.txt
-        git commit -m "ci: save zn_m2 build log" || echo "no log changes"
+        cp diagnose-tail.log diagnose-tail.txt
+        git add -f diagnose-tail.txt
+        git commit -m "ci: save patch diagnosis" || echo "no changes"
         git push -f origin ci-zn-m2-log
-
-    - name: Upload Firmware
-      if: always()
-      uses: actions/upload-artifact@v4
-      with:
-        name: zn_m2_6_6_163_test
-        path: ./OpenWrt/bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin
-        if-no-files-found: warn
