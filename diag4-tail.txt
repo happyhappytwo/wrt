@@ -1,0 +1,78 @@
+===== CLONE OUR TREE =====
+Cloning into '/home/runner/work/wrt/wrt/OpenWrt'...
+===== PREPARE KERNEL 6.6.163 =====
+===== DOWNLOAD OFFICIAL 24.10 PATCHES =====
+===== ROUND 1 =====
+ROUND 1 FAILED=23
+REPLACE backport-6.6/713-v6.9-02-net-phy-qcom-create-and-move-functions-to-shared-lib.patch
+REPLACE backport-6.6/713-v6.9-03-net-phy-qcom-deatch-qca83xx-PHY-driver-from-at803x.patch
+REPLACE backport-6.6/713-v6.9-04-net-phy-qcom-move-additional-functions-to-shared-lib.patch
+REPLACE backport-6.6/713-v6.9-05-net-phy-qcom-detach-qca808x-PHY-driver-from-at803x.patch
+REPLACE backport-6.6/716-v6.9-06-net-phy-provide-whether-link-has-changed-in-c37_read.patch
+REPLACE backport-6.6/718-v6.9-net-phy-qcom-at803x-fix-kernel-panic-with-at8031_pro.patch
+DELETE backport-6.6/751-01-STABLE-net-ethernet-mediatek-split-tx-and-rx-fields-in-mtk_.patch
+REPLACE backport-6.6/752-26-v6.10-net-ethernet-mtk_eth_soc-ppe-add-support-for-multipl.patch
+DELETE backport-6.6/819-v6.8-0012-nvmem-u-boot-env-use-nvmem-device-helpers.patch
+DELETE backport-6.6/819-v6.8-0013-nvmem-u-boot-env-improve-coding-style.patch
+REPLACE hack-6.6/645-netfilter-connmark-introduce-set-dscpmark.patch
+REPLACE hack-6.6/750-net-pcs-mtk-lynxi-workaround-2500BaseX-no-an.patch
+REPLACE hack-6.6/780-usb-net-MeigLink_modem_support.patch
+REPLACE hack-6.6/790-SFP-GE-T-ignore-TX_FAULT.patch
+REPLACE hack-6.6/902-debloat_proc.patch
+REPLACE pending-6.6/151-net-bridge-do-not-send-arp-replies-if-src-and-target.patch
+REPLACE pending-6.6/610-netfilter_match_bypass_default_checks.patch
+DELETE pending-6.6/620-net_sched-codel-do-not-defer-queue-length-update.patch
+REPLACE pending-6.6/700-netfilter-nft_flow_offload-handle-netdevice-events-f.patch
+REPLACE pending-6.6/702-net-ethernet-mtk_eth_soc-enable-threaded-NAPI.patch
+REPLACE pending-6.6/710-bridge-add-knob-for-filtering-rx-tx-BPDU-pack.patch
+DELETE pending-6.6/734-net-ethernet-mediatek-Allow-gaps-in-MAC-allocation.patch
+REPLACE pending-6.6/834-ledtrig-libata.patch
+===== ROUND 2 =====
+ROUND 2 FAILED=12
+DELETE backport-6.6/713-v6.9-02-net-phy-qcom-create-and-move-functions-to-shared-lib.patch
+DELETE backport-6.6/713-v6.9-03-net-phy-qcom-deatch-qca83xx-PHY-driver-from-at803x.patch
+DELETE backport-6.6/713-v6.9-04-net-phy-qcom-move-additional-functions-to-shared-lib.patch
+DELETE backport-6.6/713-v6.9-05-net-phy-qcom-detach-qca808x-PHY-driver-from-at803x.patch
+DELETE backport-6.6/716-v6.9-06-net-phy-provide-whether-link-has-changed-in-c37_read.patch
+DELETE backport-6.6/718-v6.9-net-phy-qcom-at803x-fix-kernel-panic-with-at8031_pro.patch
+DELETE backport-6.6/751-02-STABLE-net-ethernet-mediatek-use-QDMA-instead-of-ADMAv2-on-.patch
+REPLACE backport-6.6/752-24-v6.8-net-ethernet-mtk_wed-add-support-for-devices-with-mo.patch
+REPLACE backport-6.6/752-25-v6.10-net-ethernet-mtk_eth_soc-handle-dma-buffer-size-soc-.patch
+DELETE backport-6.6/752-26-v6.10-net-ethernet-mtk_eth_soc-ppe-add-support-for-multipl.patch
+DELETE hack-6.6/750-net-pcs-mtk-lynxi-workaround-2500BaseX-no-an.patch
+DELETE pending-6.6/710-bridge-add-knob-for-filtering-rx-tx-BPDU-pack.patch
+===== ROUND 3 =====
+ROUND 3 FAILED=4
+REPLACE backport-6.6/716-v6.9-07-net-phy-qcom-add-support-for-QCA807x-PHY-Family.patch
+DELETE backport-6.6/752-24-v6.8-net-ethernet-mtk_wed-add-support-for-devices-with-mo.patch
+DELETE backport-6.6/752-25-v6.10-net-ethernet-mtk_eth_soc-handle-dma-buffer-size-soc-.patch
+REPLACE backport-6.6/752-27-v6.10-net-ethernet-mtk_eth_soc-ppe-prevent-ppe-update-for-.patch
+===== ROUND 4 =====
+ROUND 4 FAILED=2
+DELETE backport-6.6/716-v6.9-07-net-phy-qcom-add-support-for-QCA807x-PHY-Family.patch
+DELETE backport-6.6/752-27-v6.10-net-ethernet-mtk_eth_soc-ppe-prevent-ppe-update-for-.patch
+===== ROUND 5 =====
+ROUND 5 FAILED=0
+CONVERGED at round 5
+===== FINAL FAILED LIST =====
+===== MANIFEST: DELETE =====
+DELETE backport-6.6/713-v6.9-02-net-phy-qcom-create-and-move-functions-to-shared-lib.patch
+DELETE backport-6.6/713-v6.9-03-net-phy-qcom-deatch-qca83xx-PHY-driver-from-at803x.patch
+DELETE backport-6.6/713-v6.9-04-net-phy-qcom-move-additional-functions-to-shared-lib.patch
+DELETE backport-6.6/713-v6.9-05-net-phy-qcom-detach-qca808x-PHY-driver-from-at803x.patch
+DELETE backport-6.6/716-v6.9-06-net-phy-provide-whether-link-has-changed-in-c37_read.patch
+DELETE backport-6.6/716-v6.9-07-net-phy-qcom-add-support-for-QCA807x-PHY-Family.patch
+DELETE backport-6.6/718-v6.9-net-phy-qcom-at803x-fix-kernel-panic-with-at8031_pro.patch
+DELETE backport-6.6/751-01-STABLE-net-ethernet-mediatek-split-tx-and-rx-fields-in-mtk_.patch
+DELETE backport-6.6/751-02-STABLE-net-ethernet-mediatek-use-QDMA-instead-of-ADMAv2-on-.patch
+DELETE backport-6.6/752-24-v6.8-net-ethernet-mtk_wed-add-support-for-devices-with-mo.patch
+DELETE backport-6.6/752-25-v6.10-net-ethernet-mtk_eth_soc-handle-dma-buffer-size-soc-.patch
+DELETE backport-6.6/752-26-v6.10-net-ethernet-mtk_eth_soc-ppe-add-support-for-multipl.patch
+DELETE backport-6.6/752-27-v6.10-net-ethernet-mtk_eth_soc-ppe-prevent-ppe-update-for-.patch
+DELETE backport-6.6/819-v6.8-0012-nvmem-u-boot-env-use-nvmem-device-helpers.patch
+DELETE backport-6.6/819-v6.8-0013-nvmem-u-boot-env-improve-coding-style.patch
+DELETE hack-6.6/750-net-pcs-mtk-lynxi-workaround-2500BaseX-no-an.patch
+DELETE pending-6.6/620-net_sched-codel-do-not-defer-queue-length-update.patch
+DELETE pending-6.6/710-bridge-add-knob-for-filtering-rx-tx-BPDU-pack.patch
+DELETE pending-6.6/734-net-ethernet-mediatek-Allow-gaps-in-MAC-allocation.patch
+===== DONE =====
