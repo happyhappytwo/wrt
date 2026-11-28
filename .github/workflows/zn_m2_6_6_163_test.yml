@@ -56,17 +56,26 @@ jobs:
         sudo -E systemctl daemon-reload
         sudo -E timedatectl set-timezone "Asia/Shanghai"
 
-    - name: Initialization Values
-      run: |
-        export BUILD_DATE=$(TZ=UTC-8 date +"%y.%m.%d_%H.%M.%S")
-        echo "BUILD_DATE=$BUILD_DATE" >> $GITHUB_ENV
-
-    - name: Build Firmware
+    - name: Refresh patches and Build Firmware
       run: |
         set +e
-        ./build.sh zn_m2_libwrt > build.log 2>&1
+        (
+          set -e
+          BASE_PATH=$(pwd)
+          cp -f deconfig/zn_m2_libwrt.config /dev/null 2>/dev/null
+          # prepare source tree exactly like build.sh, stopping after defconfig
+          ./update.sh "https://github.com/happyhappytwo/openwrt-66.x.git" "kernel-6.6.163-upgrade" "$BASE_PATH/OpenWrt" "none"
+          cp -f deconfig/zn_m2_libwrt.config "$BASE_PATH/OpenWrt/.config"
+          cd "$BASE_PATH/OpenWrt"
+          make defconfig
+          echo "===== REFRESH KERNEL PATCHES ====="
+          make target/linux/refresh
+          echo "===== PATCH REFRESH DONE, START BUILD ====="
+          make download -j$(nproc)
+          make -j$(nproc) || make -j1 V=s
+        ) > build.log 2>&1
         rc=$?
-        tail -n 800 build.log > build-tail.log
+        tail -n 900 build.log > build-tail.log
         echo "exit_code=$rc"
         exit $rc
 
@@ -87,5 +96,5 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: zn_m2_6_6_163_test
-        path: ./firmware/*.*
+        path: ./OpenWrt/bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin
         if-no-files-found: warn
