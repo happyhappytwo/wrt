@@ -20,76 +20,76 @@ jobs:
           (
             set -e
             BASE=$(pwd)
-            PDIR="$BASE/OpenWrt/target/linux/generic/backport-6.6"
+            GW="$BASE/OpenWrt"
 
-            echo "===== CLONE ====="
+            echo "===== CLONE OUR TREE ====="
             git clone --depth 1 -b kernel-6.6.163-upgrade \
-              https://github.com/happyhappytwo/openwrt-66.x.git "$BASE/OpenWrt"
-
-            echo "===== CLASSIFY FAIL PATCHES ====="
-            curl -sSL "https://raw.githubusercontent.com/happyhappytwo/wrt/ci-zn-m2-log/diagnose-tail.txt" \
-              | grep '^FAIL' | awk '{print $2}' > /tmp/fails.txt
-            curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/generic/backport-6.6?ref=openwrt-24.10" \
-              | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/official.txt
-            echo "FAIL_COUNT=$(wc -l < /tmp/fails.txt) OFFICIAL_COUNT=$(wc -l < /tmp/official.txt)"
-
-            REPLACED=0
-            DELETED=0
-            while IFS= read -r p; do
-              [ -z "$p" ] && continue
-              if grep -Fxq "$p" /tmp/official.txt; then
-                code=$(curl -sSL -o "$PDIR/$p" -w "%{http_code}" \
-                  "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/backport-6.6/$p")
-                if [ "$code" = "200" ]; then
-                  REPLACED=$((REPLACED + 1))
-                else
-                  echo "DOWNLOAD_FAIL $p code=$code"
-                fi
-              else
-                rm -f "$PDIR/$p"
-                DELETED=$((DELETED + 1))
-              fi
-            done < /tmp/fails.txt
-            echo "REPLACED=$REPLACED DELETED=$DELETED"
+              https://github.com/happyhappytwo/openwrt-66.x.git "$GW"
 
             echo "===== PREPARE KERNEL 6.6.163 ====="
             curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
             mkdir -p /tmp/ksrc
             tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
             KSRC=$(find /tmp/ksrc -maxdepth 1 -type d -name 'linux-*')
-            echo "KSRC=$KSRC"
-            cp -fpR "$BASE/OpenWrt/target/linux/generic/files/." "$KSRC"/
+            cp -fpR "$GW/target/linux/generic/files/." "$KSRC"/
+
+            echo "===== REPLACE 3 PATCH DIRS WITH OFFICIAL 24.10 ====="
+            for dir in backport-6.6 hack-6.6 pending-6.6; do
+              # save our-only patch names
+              curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/generic/$dir?ref=openwrt-24.10" \
+                | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/off-$dir.txt
+              curl -sSL "https://api.github.com/repos/happyhappytwo/openwrt-66.x/contents/target/linux/generic/$dir?ref=kernel-6.6.163-upgrade" \
+                | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/our-$dir.txt
+              comm -23 <(sort /tmp/our-$dir.txt) <(sort /tmp/off-$dir.txt) > /tmp/only-$dir.txt
+              echo "$dir: official=$(wc -l < /tmp/off-$dir.txt) our=$(wc -l < /tmp/our-$dir.txt) our-only=$(wc -l < /tmp/only-$dir.txt)"
+
+              # wipe our dir, download all official patches
+              rm -rf "$GW/target/linux/generic/$dir"
+              mkdir -p "$GW/target/linux/generic/$dir"
+              while IFS= read -r p; do
+                curl -sSL -f -o "$GW/target/linux/generic/$dir/$p" \
+                  "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/$dir/$p" \
+                  || echo "DL_FAIL $dir/$p"
+              done < /tmp/off-$dir.txt
+
+              # re-add our-only patches
+              while IFS= read -r p; do
+                curl -sSL -f -o "$GW/target/linux/generic/$dir/$p" \
+                  "https://raw.githubusercontent.com/happyhappytwo/openwrt-66.x/kernel-6.6.163-upgrade/target/linux/generic/$dir/$p" \
+                  || echo "READDL_FAIL $dir/$p"
+              done < /tmp/only-$dir.txt
+            done
 
             echo "===== DRY-RUN ALL PATCH DIRS ====="
             FAILED=0
             for dir in backport-6.6 hack-6.6 pending-6.6; do
-              for p in "$BASE/OpenWrt/target/linux/generic/$dir"/*.patch; do
+              for p in "$GW/target/linux/generic/$dir"/*.patch; do
                 [ -f "$p" ] || continue
                 name=$(basename "$p")
                 if (cd "$KSRC" && patch -p1 --dry-run --batch --forward < "$p" >/tmp/p.out 2>&1); then
                   (cd "$KSRC" && patch -p1 --batch --forward < "$p" >/dev/null 2>&1)
-                  echo "OK   $dir/$name"
                 else
                   echo "FAIL $dir/$name"
-                  grep -E 'FAILED|already exists|does not exist|can.t find' /tmp/p.out | head -3
+                  grep -E 'FAILED|already exists|does not exist|can.t find' /tmp/p.out | head -2
                   FAILED=$((FAILED + 1))
                 fi
               done
             done
             echo "TOTAL_FAILED=$FAILED"
-          ) > diagnose2.log 2>&1
+            echo "===== DIAG DONE ====="
+          ) > diag3.log 2>&1
           rc=$?
-          tail -n 600 diagnose2.log > diagnose2-tail.txt
+          tail -n 300 diag3.log > diag3-tail.txt
           echo "exit_code=$rc"
           exit $rc
 
       - name: Save diagnosis
         if: always()
         run: |
-          if [ ! -f diagnose2-tail.txt ]; then echo "no log" > diagnose2-tail.txt; fi
+          if [ ! -f diag3-tail.txt ]; then echo "no log" > diag3-tail.txt; fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B ci-zn-m2-log2
-          git add -f diagnose2-tail.txt
-          git commit -m "ci: save refreshed patch diagnosis" || echo "no changes"
-          git push -f origin ci-zn-m2-log2
+          git checkout -B ci-zn-m2-log3
+          git add -f diag3-tail.txt
+          git commit -m "ci: save full stack diagnosis" || echo "no changes"
+          git push -f origin ci-zn-m2-log3
