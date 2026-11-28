@@ -131,13 +131,29 @@ jobs:
 
             echo "===== START FULL BUILD ====="
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
+
+            # The DSCPREMARK conntrack symbol is introduced by a qualcommax patch
+            # that is applied during target/linux/prepare.  Because the repo carries
+            # 205-kconfig-abort-configuration-on-unset-symbol.patch, any (NEW)
+            # symbol causes syncconfig to hard-fail.  Seed it explicitly in the
+            # target config so syncconfig never sees it as NEW.
+            for cfg in "$GW/target/linux/qualcommax/config-6.6" \
+                       "$GW/target/linux/qualcommax/ipq60xx/config-default" \
+                       "$GW/target/linux/generic/config-6.6"; do
+              [ -f "$cfg" ] || continue
+              grep -q '^CONFIG_NF_CONNTRACK_DSCPREMARK_EXT=' "$cfg" || \
+                echo 'CONFIG_NF_CONNTRACK_DSCPREMARK_EXT=y' >> "$cfg"
+            done
+
             cd "$GW"
             make defconfig
-            echo "===== KERNEL OLDCONFIG (yes-pipe for NEW symbols) ====="
-            yes '' | make kernel_oldconfig
             echo "===== PREPARE KERNEL (checkpoint) ====="
             make target/linux/prepare
             echo "===== PREPARE OK ====="
+            echo "===== KERNEL OLDCONFIG (after patches applied) ====="
+            yes '' | make kernel_oldconfig
+            echo "===== OLDCONFIG OK ====="
+            # Auto-seed any remaining (NEW) symbols discovered during oldconfig
             make download -j$(nproc)
             make -j$(nproc) || make -j1 V=s
             echo "===== BUILD OK ====="
