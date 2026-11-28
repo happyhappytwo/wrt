@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Diagnose
+      - name: Auto-converge patch stack
         run: |
           set +e
           (
@@ -28,68 +28,90 @@ jobs:
 
             echo "===== PREPARE KERNEL 6.6.163 ====="
             curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
-            mkdir -p /tmp/ksrc
-            tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
-            KSRC=$(find /tmp/ksrc -maxdepth 1 -type d -name 'linux-*')
-            cp -fpR "$GW/target/linux/generic/files/." "$KSRC"/
 
-            echo "===== REPLACE 3 PATCH DIRS WITH OFFICIAL 24.10 ====="
+            echo "===== DOWNLOAD OFFICIAL 24.10 PATCHES ====="
+            mkdir -p /tmp/off
             for dir in backport-6.6 hack-6.6 pending-6.6; do
-              # save our-only patch names
+              mkdir -p /tmp/off/$dir
               curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/generic/$dir?ref=openwrt-24.10" \
                 | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/off-$dir.txt
-              curl -sSL "https://api.github.com/repos/happyhappytwo/openwrt-66.x/contents/target/linux/generic/$dir?ref=kernel-6.6.163-upgrade" \
-                | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/our-$dir.txt
-              comm -23 <(sort /tmp/our-$dir.txt) <(sort /tmp/off-$dir.txt) > /tmp/only-$dir.txt
-              echo "$dir: official=$(wc -l < /tmp/off-$dir.txt) our=$(wc -l < /tmp/our-$dir.txt) our-only=$(wc -l < /tmp/only-$dir.txt)"
-
-              # wipe our dir, download all official patches
-              rm -rf "$GW/target/linux/generic/$dir"
-              mkdir -p "$GW/target/linux/generic/$dir"
               while IFS= read -r p; do
-                curl -sSL -f -o "$GW/target/linux/generic/$dir/$p" \
-                  "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/$dir/$p" \
-                  || echo "DL_FAIL $dir/$p"
+                curl -sSL -f -o "/tmp/off/$dir/$p" \
+                  "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/$dir/$p" 2>/dev/null || true
               done < /tmp/off-$dir.txt
-
-              # re-add our-only patches
-              while IFS= read -r p; do
-                curl -sSL -f -o "$GW/target/linux/generic/$dir/$p" \
-                  "https://raw.githubusercontent.com/happyhappytwo/openwrt-66.x/kernel-6.6.163-upgrade/target/linux/generic/$dir/$p" \
-                  || echo "READDL_FAIL $dir/$p"
-              done < /tmp/only-$dir.txt
             done
 
-            echo "===== DRY-RUN ALL PATCH DIRS ====="
-            FAILED=0
-            for dir in backport-6.6 hack-6.6 pending-6.6; do
-              for p in "$GW/target/linux/generic/$dir"/*.patch; do
-                [ -f "$p" ] || continue
-                name=$(basename "$p")
-                if (cd "$KSRC" && patch -p1 --dry-run --batch --forward < "$p" >/tmp/p.out 2>&1); then
-                  (cd "$KSRC" && patch -p1 --batch --forward < "$p" >/dev/null 2>&1)
-                else
-                  echo "FAIL $dir/$name"
-                  grep -E 'FAILED|already exists|does not exist|can.t find' /tmp/p.out | head -2
-                  FAILED=$((FAILED + 1))
-                fi
+            apply_patch() {
+              local ksrc=$1 p=$2
+              local out rc
+              out=$(cd "$ksrc" && patch -p1 --batch --forward < "$p" 2>&1)
+              rc=$?
+              [ $rc -eq 0 ] && return 0
+              if echo "$out" | grep -qE 'Reversed .* detected|Skipping patch|already exists'; then
+                return 0
+              fi
+              return 1
+            }
+
+            : > /tmp/tried-official.txt
+            for round in 1 2 3 4 5; do
+              echo "===== ROUND $round ====="
+              rm -rf /tmp/ksrc && mkdir -p /tmp/ksrc
+              tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
+              KSRC=$(find /tmp/ksrc -maxdepth 1 -type d -name 'linux-*')
+              cp -fpR "$GW/target/linux/generic/files/." "$KSRC"/
+
+              FAILED=0
+              : > /tmp/failed-round.txt
+              for dir in backport-6.6 hack-6.6 pending-6.6; do
+                for p in "$GW/target/linux/generic/$dir"/*.patch; do
+                  [ -f "$p" ] || continue
+                  name=$(basename "$p")
+                  if apply_patch "$KSRC" "$p"; then
+                    :
+                  else
+                    echo "$dir/$name" >> /tmp/failed-round.txt
+                    FAILED=$((FAILED + 1))
+                  fi
+                done
               done
+              echo "ROUND $round FAILED=$FAILED"
+              [ $FAILED -eq 0 ] && { echo "CONVERGED at round $round"; break; }
+
+              while IFS= read -r rel; do
+                [ -z "$rel" ] && continue
+                dir=${rel%%/*}
+                name=${rel##*/}
+                key="$dir:$name"
+                if [ -f "/tmp/off/$dir/$name" ] && ! grep -qxF "$key" /tmp/tried-official.txt; then
+                  cp "/tmp/off/$dir/$name" "$GW/target/linux/generic/$dir/$name"
+                  echo "$key" >> /tmp/tried-official.txt
+                  echo "REPLACE $rel"
+                else
+                  rm -f "$GW/target/linux/generic/$dir/$name"
+                  echo "DELETE $rel"
+                fi
+              done < /tmp/failed-round.txt
             done
-            echo "TOTAL_FAILED=$FAILED"
-            echo "===== DIAG DONE ====="
-          ) > diag3.log 2>&1
+
+            echo "===== FINAL FAILED LIST ====="
+            cat /tmp/failed-round.txt 2>/dev/null || echo "(none)"
+            echo "===== MANIFEST: DELETE ====="
+            grep '^DELETE ' diag4.log 2>/dev/null | sort -u || true
+            echo "===== DONE ====="
+          ) > diag4.log 2>&1
           rc=$?
-          tail -n 300 diag3.log > diag3-tail.txt
+          cp diag4.log diag4-tail.txt
           echo "exit_code=$rc"
           exit $rc
 
       - name: Save diagnosis
         if: always()
         run: |
-          if [ ! -f diag3-tail.txt ]; then echo "no log" > diag3-tail.txt; fi
+          if [ ! -f diag4-tail.txt ]; then echo "no log" > diag4-tail.txt; fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B ci-zn-m2-log3
-          git add -f diag3-tail.txt
-          git commit -m "ci: save full stack diagnosis" || echo "no changes"
-          git push -f origin ci-zn-m2-log3
+          git checkout -B ci-zn-m2-log4
+          git add -f diag4-tail.txt
+          git commit -m "ci: save auto-converge log" || echo "no changes"
+          git push -f origin ci-zn-m2-log4
