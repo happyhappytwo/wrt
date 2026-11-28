@@ -5,6 +5,9 @@ on:
     branches:
       - ci-zn-m2-6.6.163-test
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-22.04
@@ -59,7 +62,25 @@ jobs:
         echo "BUILD_DATE=$BUILD_DATE" >> $GITHUB_ENV
 
     - name: Build Firmware
-      run: ./build.sh zn_m2_libwrt
+      run: |
+        set +e
+        ./build.sh zn_m2_libwrt > build.log 2>&1
+        rc=$?
+        tail -n 800 build.log > build-tail.log
+        echo "exit_code=$rc"
+        exit $rc
+
+    - name: Save build log
+      if: always()
+      run: |
+        if [ ! -f build-tail.log ]; then echo "no build log generated" > build-tail.log; fi
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        git checkout -B ci-zn-m2-log
+        cp build-tail.log build-tail.txt
+        git add -f build-tail.txt
+        git commit -m "ci: save zn_m2 build log" || echo "no log changes"
+        git push -f origin ci-zn-m2-log
 
     - name: Upload Firmware
       if: always()
