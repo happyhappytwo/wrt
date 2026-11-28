@@ -1,4 +1,4 @@
-name: Diagnose refreshed kernel patches
+name: Strict converge and build zn_m2 6.6.163
 
 on:
   push:
@@ -9,12 +9,20 @@ permissions:
   contents: write
 
 jobs:
-  diagnose:
+  build:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
 
-      - name: Auto-converge patch stack
+      - name: Init environment
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo -E apt -yqq update
+          sudo -E apt -yqq install dos2unix libfuse-dev
+          sudo bash -c 'bash <(curl -sL https://build-scripts.immortalwrt.org/init_build_environment.sh)'
+
+      - name: Converge patch stack and Build
         run: |
           set +e
           (
@@ -42,19 +50,21 @@ jobs:
             done
 
             apply_patch() {
-              local ksrc=$1 p=$2
+              local p=$1
               local out rc
-              out=$(cd "$ksrc" && patch -p1 --batch --forward < "$p" 2>&1)
+              out=$(cd "$KSRC" && patch -p1 --batch --forward < "$p" 2>&1)
               rc=$?
-              [ $rc -eq 0 ] && return 0
-              if echo "$out" | grep -qE 'Reversed .* detected|Skipping patch|already exists'; then
-                return 0
+              if echo "$out" | grep -qE 'FAILED at|can.t find file to patch|saving rejects'; then
+                return 1
               fi
+              if [ $rc -eq 0 ]; then return 0; fi
+              if echo "$out" | grep -qE 'Reversed .* detected|already exists'; then return 0; fi
               return 1
             }
 
             : > /tmp/tried-official.txt
-            for round in 1 2 3 4 5; do
+            : > /tmp/manifest.txt
+            for round in 1 2 3 4 5 6 7 8; do
               echo "===== ROUND $round ====="
               rm -rf /tmp/ksrc && mkdir -p /tmp/ksrc
               tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
@@ -66,11 +76,10 @@ jobs:
               for dir in backport-6.6 hack-6.6 pending-6.6; do
                 for p in "$GW/target/linux/generic/$dir"/*.patch; do
                   [ -f "$p" ] || continue
-                  name=$(basename "$p")
-                  if apply_patch "$KSRC" "$p"; then
+                  if apply_patch "$p"; then
                     :
                   else
-                    echo "$dir/$name" >> /tmp/failed-round.txt
+                    echo "$dir/$(basename "$p")" >> /tmp/failed-round.txt
                     FAILED=$((FAILED + 1))
                   fi
                 done
@@ -86,32 +95,48 @@ jobs:
                 if [ -f "/tmp/off/$dir/$name" ] && ! grep -qxF "$key" /tmp/tried-official.txt; then
                   cp "/tmp/off/$dir/$name" "$GW/target/linux/generic/$dir/$name"
                   echo "$key" >> /tmp/tried-official.txt
-                  echo "REPLACE $rel"
+                  echo "REPLACE $rel" >> /tmp/manifest.txt
                 else
                   rm -f "$GW/target/linux/generic/$dir/$name"
-                  echo "DELETE $rel"
+                  echo "DELETE $rel" >> /tmp/manifest.txt
                 fi
               done < /tmp/failed-round.txt
             done
 
-            echo "===== FINAL FAILED LIST ====="
-            cat /tmp/failed-round.txt 2>/dev/null || echo "(none)"
-            echo "===== MANIFEST: DELETE ====="
-            grep '^DELETE ' diag4.log 2>/dev/null | sort -u || true
-            echo "===== DONE ====="
-          ) > diag4.log 2>&1
+            echo "===== FINAL MANIFEST ====="
+            sort -u /tmp/manifest.txt
+            cp /tmp/manifest.txt manifest.txt
+
+            echo "===== START FULL BUILD ====="
+            cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
+            cd "$GW"
+            make defconfig
+            make download -j$(nproc)
+            make -j$(nproc) || make -j1 V=s
+            echo "===== BUILD OK ====="
+            ls -la bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin 2>/dev/null || true
+          ) > strict-build.log 2>&1
           rc=$?
-          cp diag4.log diag4-tail.txt
-          echo "exit_code=$rc"
+          echo "exit_code=$rc" >> strict-build.log
+          tail -n 1200 strict-build.log > strict-build-tail.txt
           exit $rc
 
-      - name: Save diagnosis
+      - name: Save results
         if: always()
         run: |
-          if [ ! -f diag4-tail.txt ]; then echo "no log" > diag4-tail.txt; fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B ci-zn-m2-log4
-          git add -f diag4-tail.txt
-          git commit -m "ci: save auto-converge log" || echo "no changes"
-          git push -f origin ci-zn-m2-log4
+          git checkout -B ci-zn-m2-strict-log
+          [ -f manifest.txt ] || echo "no manifest" > manifest.txt
+          [ -f strict-build-tail.txt ] || echo "no build log" > strict-build-tail.txt
+          git add -f manifest.txt strict-build-tail.txt
+          git commit -m "ci: save strict converge build results" || echo "no changes"
+          git push -f origin ci-zn-m2-strict-log
+
+      - name: Upload firmware
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zn_m2_6_6_163_firmware
+          path: ./OpenWrt/bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin
+          if-no-files-found: warn
