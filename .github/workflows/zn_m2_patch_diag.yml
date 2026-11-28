@@ -1,7 +1,7 @@
 name: Strict converge and build zn_m2 6.6.163
 
 # Validation run against kernel-6.6.163-upgrade with converged patch stack,
-# DSCPREMARK seed, and FAIL_ON_UNCONFIGURED removed.
+# DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, and priv_flags_ext patch.
 
 on:
   push:
