@@ -1,0 +1,95 @@
+name: Diagnose refreshed kernel patches
+
+on:
+  push:
+    branches:
+      - ci-zn-m2-6.6.163-test
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Diagnose
+        run: |
+          set +e
+          (
+            set -e
+            BASE=$(pwd)
+            PDIR="$BASE/OpenWrt/target/linux/generic/backport-6.6"
+
+            echo "===== CLONE ====="
+            git clone --depth 1 -b kernel-6.6.163-upgrade \
+              https://github.com/happyhappytwo/openwrt-66.x.git "$BASE/OpenWrt"
+
+            echo "===== CLASSIFY FAIL PATCHES ====="
+            curl -sSL "https://raw.githubusercontent.com/happyhappytwo/wrt/ci-zn-m2-log/diagnose-tail.txt" \
+              | grep '^FAIL' | awk '{print $2}' > /tmp/fails.txt
+            curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/generic/backport-6.6?ref=openwrt-24.10" \
+              | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/official.txt
+            echo "FAIL_COUNT=$(wc -l < /tmp/fails.txt) OFFICIAL_COUNT=$(wc -l < /tmp/official.txt)"
+
+            REPLACED=0
+            DELETED=0
+            while IFS= read -r p; do
+              [ -z "$p" ] && continue
+              if grep -Fxq "$p" /tmp/official.txt; then
+                code=$(curl -sSL -o "$PDIR/$p" -w "%{http_code}" \
+                  "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/backport-6.6/$p")
+                if [ "$code" = "200" ]; then
+                  REPLACED=$((REPLACED + 1))
+                else
+                  echo "DOWNLOAD_FAIL $p code=$code"
+                fi
+              else
+                rm -f "$PDIR/$p"
+                DELETED=$((DELETED + 1))
+              fi
+            done < /tmp/fails.txt
+            echo "REPLACED=$REPLACED DELETED=$DELETED"
+
+            echo "===== PREPARE KERNEL 6.6.163 ====="
+            curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
+            mkdir -p /tmp/ksrc
+            tar -xf /tmp/linux.tar.xz -C /tmp/ksrc
+            KSRC=$(find /tmp/ksrc -maxdepth 1 -type d -name 'linux-*')
+            echo "KSRC=$KSRC"
+            cp -fpR "$BASE/OpenWrt/target/linux/generic/files/." "$KSRC"/
+
+            echo "===== DRY-RUN ALL PATCH DIRS ====="
+            FAILED=0
+            for dir in backport-6.6 hack-6.6 pending-6.6; do
+              for p in "$BASE/OpenWrt/target/linux/generic/$dir"/*.patch; do
+                [ -f "$p" ] || continue
+                name=$(basename "$p")
+                if (cd "$KSRC" && patch -p1 --dry-run --batch --forward < "$p" >/tmp/p.out 2>&1); then
+                  (cd "$KSRC" && patch -p1 --batch --forward < "$p" >/dev/null 2>&1)
+                  echo "OK   $dir/$name"
+                else
+                  echo "FAIL $dir/$name"
+                  grep -E 'FAILED|already exists|does not exist|can.t find' /tmp/p.out | head -3
+                  FAILED=$((FAILED + 1))
+                fi
+              done
+            done
+            echo "TOTAL_FAILED=$FAILED"
+          ) > diagnose2.log 2>&1
+          rc=$?
+          tail -n 600 diagnose2.log > diagnose2-tail.txt
+          echo "exit_code=$rc"
+          exit $rc
+
+      - name: Save diagnosis
+        if: always()
+        run: |
+          if [ ! -f diagnose2-tail.txt ]; then echo "no log" > diagnose2-tail.txt; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B ci-zn-m2-log2
+          git add -f diagnose2-tail.txt
+          git commit -m "ci: save refreshed patch diagnosis" || echo "no changes"
+          git push -f origin ci-zn-m2-log2
