@@ -40,14 +40,21 @@ jobs:
             echo "===== DOWNLOAD OFFICIAL 24.10 PATCHES ====="
             mkdir -p /tmp/off
             for dir in backport-6.6 hack-6.6 pending-6.6; do
-              mkdir -p /tmp/off/$dir
+              mkdir -p /tmp/off/generic-$dir
               curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/generic/$dir?ref=openwrt-24.10" \
-                | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/off-$dir.txt
+                | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/offlist-generic-$dir.txt
               while IFS= read -r p; do
-                curl -sSL -f -o "/tmp/off/$dir/$p" \
+                curl -sSL -f -o "/tmp/off/generic-$dir/$p" \
                   "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/generic/$dir/$p" 2>/dev/null || true
-              done < /tmp/off-$dir.txt
+              done < /tmp/offlist-generic-$dir.txt
             done
+            mkdir -p /tmp/off/qualcommax
+            curl -sSL "https://api.github.com/repos/openwrt/openwrt/contents/target/linux/qualcommax/patches-6.6?ref=openwrt-24.10" \
+              | python3 -c 'import sys,json; [print(f["name"]) for f in json.load(sys.stdin)]' > /tmp/offlist-qualcommax.txt
+            while IFS= read -r p; do
+              curl -sSL -f -o "/tmp/off/qualcommax/$p" \
+                "https://raw.githubusercontent.com/openwrt/openwrt/openwrt-24.10/target/linux/qualcommax/patches-6.6/$p" 2>/dev/null || true
+            done < /tmp/offlist-qualcommax.txt
 
             apply_patch() {
               local p=$1
@@ -76,28 +83,43 @@ jobs:
               for dir in backport-6.6 hack-6.6 pending-6.6; do
                 for p in "$GW/target/linux/generic/$dir"/*.patch; do
                   [ -f "$p" ] || continue
-                  if apply_patch "$p"; then
-                    :
-                  else
-                    echo "$dir/$(basename "$p")" >> /tmp/failed-round.txt
+                  if apply_patch "$p"; then :; else
+                    echo "generic-$dir/$(basename "$p")" >> /tmp/failed-round.txt
                     FAILED=$((FAILED + 1))
                   fi
                 done
+              done
+              for p in "$GW/target/linux/qualcommax/patches-6.6"/*.patch; do
+                [ -f "$p" ] || continue
+                if apply_patch "$p"; then :; else
+                  echo "qualcommax/$(basename "$p")" >> /tmp/failed-round.txt
+                  FAILED=$((FAILED + 1))
+                fi
               done
               echo "ROUND $round FAILED=$FAILED"
               [ $FAILED -eq 0 ] && { echo "CONVERGED at round $round"; break; }
 
               while IFS= read -r rel; do
                 [ -z "$rel" ] && continue
-                dir=${rel%%/*}
+                grp=${rel%%/*}
                 name=${rel##*/}
-                key="$dir:$name"
-                if [ -f "/tmp/off/$dir/$name" ] && ! grep -qxF "$key" /tmp/tried-official.txt; then
-                  cp "/tmp/off/$dir/$name" "$GW/target/linux/generic/$dir/$name"
+                key="$grp:$name"
+                if [ -f "/tmp/off/$grp/$name" ] && ! grep -qxF "$key" /tmp/tried-official.txt; then
+                  if [ "$grp" = "qualcommax" ]; then
+                    cp "/tmp/off/$grp/$name" "$GW/target/linux/qualcommax/patches-6.6/$name"
+                  else
+                    gd=${grp#generic-}
+                    cp "/tmp/off/$grp/$name" "$GW/target/linux/generic/$gd/$name"
+                  fi
                   echo "$key" >> /tmp/tried-official.txt
                   echo "REPLACE $rel" >> /tmp/manifest.txt
                 else
-                  rm -f "$GW/target/linux/generic/$dir/$name"
+                  if [ "$grp" = "qualcommax" ]; then
+                    rm -f "$GW/target/linux/qualcommax/patches-6.6/$name"
+                  else
+                    gd=${grp#generic-}
+                    rm -f "$GW/target/linux/generic/$gd/$name"
+                  fi
                   echo "DELETE $rel" >> /tmp/manifest.txt
                 fi
               done < /tmp/failed-round.txt
