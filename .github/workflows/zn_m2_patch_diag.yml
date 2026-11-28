@@ -1,5 +1,8 @@
 name: Strict converge and build zn_m2 6.6.163
 
+# Validation run against kernel-6.6.163-upgrade with converged patch stack,
+# DSCPREMARK seed, and FAIL_ON_UNCONFIGURED removed.
+
 on:
   push:
     branches:
@@ -132,11 +135,6 @@ jobs:
             echo "===== START FULL BUILD ====="
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
 
-            # The DSCPREMARK conntrack symbol is introduced by a qualcommax patch
-            # that is applied during target/linux/prepare.  Because the repo carries
-            # 205-kconfig-abort-configuration-on-unset-symbol.patch, any (NEW)
-            # symbol causes syncconfig to hard-fail.  Seed it explicitly in the
-            # target config so syncconfig never sees it as NEW.
             for cfg in "$GW/target/linux/qualcommax/config-6.6" \
                        "$GW/target/linux/qualcommax/ipq60xx/config-default" \
                        "$GW/target/linux/generic/config-6.6"; do
@@ -153,7 +151,6 @@ jobs:
             echo "===== KERNEL OLDCONFIG (after patches applied) ====="
             yes '' | make kernel_oldconfig
             echo "===== OLDCONFIG OK ====="
-            # Auto-seed any remaining (NEW) symbols discovered during oldconfig
             make download -j$(nproc)
             make -j$(nproc) || make -j1 V=s
             echo "===== BUILD OK ====="
