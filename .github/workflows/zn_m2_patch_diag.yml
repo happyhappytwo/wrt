@@ -1,7 +1,8 @@
 name: Strict converge and build zn_m2 6.6.163
 
 # Validation run against kernel-6.6.163-upgrade with converged patch stack,
-# DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, and priv_flags_ext patch.
+# DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, priv_flags_ext patch,
+# UBI 6-arg fix and explicit kmod-qca-nss-drv prebuild for nss_api_if.h.
 
 on:
   push:
@@ -160,6 +161,13 @@ jobs:
 
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
 
+            echo "===== SEED NSS DRV CONFIG ====="
+            grep -q '^CONFIG_PACKAGE_kmod-qca-nss-drv=' "$GW/.config" || \
+              echo 'CONFIG_PACKAGE_kmod-qca-nss-drv=m' >> "$GW/.config"
+            grep -q '^CONFIG_NSS_DRV_WIFI_MESH_ENABLE=' "$GW/.config" || \
+              echo 'CONFIG_NSS_DRV_WIFI_MESH_ENABLE=y' >> "$GW/.config"
+            echo "seeded: $(grep -E '^CONFIG_PACKAGE_kmod-qca-nss-drv=|^CONFIG_NSS_DRV_WIFI_MESH_ENABLE=' "$GW/.config" | tr '\n' ' ')"
+
             for cfg in "$GW/target/linux/qualcommax/config-6.6" \
                        "$GW/target/linux/qualcommax/ipq60xx/config-default" \
                        "$GW/target/linux/generic/config-6.6"; do
@@ -176,6 +184,12 @@ jobs:
             echo "===== KERNEL OLDCONFIG (after patches applied) ====="
             yes '' | make kernel_oldconfig
             echo "===== OLDCONFIG OK ====="
+
+            echo "===== PREBUILD NSS DRV (provide nss_api_if.h) ====="
+            make -j1 package/feeds/nss_packages/qca-nss-drv/compile || echo "WARNING: nss-drv prebuild failed"
+            echo "===== NSS DRV HEADERS ====="
+            ls -la staging_dir/target-*/usr/include/qca-nss-drv/nss_api_if.h || echo "WARNING: nss_api_if.h still missing"
+
             make download -j$(nproc)
             make -j$(nproc) || make -j1 V=s
             echo "===== BUILD OK ====="
