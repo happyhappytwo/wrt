@@ -31,6 +31,7 @@ jobs:
             OpenWrt/build_dir/toolchain-*
             OpenWrt/build_dir/host
             OpenWrt/build_dir/hostpkg
+            OpenWrt/build_dir/target-*
             OpenWrt/tmp
           key: zn-m2-6.6.163-toolchain-v1
           restore-keys: |
@@ -148,6 +149,15 @@ jobs:
             cp /tmp/manifest.txt manifest.txt
 
             echo "===== START FULL BUILD ====="
+            echo "===== FEEDS UPDATE + INSTALL ====="
+            cd "$GW"
+            sed -i '/^#/d' feeds.conf.default
+            [ -f include/bpf.mk ] || touch include/bpf.mk
+            ./scripts/feeds clean
+            ./scripts/feeds update -a
+            ./scripts/feeds install -a
+            echo "===== FEEDS DONE ====="
+
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
 
             for cfg in "$GW/target/linux/qualcommax/config-6.6" \
@@ -195,3 +205,17 @@ jobs:
           name: zn_m2_6_6_163_firmware
           path: ./OpenWrt/bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin
           if-no-files-found: warn
+
+      - name: Force save cache even on failure
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            OpenWrt/dl
+            OpenWrt/staging_dir
+            OpenWrt/build_dir/toolchain-*
+            OpenWrt/build_dir/host
+            OpenWrt/build_dir/hostpkg
+            OpenWrt/build_dir/target-*
+            OpenWrt/tmp
+          key: zn-m2-6.6.163-toolchain-v1-force-${{ github.run_number }}
