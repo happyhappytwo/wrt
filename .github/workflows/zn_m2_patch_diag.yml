@@ -56,7 +56,7 @@ jobs:
 
             echo "===== KEEP ESSENTIAL QCA PATCHES ====="
             mkdir -p /tmp/keep-qca
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch; do
               cp -f "$GW/target/linux/qualcommax/patches-6.6/$kp" /tmp/keep-qca/ || echo "WARNING: missing $kp"
             done
             ls -la /tmp/keep-qca/
@@ -120,7 +120,7 @@ jobs:
                 [ -f "$p" ] || continue
                 bn=$(basename "$p")
                 case "$bn" in
-                  0600-1-qca-nss-ecm-support-CORE.patch|0601-1-qca-add-nss-bridge-mgr-support.patch|0604-1-qca-add-mcs-support.patch)
+                  0600-1-qca-nss-ecm-support-CORE.patch|0601-1-qca-add-nss-bridge-mgr-support.patch|0604-1-qca-add-mcs-support.patch|0604-2-bond-get-id-support.patch)
                     echo "PROTECTED: $bn"
                     if apply_patch "$p"; then echo "  applied cleanly"; else echo "  WARNING: protected patch did not apply (kept, not counted as failure)"; fi
                     continue
@@ -165,7 +165,7 @@ jobs:
             cp /tmp/manifest.txt manifest.txt
 
             echo "===== RESTORE ESSENTIAL QCA PATCHES ====="
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch; do
               if [ -f "/tmp/keep-qca/$kp" ]; then
                 cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
               else
@@ -173,7 +173,7 @@ jobs:
               fi
             done
             echo "===== VERIFY ESSENTIAL PATCHES PRESENT ====="
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch; do
               if [ -f "$GW/target/linux/qualcommax/patches-6.6/$kp" ]; then
                 echo "OK $kp ($(wc -l < "$GW/target/linux/qualcommax/patches-6.6/$kp") lines)"
               else
@@ -187,6 +187,13 @@ jobs:
               echo "OK: ipmr/ip6mr stats use atomic_long_add (6.6.163 compatible)"
             else
               echo "WARNING: 0604 patch still uses += on atomic_long_t"
+            fi
+
+            echo "===== VERIFY BOND_GET_ID FIX ====="
+            if grep -q "int bond_get_id(struct net_device" "$GW/target/linux/qualcommax/patches-6.6/0604-2-bond-get-id-support.patch"; then
+              echo "OK: bond_get_id patch present (qca-nss-clients bridge/lag dependency)"
+            else
+              echo "WARNING: bond_get_id patch missing"
             fi
 
             echo "===== START FULL BUILD ====="
