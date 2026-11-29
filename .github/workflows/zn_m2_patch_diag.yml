@@ -17,6 +17,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Clone OpenWrt tree
+        run: |
+          git clone --depth 1 -b kernel-6.6.163-upgrade \
+            https://github.com/happyhappytwo/openwrt-66.x.git OpenWrt
+
+      - name: Cache toolchain and downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            OpenWrt/dl
+            OpenWrt/staging_dir
+            OpenWrt/build_dir/toolchain-*
+            OpenWrt/build_dir/host
+            OpenWrt/build_dir/hostpkg
+            OpenWrt/tmp
+          key: zn-m2-6.6.163-toolchain-v1
+          restore-keys: |
+            zn-m2-6.6.163-toolchain-
+
       - name: Init environment
         env:
           DEBIAN_FRONTEND: noninteractive
@@ -32,10 +51,6 @@ jobs:
             set -e
             BASE=$(pwd)
             GW="$BASE/OpenWrt"
-
-            echo "===== CLONE OUR TREE ====="
-            git clone --depth 1 -b kernel-6.6.163-upgrade \
-              https://github.com/happyhappytwo/openwrt-66.x.git "$GW"
 
             echo "===== PREPARE KERNEL 6.6.163 ====="
             curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
