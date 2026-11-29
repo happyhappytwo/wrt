@@ -198,6 +198,8 @@ jobs:
 
             echo "===== VERIFY PPP CHANNEL HELPERS FIX ====="
             if grep -q "int ppp_channel_get_protocol(struct ppp_channel" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "ppp_update_stats" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "ppp_channel_connection_register_notify" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
                grep -q "pppol2tp_get_channel_protocol" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch"; then
               echo "OK: ppp channel helper patch present (l2tp/pppoe/pptp compile dependency)"
             else
