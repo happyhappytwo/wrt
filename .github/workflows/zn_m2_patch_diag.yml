@@ -182,6 +182,13 @@ jobs:
             done
             grep -q "int br_pass_frame_up(struct sk_buff \*skb, bool promisc)" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch" || echo "WARNING: 0604 patch missing br_pass_frame_up export"
 
+            echo "===== VERIFY IPMR ATOMIC_LONG FIX ====="
+            if grep -q "atomic_long_add(pkts_out" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch"; then
+              echo "OK: ipmr/ip6mr stats use atomic_long_add (6.6.163 compatible)"
+            else
+              echo "WARNING: 0604 patch still uses += on atomic_long_t"
+            fi
+
             echo "===== START FULL BUILD ====="
             echo "===== FEEDS UPDATE + INSTALL ====="
             cd "$GW"
