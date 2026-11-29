@@ -1,1 +1,1 @@
-rerun validation with pinctrl remove_new fix
+rerun validation with ubi 6-arg fix (pinctrl + priv_flags_ext already fixed)
