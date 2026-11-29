@@ -74,7 +74,7 @@ update_feeds() {
 
     # 更新 feeds
     ./scripts/feeds clean
-    ./scripts/feeds update -a
+    ./scripts/feeds update -a || true
 }
 
 remove_unwanted_packages() {
@@ -126,7 +126,7 @@ install_small8() {
         adguardhome luci-app-adguardhome ddns-go luci-app-ddns-go taskd luci-lib-xterm luci-lib-taskd \
         luci-app-store quickstart luci-app-quickstart luci-app-istorex luci-app-cloudflarespeedtest \
         luci-theme-argon netdata luci-app-netdata lucky luci-app-lucky luci-app-openclash mihomo \
-        luci-app-mihomo luci-app-homeproxy
+        luci-app-mihomo luci-app-homeproxy || true
 }
 
 install_feeds() {
@@ -137,7 +137,7 @@ install_feeds() {
             if [[ $(basename "$dir") == "small8" ]]; then
                 install_small8
             else
-                ./scripts/feeds install -f -ap $(basename "$dir")
+                ./scripts/feeds install -f -ap $(basename "$dir") || true
             fi
         fi
     done
@@ -376,7 +376,7 @@ main() {
    # remove_something_nss_kmod
    # remove_affinity_script
     fix_build_for_openssl
-    update_ath11k_fw
+#    update_ath11k_fw
     fix_mkpkg_format_invalid
     chanage_cpuusage
    # update_tcping
