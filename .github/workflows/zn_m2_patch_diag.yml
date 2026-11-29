@@ -118,6 +118,14 @@ jobs:
               done
               for p in "$GW/target/linux/qualcommax/patches-6.6"/*.patch; do
                 [ -f "$p" ] || continue
+                bn=$(basename "$p")
+                case "$bn" in
+                  0600-1-qca-nss-ecm-support-CORE.patch|0601-1-qca-add-nss-bridge-mgr-support.patch|0604-1-qca-add-mcs-support.patch)
+                    echo "PROTECTED: $bn"
+                    if apply_patch "$p"; then echo "  applied cleanly"; else echo "  WARNING: protected patch did not apply (kept, not counted as failure)"; fi
+                    continue
+                    ;;
+                esac
                 if apply_patch "$p"; then :; else
                   echo "qualcommax/$(basename "$p")" >> /tmp/failed-round.txt
                   FAILED=$((FAILED + 1))
@@ -158,7 +166,19 @@ jobs:
 
             echo "===== RESTORE ESSENTIAL QCA PATCHES ====="
             for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
-              [ -f "/tmp/keep-qca/$kp" ] && cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
+              if [ -f "/tmp/keep-qca/$kp" ]; then
+                cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
+              else
+                echo "WARNING: $kp was absent at KEEP time (branch may lack it)"
+              fi
+            done
+            echo "===== VERIFY ESSENTIAL PATCHES PRESENT ====="
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+              if [ -f "$GW/target/linux/qualcommax/patches-6.6/$kp" ]; then
+                echo "OK $kp ($(wc -l < "$GW/target/linux/qualcommax/patches-6.6/$kp") lines)"
+              else
+                echo "MISSING $kp"
+              fi
             done
             grep -q "int br_pass_frame_up(struct sk_buff \*skb, bool promisc)" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch" || echo "WARNING: 0604 patch missing br_pass_frame_up export"
 
