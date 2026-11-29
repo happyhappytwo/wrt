@@ -54,6 +54,13 @@ jobs:
             BASE=$(pwd)
             GW="$BASE/OpenWrt"
 
+            echo "===== KEEP ESSENTIAL QCA PATCHES ====="
+            mkdir -p /tmp/keep-qca
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+              cp -f "$GW/target/linux/qualcommax/patches-6.6/$kp" /tmp/keep-qca/ || echo "WARNING: missing $kp"
+            done
+            ls -la /tmp/keep-qca/
+
             echo "===== PREPARE KERNEL 6.6.163 ====="
             curl -sSL -o /tmp/linux.tar.xz "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz"
 
@@ -148,6 +155,12 @@ jobs:
             echo "===== FINAL MANIFEST ====="
             sort -u /tmp/manifest.txt
             cp /tmp/manifest.txt manifest.txt
+
+            echo "===== RESTORE ESSENTIAL QCA PATCHES ====="
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch; do
+              [ -f "/tmp/keep-qca/$kp" ] && cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
+            done
+            grep -q "int br_pass_frame_up(struct sk_buff \*skb, bool promisc)" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch" || echo "WARNING: 0604 patch missing br_pass_frame_up export"
 
             echo "===== START FULL BUILD ====="
             echo "===== FEEDS UPDATE + INSTALL ====="
