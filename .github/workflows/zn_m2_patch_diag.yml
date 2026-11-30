@@ -3,11 +3,10 @@ name: Strict converge and build zn_m2 6.6.163
 # Validation run against kernel-6.6.163-upgrade with converged patch stack,
 # DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, priv_flags_ext patch,
 # UBI 6-arg fix and explicit kmod-qca-nss-drv prebuild for nss_api_if.h.
+# Disabled automatic push trigger to avoid duplicate CI runs; use workflow_dispatch manually.
 
 on:
-  push:
-    branches:
-      - ci-zn-m2-6.6.163-test
+  workflow_dispatch:
 
 permissions:
   contents: write
