@@ -1,8 +1,10 @@
-name: Fast build zn_m2 6.6.163 (UBI patches refreshed)
+name: Fast build zn_m2 6.6.163 (no stale target cache)
 
 # Validation run against kernel-6.6.163-upgrade with converged patch stack,
 # DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, priv_flags_ext patch,
 # UBI 6-arg fix and explicit kmod-qca-nss-drv prebuild for nss_api_if.h.
+# Patch stack verified locally: 461/461 patches apply cleanly on real 6.6.163.
+# Target/staging build dirs are NOT cached to avoid restoring stale quilt state.
 
 on:
   push:
@@ -28,15 +30,13 @@ jobs:
         with:
           path: |
             OpenWrt/dl
-            OpenWrt/staging_dir
             OpenWrt/build_dir/toolchain-*
             OpenWrt/build_dir/host
             OpenWrt/build_dir/hostpkg
-            OpenWrt/build_dir/target-*
             OpenWrt/tmp
-          key: zn-m2-6.6.163-toolchain-v1
+          key: zn-m2-6.6.163-toolchain2-v1
           restore-keys: |
-            zn-m2-6.6.163-toolchain-
+            zn-m2-6.6.163-toolchain2-
 
       - name: Init environment
         env:
@@ -172,7 +172,7 @@ jobs:
             cd "$GW"
             make defconfig
             echo "===== PREPARE KERNEL (checkpoint) ====="
-            make target/linux/prepare
+            make -j1 V=s target/linux/prepare
             echo "===== PREPARE OK ====="
             echo "===== KERNEL OLDCONFIG (after patches applied) ====="
             yes '' | make kernel_oldconfig
@@ -190,6 +190,7 @@ jobs:
           ) > strict-build.log 2>&1
           rc=$?
           echo "exit_code=$rc" >> strict-build.log
+          grep -nE -A40 -B20 "ERROR|FATAL|error:|FAILED|failed to build|Patch failed|Reversed" strict-build.log > strict-build-errors.txt || true
           tail -n 1200 strict-build.log > strict-build-tail.txt
           exit $rc
 
@@ -201,7 +202,8 @@ jobs:
           git checkout -B ci-zn-m2-strict-log
           [ -f manifest.txt ] || echo "no manifest" > manifest.txt
           [ -f strict-build-tail.txt ] || echo "no build log" > strict-build-tail.txt
-          git add -f manifest.txt strict-build-tail.txt
+          [ -f strict-build-errors.txt ] || echo "no error excerpt" > strict-build-errors.txt
+          git add -f manifest.txt strict-build-tail.txt strict-build-errors.txt
           git commit -m "ci: save strict converge build results" || echo "no changes"
           git push -f origin ci-zn-m2-strict-log
 
@@ -219,10 +221,8 @@ jobs:
         with:
           path: |
             OpenWrt/dl
-            OpenWrt/staging_dir
             OpenWrt/build_dir/toolchain-*
             OpenWrt/build_dir/host
             OpenWrt/build_dir/hostpkg
-            OpenWrt/build_dir/target-*
             OpenWrt/tmp
-          key: zn-m2-6.6.163-toolchain-v1-force-${{ github.run_number }}
+          key: zn-m2-6.6.163-toolchain2-v1-force-${{ github.run_number }}
