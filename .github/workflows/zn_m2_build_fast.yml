@@ -1,0 +1,215 @@
+name: Fast build zn_m2 6.6.163 (converged branch)
+
+# Validation run against kernel-6.6.163-upgrade with converged patch stack,
+# DSCPREMARK seed, FAIL_ON_UNCONFIGURED removed, priv_flags_ext patch,
+# UBI 6-arg fix and explicit kmod-qca-nss-drv prebuild for nss_api_if.h.
+
+on:
+  push:
+    branches:
+      - ci-zn-m2-6.6.163-test
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone OpenWrt tree
+        run: |
+          git clone --depth 1 -b kernel-6.6.163-upgrade \
+            https://github.com/happyhappytwo/openwrt-66.x.git OpenWrt
+
+      - name: Cache toolchain and downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            OpenWrt/dl
+            OpenWrt/staging_dir
+            OpenWrt/build_dir/toolchain-*
+            OpenWrt/build_dir/host
+            OpenWrt/build_dir/hostpkg
+            OpenWrt/build_dir/target-*
+            OpenWrt/tmp
+          key: zn-m2-6.6.163-toolchain-v1
+          restore-keys: |
+            zn-m2-6.6.163-toolchain-
+
+      - name: Init environment
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo -E apt -yqq update
+          sudo -E apt -yqq install dos2unix libfuse-dev
+          sudo bash -c 'bash <(curl -sL https://build-scripts.immortalwrt.org/init_build_environment.sh)'
+
+      - name: Converge patch stack and Build
+        run: |
+          set +e
+          (
+            set -e
+            BASE=$(pwd)
+            GW="$BASE/OpenWrt"
+
+            echo "===== KEEP ESSENTIAL QCA PATCHES ====="
+            mkdir -p /tmp/keep-qca
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch 0604-5-vxlan-pppoe-offload-helpers.patch; do
+              cp -f "$GW/target/linux/qualcommax/patches-6.6/$kp" /tmp/keep-qca/ || echo "WARNING: missing $kp"
+            done
+            ls -la /tmp/keep-qca/
+
+            echo "===== PATCH STACK ALREADY CONVERGED IN BRANCH ====="
+            echo "Skipping expensive re-converge loop: patch deletions/replacements "
+            echo "were finalized in commit 5e5d9e3 and are committed in this branch."
+            echo "Using branch patch stack as-is. Protected QCA patches kept in place."
+
+            echo "===== RESTORE ESSENTIAL QCA PATCHES ====="
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch 0604-5-vxlan-pppoe-offload-helpers.patch; do
+              if [ -f "/tmp/keep-qca/$kp" ]; then
+                cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
+              else
+                echo "WARNING: $kp was absent at KEEP time (branch may lack it)"
+              fi
+            done
+            echo "===== VERIFY ESSENTIAL PATCHES PRESENT ====="
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch 0604-5-vxlan-pppoe-offload-helpers.patch; do
+              if [ -f "$GW/target/linux/qualcommax/patches-6.6/$kp" ]; then
+                echo "OK $kp ($(wc -l < "$GW/target/linux/qualcommax/patches-6.6/$kp") lines)"
+              else
+                echo "MISSING $kp"
+              fi
+            done
+            grep -q "int br_pass_frame_up(struct sk_buff \*skb, bool promisc)" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch" || echo "WARNING: 0604 patch missing br_pass_frame_up export"
+
+            echo "===== VERIFY IPMR ATOMIC_LONG FIX ====="
+            if grep -q "atomic_long_add(pkts_out" "$GW/target/linux/qualcommax/patches-6.6/0604-1-qca-add-mcs-support.patch"; then
+              echo "OK: ipmr/ip6mr stats use atomic_long_add (6.6.163 compatible)"
+            else
+              echo "WARNING: 0604 patch still uses += on atomic_long_t"
+            fi
+
+            echo "===== VERIFY BOND_GET_ID FIX ====="
+            if grep -q "int bond_get_id(struct net_device" "$GW/target/linux/qualcommax/patches-6.6/0604-2-bond-get-id-support.patch"; then
+              echo "OK: bond_get_id patch present (qca-nss-clients bridge/lag dependency)"
+            else
+              echo "WARNING: bond_get_id patch missing"
+            fi
+
+            echo "===== VERIFY PPP CHANNEL HELPERS FIX ====="
+            if grep -q "int ppp_channel_get_protocol(struct ppp_channel" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "ppp_update_stats" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "u64_stats_add(&tstats->rx_packets" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "ppp_channel_connection_register_notify" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "pppol2tp_get_channel_protocol" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "int ppp_dev_index(struct ppp_channel" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch"; then
+              echo "OK: ppp channel helper patch present (l2tp/pppoe/pptp compile dependency)"
+            else
+              echo "WARNING: ppp channel helper patch missing"
+            fi
+
+            echo "===== VERIFY PPTP OFFLOAD HELPERS FIX ====="
+            if grep -q "pptp_channel_addressing_get" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_session_enable_offload_mode" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_register_gre_seq_offload_callback" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_offload_mode" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch"; then
+              echo "OK: pptp offload helper patch present (qca-nss-clients pptp compile dependency)"
+            else
+              echo "WARNING: pptp offload helper patch missing"
+            fi
+
+            echo "===== VERIFY VXLAN/PPPOE OFFLOAD HELPERS FIX ====="
+            if grep -q "struct vxlan_fdb_event" "$GW/target/linux/qualcommax/patches-6.6/0604-5-vxlan-pppoe-offload-helpers.patch" && \
+               grep -q "vxlan_fdb_register_notify" "$GW/target/linux/qualcommax/patches-6.6/0604-5-vxlan-pppoe-offload-helpers.patch" && \
+               grep -q "pppoe_channel_addressing_get" "$GW/target/linux/qualcommax/patches-6.6/0604-5-vxlan-pppoe-offload-helpers.patch"; then
+              echo "OK: vxlan/pppoe offload helper patch present (nss-clients vxlanmgr/pppoe compile dependency)"
+            else
+              echo "WARNING: vxlan/pppoe offload helper patch missing"
+            fi
+
+            echo "===== START FULL BUILD ====="
+            echo "===== FEEDS UPDATE + INSTALL ====="
+            cd "$GW"
+            sed -i '/^#/d' feeds.conf.default
+            [ -f include/bpf.mk ] || touch include/bpf.mk
+            ./scripts/feeds clean
+            ./scripts/feeds update -a
+            ./scripts/feeds install -a
+            echo "===== FEEDS DONE ====="
+
+            cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
+
+            echo "===== SEED NSS DRV CONFIG ====="
+            grep -q '^CONFIG_PACKAGE_kmod-qca-nss-drv=' "$GW/.config" || \
+              echo 'CONFIG_PACKAGE_kmod-qca-nss-drv=m' >> "$GW/.config"
+            grep -q '^CONFIG_NSS_DRV_WIFI_MESH_ENABLE=' "$GW/.config" || \
+              echo 'CONFIG_NSS_DRV_WIFI_MESH_ENABLE=y' >> "$GW/.config"
+            echo "seeded: $(grep -E '^CONFIG_PACKAGE_kmod-qca-nss-drv=|^CONFIG_NSS_DRV_WIFI_MESH_ENABLE=' "$GW/.config" | tr '\n' ' ')"
+
+            for cfg in "$GW/target/linux/qualcommax/config-6.6" \
+                       "$GW/target/linux/qualcommax/ipq60xx/config-default" \
+                       "$GW/target/linux/generic/config-6.6"; do
+              [ -f "$cfg" ] || continue
+              grep -q '^CONFIG_NF_CONNTRACK_DSCPREMARK_EXT=' "$cfg" || \
+                echo 'CONFIG_NF_CONNTRACK_DSCPREMARK_EXT=y' >> "$cfg"
+            done
+
+            cd "$GW"
+            make defconfig
+            echo "===== PREPARE KERNEL (checkpoint) ====="
+            make target/linux/prepare
+            echo "===== PREPARE OK ====="
+            echo "===== KERNEL OLDCONFIG (after patches applied) ====="
+            yes '' | make kernel_oldconfig
+            echo "===== OLDCONFIG OK ====="
+
+            echo "===== PREBUILD NSS DRV (provide nss_api_if.h) ====="
+            make -j1 package/feeds/nss_packages/qca-nss-drv/compile || echo "WARNING: nss-drv prebuild failed"
+            echo "===== NSS DRV HEADERS ====="
+            ls -la staging_dir/target-*/usr/include/qca-nss-drv/nss_api_if.h || echo "WARNING: nss_api_if.h still missing"
+
+            make download -j$(nproc)
+            make -j$(nproc) || make -j1 V=s
+            echo "===== BUILD OK ====="
+            ls -la bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin 2>/dev/null || true
+          ) > strict-build.log 2>&1
+          rc=$?
+          echo "exit_code=$rc" >> strict-build.log
+          tail -n 1200 strict-build.log > strict-build-tail.txt
+          exit $rc
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B ci-zn-m2-strict-log
+          [ -f manifest.txt ] || echo "no manifest" > manifest.txt
+          [ -f strict-build-tail.txt ] || echo "no build log" > strict-build-tail.txt
+          git add -f manifest.txt strict-build-tail.txt
+          git commit -m "ci: save strict converge build results" || echo "no changes"
+          git push -f origin ci-zn-m2-strict-log
+
+      - name: Upload firmware
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zn_m2_6_6_163_firmware
+          path: ./OpenWrt/bin/targets/qualcommax/ipq60xx/*squashfs-sysupgrade.bin
+          if-no-files-found: warn
+
+      - name: Force save cache even on failure
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            OpenWrt/dl
+            OpenWrt/staging_dir
+            OpenWrt/build_dir/toolchain-*
+            OpenWrt/build_dir/host
+            OpenWrt/build_dir/hostpkg
+            OpenWrt/build_dir/target-*
+            OpenWrt/tmp
+          key: zn-m2-6.6.163-toolchain-v1-force-${{ github.run_number }}
