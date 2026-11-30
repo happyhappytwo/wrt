@@ -137,6 +137,19 @@ jobs:
             ./scripts/feeds clean
             ./scripts/feeds update -a
             ./scripts/feeds install -a
+            echo "===== REMOVE KCONFIG-RECURSIVE OPTIONAL PACKAGES ====="
+            echo "These packages have upstream self-dependency bugs (PACKAGE_x depends on PACKAGE_x)"
+            echo "and are not used by zn_m2 config; removing their Makefiles avoids recursive dependency."
+            for p in dnsdist dnsdist-full snort3 knot-resolver openappid; do
+              for base in "$GW/package/feeds/packages" "$GW/feeds/packages"; do
+                [ -e "$base/$p" ] && rm -rf "$base/$p"
+              done
+            done
+            echo "removed. remaining check:"
+            for p in dnsdist dnsdist-full snort3 knot-resolver openappid; do
+              [ -e "$GW/package/feeds/packages/$p" ] && echo "STILL PRESENT: $p"
+            done
+
             echo "===== FEEDS DONE ====="
 
             cp -f "$BASE/deconfig/zn_m2_libwrt.config" "$GW/.config"
