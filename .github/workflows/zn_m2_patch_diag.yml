@@ -56,7 +56,7 @@ jobs:
 
             echo "===== KEEP ESSENTIAL QCA PATCHES ====="
             mkdir -p /tmp/keep-qca
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch; do
               cp -f "$GW/target/linux/qualcommax/patches-6.6/$kp" /tmp/keep-qca/ || echo "WARNING: missing $kp"
             done
             ls -la /tmp/keep-qca/
@@ -120,7 +120,7 @@ jobs:
                 [ -f "$p" ] || continue
                 bn=$(basename "$p")
                 case "$bn" in
-                  0600-1-qca-nss-ecm-support-CORE.patch|0601-1-qca-add-nss-bridge-mgr-support.patch|0604-1-qca-add-mcs-support.patch|0604-2-bond-get-id-support.patch|0604-3-ppp-channel-helpers.patch)
+                  0600-1-qca-nss-ecm-support-CORE.patch|0601-1-qca-add-nss-bridge-mgr-support.patch|0604-1-qca-add-mcs-support.patch|0604-2-bond-get-id-support.patch|0604-3-ppp-channel-helpers.patch|0604-4-pptp-offload-helpers.patch)
                     echo "PROTECTED: $bn"
                     if apply_patch "$p"; then echo "  applied cleanly"; else echo "  WARNING: protected patch did not apply (kept, not counted as failure)"; fi
                     continue
@@ -165,7 +165,7 @@ jobs:
             cp /tmp/manifest.txt manifest.txt
 
             echo "===== RESTORE ESSENTIAL QCA PATCHES ====="
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch; do
               if [ -f "/tmp/keep-qca/$kp" ]; then
                 cp -f "/tmp/keep-qca/$kp" "$GW/target/linux/qualcommax/patches-6.6/$kp"
               else
@@ -173,7 +173,7 @@ jobs:
               fi
             done
             echo "===== VERIFY ESSENTIAL PATCHES PRESENT ====="
-            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch; do
+            for kp in 0600-1-qca-nss-ecm-support-CORE.patch 0601-1-qca-add-nss-bridge-mgr-support.patch 0604-1-qca-add-mcs-support.patch 0604-2-bond-get-id-support.patch 0604-3-ppp-channel-helpers.patch 0604-4-pptp-offload-helpers.patch; do
               if [ -f "$GW/target/linux/qualcommax/patches-6.6/$kp" ]; then
                 echo "OK $kp ($(wc -l < "$GW/target/linux/qualcommax/patches-6.6/$kp") lines)"
               else
@@ -201,10 +201,21 @@ jobs:
                grep -q "ppp_update_stats" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
                grep -q "u64_stats_add(&tstats->rx_packets" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
                grep -q "ppp_channel_connection_register_notify" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
-               grep -q "pppol2tp_get_channel_protocol" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch"; then
+               grep -q "pppol2tp_get_channel_protocol" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch" && \
+               grep -q "int ppp_dev_index(struct ppp_channel" "$GW/target/linux/qualcommax/patches-6.6/0604-3-ppp-channel-helpers.patch"; then
               echo "OK: ppp channel helper patch present (l2tp/pppoe/pptp compile dependency)"
             else
               echo "WARNING: ppp channel helper patch missing"
+            fi
+
+            echo "===== VERIFY PPTP OFFLOAD HELPERS FIX ====="
+            if grep -q "pptp_channel_addressing_get" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_session_enable_offload_mode" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_register_gre_seq_offload_callback" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch" && \
+               grep -q "pptp_offload_mode" "$GW/target/linux/qualcommax/patches-6.6/0604-4-pptp-offload-helpers.patch"; then
+              echo "OK: pptp offload helper patch present (qca-nss-clients pptp compile dependency)"
+            else
+              echo "WARNING: pptp offload helper patch missing"
             fi
 
             echo "===== START FULL BUILD ====="
