@@ -5,6 +5,7 @@ name: Fast build zn_m2 6.6.163 (no stale target cache)
 # UBI 6-arg fix and explicit kmod-qca-nss-drv prebuild for nss_api_if.h.
 # Patch stack verified locally: 461/461 patches apply cleanly on real 6.6.163.
 # Target/staging build dirs are NOT cached to avoid restoring stale quilt state.
+# r28: pptp_unregister_gre_seq_offload_callback signature aligned to int in kernel branch.
 
 on:
   push:
