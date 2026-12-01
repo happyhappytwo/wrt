@@ -1,0 +1,1184 @@
+3668-patching file net/ipv4/fib_trie.c
+3669-Hunk #1 succeeded at 2765 (offset -18 lines).
+3670-patching file net/ipv4/ipmr.c
+3671-Hunk #1 succeeded at 190 (offset 10 lines).
+3672-patching file net/ipv6/fib6_rules.c
+3673-patching file net/ipv6/ip6mr.c
+3674-Hunk #1 succeeded at 180 (offset 10 lines).
+3675-patching file net/ipv6/route.c
+3676-Hunk #3 succeeded at 1105 (offset 51 lines).
+3677-Hunk #4 succeeded at 1141 (offset 51 lines).
+3678-Hunk #5 succeeded at 4632 (offset 67 lines).
+3679-Hunk #6 succeeded at 5137 (offset 70 lines).
+3680-Hunk #7 succeeded at 6413 (offset 98 lines).
+3681-Hunk #8 succeeded at 6426 (offset 98 lines).
+3682-Hunk #9 succeeded at 6627 (offset 98 lines).
+3683-Hunk #10 succeeded at 6639 (offset 98 lines).
+3684-Hunk #11 succeeded at 6680 (offset 98 lines).
+3685-Hunk #12 succeeded at 6701 (offset 98 lines).
+3686-Hunk #13 succeeded at 6785 (offset 98 lines).
+3687-
+3688:Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/671-net-provide-defines-for-_POLICY_FAILED-until-all-cod.patch using plaintext: 
+3689-patching file include/uapi/linux/fib_rules.h
+3690-patching file include/uapi/linux/icmpv6.h
+3691-patching file include/uapi/linux/rtnetlink.h
+3692-
+3693-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/680-net-add-TCP-fraglist-GRO-support.patch using plaintext: 
+3694-patching file include/net/tcp.h
+3695-Hunk #1 succeeded at 2130 (offset 7 lines).
+3696-patching file net/ipv4/tcp_offload.c
+3697-Hunk #2 succeeded at 370 (offset 6 lines).
+3698-Hunk #3 succeeded at 404 (offset 6 lines).
+3699-Hunk #4 succeeded at 427 (offset 6 lines).
+3700-Hunk #5 succeeded at 486 (offset 6 lines).
+3701-patching file net/ipv6/tcpv6_offload.c
+3702-
+3703-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/683-of_net-add-mac-address-to-of-tree.patch using plaintext: 
+3704-patching file net/core/of_net.c
+3705-
+3706-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/700-netfilter-nft_flow_offload-handle-netdevice-events-f.patch using plaintext: 
+3707-patching file net/netfilter/nf_flow_table_core.c
+3708-Hunk #1 succeeded at 779 (offset 113 lines).
+3709-Hunk #2 succeeded at 808 (offset 113 lines).
+3710-Hunk #3 succeeded at 823 (offset 113 lines).
+3711-patching file net/netfilter/nft_flow_offload.c
+3712-Hunk #1 succeeded at 498 (offset 7 lines).
+3713-
+3714-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/701-netfilter-nf_tables-ignore-EOPNOTSUPP-on-flowtable-d.patch using plaintext: 
+3715-patching file net/netfilter/nf_tables_api.c
+3716-Hunk #1 succeeded at 8440 (offset 172 lines).
+3717-
+3718-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/702-net-ethernet-mtk_eth_soc-enable-threaded-NAPI.patch using plaintext: 
+3719-patching file drivers/net/ethernet/mediatek/mtk_eth_soc.c
+3720-Hunk #1 succeeded at 5045 (offset -63 lines).
+3721-
+3722-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/703-phy-add-detach-callback-to-struct-phy_driver.patch using plaintext: 
+3723-patching file drivers/net/phy/phy_device.c
+3724-Hunk #1 succeeded at 1939 with fuzz 2 (offset 29 lines).
+3725-patching file include/linux/phy.h
+3726-Hunk #1 succeeded at 976 (offset -3 lines).
+3727-
+3728-Applying /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/pending-6.6/705-net-dsa-tag_mtk-add-padding-for-tx-packets.patch using plaintext: 
+--
+5114-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/tmp/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin'
+5115-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/tmp/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin'
+5116-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin.gz'
+5117-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin.gz'
+5118-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin'
+5119-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin'
+5120-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/json_info_files/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin.json'
+5121-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/json_info_files/openwrt-qualcommax-ipq60xx-jdcloud_ax6600-squashfs-sysupgrade.bin.json'
+5122-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/tmp/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin'
+5123-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/tmp/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin'
+5124-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin.gz'
+5125-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin.gz'
+5126-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin'
+5127-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin'
+5128-Makefile:41: warning: overriding recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/json_info_files/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin.json'
+5129-Makefile:41: warning: ignoring old recipe for target '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/json_info_files/openwrt-qualcommax-ipq60xx-redmi_ax5-jdcloud-squashfs-sysupgrade.bin.json'
+5130-time: target/linux/prereq#0.05#0.02#0.08
+5131-WARNING: your configuration is out of sync. Please run make menuconfig, oldconfig or defconfig!
+5132- make[1] package/feeds/nss_packages/qca-nss-drv/compile
+5133- make[2] -C package/kernel/qca-ssdk compile
+5134:    ERROR: package/kernel/qca-ssdk failed to build.
+5135-make -r package/feeds/nss_packages/qca-nss-drv/compile: build failed. Please re-run make with -j1 V=s or V=sc for a higher verbosity level to see what's going on
+5136-make: *** [/home/runner/work/wrt/wrt/OpenWrt/include/toplevel.mk:248: package/feeds/nss_packages/qca-nss-drv/compile] Error 1
+5137-WARNING: nss-drv prebuild failed
+5138-===== NSS DRV HEADERS =====
+5139-ls: cannot access 'staging_dir/target-*/usr/include/qca-nss-drv/nss_api_if.h': No such file or directory
+5140-WARNING: nss_api_if.h still missing
+5141-WARNING: Makefile 'package/feeds/luci/luci-app-homeproxy/Makefile' has a dependency on 'ucode-mod-digest', which does not exist
+5142-WARNING: Makefile 'package/feeds/packages/netatalk/Makefile' has a dependency on 'kmod-appletalk', which does not exist
+5143-WARNING: Makefile 'package/feeds/packages/netatalk/Makefile' has a dependency on 'kmod-appletalk', which does not exist
+5144- make[1] tools/download
+5145- make[2] -C tools/autoconf download
+5146- make[2] -C tools/automake download
+5147- make[2] -C tools/autoconf-archive download
+5148- make[2] -C tools/bc download
+5149- make[2] -C tools/bison download
+5150- make[2] -C tools/cmake download
+5151- make[2] -C tools/cpio download
+5152- make[2] -C tools/dosfstools download
+5153- make[2] -C tools/elfutils download
+5154- make[2] -C tools/e2fsprogs download
+5155- make[2] -C tools/expat download
+5156- make[2] -C tools/fakeroot download
+5157- make[2] -C tools/findutils download
+5158- make[2] -C tools/firmware-utils download
+5159- make[2] -C tools/flex download
+5160- make[2] -C tools/gnulib download
+5161- make[2] -C tools/gengetopt download
+5162- make[2] -C tools/libressl download
+5163- make[2] -C tools/libtool download
+5164- make[2] -C tools/lzma download
+5165- make[2] -C tools/m4 download
+5166- make[2] -C tools/make-ext4fs download
+5167- make[2] -C tools/meson download
+5168- make[2] -C tools/missing-macros download
+5169- make[2] -C tools/mkimage download
+5170- make[2] -C tools/mklibs download
+5171- make[2] -C tools/mtd-utils download
+5172- make[2] -C tools/mtools download
+5173- make[2] -C tools/ninja download
+5174- make[2] -C tools/padjffs2 download
+--
+5584- make[3] -C package/boot/uboot-envtools compile
+5585- make[3] -C feeds/luci/applications/luci-app-package-manager compile
+5586- make[3] -C feeds/luci/applications/luci-app-firewall compile
+5587- make[3] -C feeds/luci/modules/luci-mod-network compile
+5588- make[3] -C feeds/luci/modules/luci-mod-status compile
+5589- make[3] -C feeds/luci/modules/luci-mod-system compile
+5590- make[3] -C feeds/luci/themes/luci-theme-bootstrap compile
+5591- make[3] -C feeds/luci/applications/luci-app-ddns compile
+5592- make[3] -C feeds/luci/applications/luci-app-sqm compile
+5593- make[3] -C feeds/luci/applications/luci-app-ttyd compile
+5594- make[3] -C feeds/luci/applications/luci-app-upnp compile
+5595- make[3] -C feeds/luci/applications/luci-app-wol compile
+5596- make[3] -C feeds/luci/modules/luci-lua-runtime compile
+5597- make[3] -C package/kernel/mac80211 compile
+5598- make[3] -C feeds/luci/modules/luci-mod-admin-full compile
+5599- make[3] -C feeds/luci/modules/luci-compat compile
+5600- make[3] -C feeds/luci/libs/luci-lib-ipkg compile
+5601- make[3] -C feeds/luci/collections/luci-light compile
+5602- make[3] -C feeds/luci/collections/luci compile
+5603- make[3] -C package/emortal/default-settings compile
+5604:    ERROR: package/kernel/mac80211 failed to build (build variant: regular).
+5605-make -r world: build failed. Please re-run make with -j1 V=s or V=sc for a higher verbosity level to see what's going on
+5606-make: *** [/home/runner/work/wrt/wrt/OpenWrt/include/toplevel.mk:248: world] Error 1
+5607-WARNING: Makefile 'package/feeds/luci/luci-app-homeproxy/Makefile' has a dependency on 'ucode-mod-digest', which does not exist
+5608-WARNING: Makefile 'package/feeds/packages/netatalk/Makefile' has a dependency on 'kmod-appletalk', which does not exist
+5609-WARNING: Makefile 'package/feeds/packages/netatalk/Makefile' has a dependency on 'kmod-appletalk', which does not exist
+5610-make[2]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/scripts/config'
+5611-make[2]: 'conf' is up to date.
+5612-make[2]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/scripts/config'
+5613-WARNING: your configuration is out of sync. Please run make menuconfig, oldconfig or defconfig!
+5614-make[1]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt'
+5615-make[2]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt'
+5616-+ mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl
+5617-+ cd /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl
+5618-+ mkdir -p bin lib stamp usr/include usr/lib
+5619-mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/stamp
+5620-touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/.prepared
+5621-make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/target/linux'
+5622-make[4]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/target/linux/qualcommax'
+5623-rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/localversion
+5624-/home/runner/work/wrt/wrt/OpenWrt/scripts/kconfig.pl  + + /home/runner/work/wrt/wrt/OpenWrt/target/linux/generic/config-6.6 /home/runner/work/wrt/wrt/OpenWrt/target/linux/qualcommax/config-6.6 /home/runner/work/wrt/wrt/OpenWrt/target/linux/qualcommax/ipq60xx/config-default > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target
+5625-awk '/^(#[[:space:]]+)?CONFIG_KERNEL/{sub("CONFIG_KERNEL_","CONFIG_");print}' /home/runner/work/wrt/wrt/OpenWrt/.config >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target
+5626-echo "# CONFIG_KALLSYMS_EXTRA_PASS is not set" >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target
+5627-echo "# CONFIG_KALLSYMS_ALL is not set" >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target
+5628-echo "CONFIG_KALLSYMS_UNCOMPRESSED=y" >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target
+5629-/home/runner/work/wrt/wrt/OpenWrt/scripts/package-metadata.pl kconfig /home/runner/work/wrt/wrt/OpenWrt/tmp/.packageinfo /home/runner/work/wrt/wrt/OpenWrt/.config 6.6 > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.override
+5630-/home/runner/work/wrt/wrt/OpenWrt/scripts/kconfig.pl 'm+' '+' /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.target /dev/null /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.override > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set
+5631-mv /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.old
+5632-grep -v INITRAMFS /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.old > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set
+5633-echo 'CONFIG_INITRAMFS_SOURCE=""' >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set
+5634-echo '# CONFIG_INITRAMFS_FORCE is not set' >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set
+5635-echo "# CONFIG_INITRAMFS_PRESERVE_MTIME is not set" >> /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set
+5636-rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/modules
+5637-cmp -s /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.prev || { cp /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config; cp /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.prev; }
+5638-export MAKEFLAGS= ; [ -d /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/user_headers ] || make -C /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163 KCFLAGS="-fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/include  -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Tue Dec  1 14:22:35 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.163  INSTALL_HDR_PATH=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/user_headers headers_install
+5639-grep '=[ym]' /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.config.set | LC_ALL=C sort | /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/mkhash md5 > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.vermagic
+5640-touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/.configured
+5641-rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/vmlinux /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163/System.map
+5642-make -C /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163 KCFLAGS="-fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/include  -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Tue Dec  1 14:22:35 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.163 Image modules
+5643-make[5]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163'
+5644-  LD      .tmp_vmlinux.kallsyms1
+--
+12375-      ./inttypes.in.h > inttypes.h-t
+12376-mv inttypes.h-t inttypes.h
+12377-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12378-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12379-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12380-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12381-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12382-      -e 's|@''NEXT_LIMITS_H''@|<limits.h>|g' \
+12383-      ./limits.in.h > limits.h-t
+12384-mv limits.h-t limits.h
+12385-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12386-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12387-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12388-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12389-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12390-      -e 's|@''NEXT_NETDB_H''@|<netdb.h>|g' \
+12391-      -e 's|@''HAVE_NETDB_H''@|1|g' \
+12392-      -e 's/@''GNULIB_GETADDRINFO''@/0/g' \
+12393-      -e 's|@''HAVE_STRUCT_ADDRINFO''@|1|g' \
+12394-      -e 's|@''HAVE_DECL_FREEADDRINFO''@|1|g' \
+12395:      -e 's|@''HAVE_DECL_GAI_STRERROR''@|1|g' \
+12396-      -e 's|@''HAVE_DECL_GETADDRINFO''@|1|g' \
+12397-      -e 's|@''HAVE_DECL_GETNAMEINFO''@|1|g' \
+12398:      -e 's|@''REPLACE_GAI_STRERROR''@|0|g' \
+12399-      -e 's|@''REPLACE_GETADDRINFO''@|0|g' \
+12400-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+12401-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+12402-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+12403-      ./netdb.in.h > netdb.h-t
+12404-mv netdb.h-t netdb.h
+12405-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12406-  ./stdckdint.in.h > stdckdint.h-t
+12407-mv stdckdint.h-t stdckdint.h
+12408-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12409-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12410-      -e 's/@''HAVE_STDINT_H''@/1/g' \
+12411-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12412-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12413-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12414-      -e 's|@''NEXT_STDINT_H''@|<stdint.h>|g' \
+12415-      -e 's/@''HAVE_C99_STDINT_H''@/1/g' \
+12416-      -e 's/@''HAVE_SYS_TYPES_H''@/1/g' \
+12417-      -e 's/@''HAVE_INTTYPES_H''@/1/g' \
+12418-      -e 's/@''HAVE_SYS_INTTYPES_H''@/0/g' \
+12419-      -e 's/@''HAVE_SYS_BITYPES_H''@/0/g' \
+12420-      -e 's/@''HAVE_WCHAR_H''@/1/g' \
+12421-      -e 's/@''APPLE_UNIVERSAL_BUILD''@/0/g' \
+12422-      -e 's/@''BITSIZEOF_PTRDIFF_T''@//g' \
+12423-      -e 's/@''PTRDIFF_T_SUFFIX''@//g' \
+12424-      -e 's/@''BITSIZEOF_SIG_ATOMIC_T''@//g' \
+12425-      -e 's/@''HAVE_SIGNED_SIG_ATOMIC_T''@//g' \
+12426-      -e 's/@''SIG_ATOMIC_T_SUFFIX''@//g' \
+12427-      -e 's/@''BITSIZEOF_SIZE_T''@//g' \
+12428-      -e 's/@''SIZE_T_SUFFIX''@//g' \
+12429-      -e 's/@''BITSIZEOF_WCHAR_T''@//g' \
+12430-      -e 's/@''HAVE_SIGNED_WCHAR_T''@//g' \
+12431-      -e 's/@''WCHAR_T_SUFFIX''@//g' \
+12432-      -e 's/@''BITSIZEOF_WINT_T''@//g' \
+12433-      -e 's/@''HAVE_SIGNED_WINT_T''@//g' \
+12434-      -e 's/@''WINT_T_SUFFIX''@//g' \
+12435-      -e 's/@''GNULIBHEADERS_OVERRIDE_WINT_T''@/0/g' \
+12436-      ./stdint.in.h > stdint.h-t
+12437-mv stdint.h-t stdint.h
+12438-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+--
+12452-      -e 's/@''GNULIB_FPRINTF''@/1/g' \
+12453-      -e 's/@''GNULIB_FPRINTF_POSIX''@/0/g' \
+12454-      -e 's/@''GNULIB_FPURGE''@/0/g' \
+12455-      -e 's/@''GNULIB_FPUTC''@/1/g' \
+12456-      -e 's/@''GNULIB_FPUTS''@/1/g' \
+12457-      -e 's/@''GNULIB_FREAD''@/1/g' \
+12458-      -e 's/@''GNULIB_FREOPEN''@/0/g' \
+12459-      -e 's/@''GNULIB_FSCANF''@/1/g' \
+12460-      -e 's/@''GNULIB_FSEEK''@/0/g' \
+12461-      -e 's/@''GNULIB_FSEEKO''@/0/g' \
+12462-      -e 's/@''GNULIB_FTELL''@/1/g' \
+12463-      -e 's/@''GNULIB_FTELLO''@/1/g' \
+12464-      -e 's/@''GNULIB_FWRITE''@/1/g' \
+12465-      -e 's/@''GNULIB_GETC''@/1/g' \
+12466-      -e 's/@''GNULIB_GETCHAR''@/1/g' \
+12467-      -e 's/@''GNULIB_GETDELIM''@/1/g' \
+12468-      -e 's/@''GNULIB_GETLINE''@/1/g' \
+12469-      -e 's/@''GNULIB_OBSTACK_PRINTF''@/0/g' \
+12470-      -e 's/@''GNULIB_OBSTACK_PRINTF_POSIX''@/0/g' \
+12471-      -e 's/@''GNULIB_PCLOSE''@/0/g' \
+12472:      -e 's/@''GNULIB_PERROR''@/0/g' \
+12473-      -e 's/@''GNULIB_POPEN''@/0/g' \
+12474-      -e 's/@''GNULIB_PRINTF''@/1/g' \
+12475-      -e 's/@''GNULIB_PRINTF_POSIX''@/0/g' \
+12476-      -e 's/@''GNULIB_PUTC''@/1/g' \
+12477-      -e 's/@''GNULIB_PUTCHAR''@/1/g' \
+12478-      -e 's/@''GNULIB_PUTS''@/1/g' \
+12479-      -e 's/@''GNULIB_REMOVE''@/0/g' \
+12480-      -e 's/@''GNULIB_RENAME''@/0/g' \
+12481-      -e 's/@''GNULIB_RENAMEAT''@/0/g' \
+12482-      -e 's/@''GNULIB_SCANF''@/1/g' \
+12483-      -e 's/@''GNULIB_SNPRINTF''@/1/g' \
+12484-      -e 's/@''GNULIB_SPRINTF_POSIX''@/0/g' \
+12485-      -e 's/@''GNULIB_STDIO_H_NONBLOCKING''@/0/g' \
+12486-      -e 's/@''GNULIB_STDIO_H_SIGPIPE''@/0/g' \
+12487-      -e 's/@''GNULIB_TMPFILE''@/0/g' \
+12488-      -e 's/@''GNULIB_VASPRINTF''@/1/g' \
+12489-      -e 's/@''GNULIB_VDPRINTF''@/0/g' \
+12490-      -e 's/@''GNULIB_VFPRINTF''@/1/g' \
+12491-      -e 's/@''GNULIB_VFPRINTF_POSIX''@/0/g' \
+12492-      -e 's/@''GNULIB_VFSCANF''@/0/g' \
+12493-      -e 's/@''GNULIB_VSCANF''@/0/g' \
+12494-      -e 's/@''GNULIB_VPRINTF''@/1/g' \
+12495-      -e 's/@''GNULIB_VPRINTF_POSIX''@/0/g' \
+12496-      -e 's/@''GNULIB_VSNPRINTF''@/1/g' \
+12497-      -e 's/@''GNULIB_VSPRINTF_POSIX''@/0/g' \
+12498-      -e 's/@''GNULIB_MDA_FCLOSEALL''@/1/g' \
+12499-      -e 's/@''GNULIB_MDA_FDOPEN''@/1/g' \
+12500-      -e 's/@''GNULIB_MDA_FILENO''@/1/g' \
+12501-      -e 's/@''GNULIB_MDA_GETW''@/1/g' \
+12502-      -e 's/@''GNULIB_MDA_PUTW''@/1/g' \
+12503-      -e 's/@''GNULIB_MDA_TEMPNAM''@/1/g' \
+12504-      < ./stdio.in.h | \
+12505-  sed -e 's|@''HAVE_DECL_FCLOSEALL''@|0|g' \
+12506-      -e 's|@''HAVE_DECL_FPURGE''@|1|g' \
+12507-      -e 's|@''HAVE_DECL_FSEEKO''@|1|g' \
+12508-      -e 's|@''HAVE_DECL_FTELLO''@|1|g' \
+12509-      -e 's|@''HAVE_DECL_GETDELIM''@|1|g' \
+12510-      -e 's|@''HAVE_DECL_GETLINE''@|1|g' \
+12511-      -e 's|@''HAVE_DECL_GETW''@|1|g' \
+12512-      -e 's|@''HAVE_DECL_OBSTACK_PRINTF''@|1|g' \
+--
+12520-      -e 's|@''HAVE_POPEN''@|1|g' \
+12521-      -e 's|@''HAVE_RENAMEAT''@|1|g' \
+12522-      -e 's|@''HAVE_VASPRINTF''@|1|g' \
+12523-      -e 's|@''HAVE_VDPRINTF''@|1|g' \
+12524-      -e 's|@''REPLACE_DPRINTF''@|0|g' \
+12525-      -e 's|@''REPLACE_FCLOSE''@|0|g' \
+12526-      -e 's|@''REPLACE_FDOPEN''@|0|g' \
+12527-      -e 's|@''REPLACE_FFLUSH''@|0|g' \
+12528-      -e 's|@''REPLACE_FOPEN''@|0|g' \
+12529-      -e 's|@''REPLACE_FOPEN_FOR_FOPEN_GNU''@|0|g' \
+12530-      -e 's|@''REPLACE_FPRINTF''@|0|g' \
+12531-      -e 's|@''REPLACE_FPURGE''@|0|g' \
+12532-      -e 's|@''REPLACE_FREOPEN''@|0|g' \
+12533-      -e 's|@''REPLACE_FSEEK''@|1|g' \
+12534-      -e 's|@''REPLACE_FSEEKO''@|1|g' \
+12535-      -e 's|@''REPLACE_FTELL''@|0|g' \
+12536-      -e 's|@''REPLACE_FTELLO''@|0|g' \
+12537-      -e 's|@''REPLACE_GETDELIM''@|1|g' \
+12538-      -e 's|@''REPLACE_GETLINE''@|1|g' \
+12539-      -e 's|@''REPLACE_OBSTACK_PRINTF''@|0|g' \
+12540:      -e 's|@''REPLACE_PERROR''@|1|g' \
+12541-      -e 's|@''REPLACE_POPEN''@|0|g' \
+12542-      -e 's|@''REPLACE_PRINTF''@|0|g' \
+12543-      -e 's|@''REPLACE_REMOVE''@|0|g' \
+12544-      -e 's|@''REPLACE_RENAME''@|0|g' \
+12545-      -e 's|@''REPLACE_RENAMEAT''@|0|g' \
+12546-      -e 's|@''REPLACE_SNPRINTF''@|0|g' \
+12547-      -e 's|@''REPLACE_SPRINTF''@|0|g' \
+12548-      -e 's|@''REPLACE_STDIO_READ_FUNCS''@|0|g' \
+12549-      -e 's|@''REPLACE_STDIO_WRITE_FUNCS''@|0|g' \
+12550-      -e 's|@''REPLACE_TMPFILE''@|0|g' \
+12551-      -e 's|@''REPLACE_VASPRINTF''@|0|g' \
+12552-      -e 's|@''REPLACE_VDPRINTF''@|0|g' \
+12553-      -e 's|@''REPLACE_VFPRINTF''@|0|g' \
+12554-      -e 's|@''REPLACE_VPRINTF''@|0|g' \
+12555-      -e 's|@''REPLACE_VSNPRINTF''@|0|g' \
+12556-      -e 's|@''REPLACE_VSPRINTF''@|0|g' \
+12557-      -e 's|@''ASM_SYMBOL_PREFIX''@||g' \
+12558-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+12559-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+12560-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+12561-      > stdio.h-t
+12562-mv stdio.h-t stdio.h
+12563-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12564-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12565-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12566-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12567-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12568-      -e 's|@''NEXT_STDLIB_H''@|<stdlib.h>|g' \
+12569-      -e 's/@''GNULIB__EXIT''@/0/g' \
+12570-      -e 's/@''GNULIB_ALIGNED_ALLOC''@/0/g' \
+12571-      -e 's/@''GNULIB_ATOLL''@/0/g' \
+12572-      -e 's/@''GNULIB_CALLOC_GNU''@/0/g' \
+12573-      -e 's/@''GNULIB_CALLOC_POSIX''@/0/g' \
+12574-      -e 's/@''GNULIB_CANONICALIZE_FILE_NAME''@/1/g' \
+12575-      -e 's/@''GNULIB_FREE_POSIX''@/1/g' \
+12576-      -e 's/@''GNULIB_GETLOADAVG''@/0/g' \
+12577-      -e 's/@''GNULIB_GETPROGNAME''@/0/g' \
+12578-      -e 's/@''GNULIB_GETSUBOPT''@/0/g' \
+12579-      -e 's/@''GNULIB_GRANTPT''@/0/g' \
+12580-      -e 's/@''GNULIB_MALLOC_GNU''@/0/g' \
+--
+12728-      -e 's/@''GNULIB_MBSSEP''@/0/g' \
+12729-      -e 's/@''GNULIB_MBSTOK_R''@/0/g' \
+12730-      -e 's/@''GNULIB_MEMCHR''@/1/g' \
+12731-      -e 's/@''GNULIB_MEMMEM''@/1/g' \
+12732-      -e 's/@''GNULIB_MEMPCPY''@/1/g' \
+12733-      -e 's/@''GNULIB_MEMRCHR''@/0/g' \
+12734-      -e 's/@''GNULIB_MEMSET_EXPLICIT''@/1/g' \
+12735-      -e 's/@''GNULIB_RAWMEMCHR''@/1/g' \
+12736-      -e 's/@''GNULIB_STPCPY''@/1/g' \
+12737-      -e 's/@''GNULIB_STPNCPY''@/0/g' \
+12738-      -e 's/@''GNULIB_STRCHRNUL''@/0/g' \
+12739-      -e 's/@''GNULIB_STRDUP''@/1/g' \
+12740-      -e 's/@''GNULIB_STRNCAT''@/0/g' \
+12741-      -e 's/@''GNULIB_STRNDUP''@/1/g' \
+12742-      -e 's/@''GNULIB_STRNLEN''@/1/g' \
+12743-      -e 's/@''GNULIB_STRPBRK''@/0/g' \
+12744-      -e 's/@''GNULIB_STRSEP''@/0/g' \
+12745-      -e 's/@''GNULIB_STRSTR''@/0/g' \
+12746-      -e 's/@''GNULIB_STRCASESTR''@/0/g' \
+12747-      -e 's/@''GNULIB_STRTOK_R''@/1/g' \
+12748:      -e 's/@''GNULIB_STRERROR''@/0/g' \
+12749:      -e 's/@''GNULIB_STRERROR_R''@/0/g' \
+12750:      -e 's/@''GNULIB_STRERRORNAME_NP''@/0/g' \
+12751-      -e 's/@''GNULIB_SIGABBREV_NP''@/0/g' \
+12752-      -e 's/@''GNULIB_SIGDESCR_NP''@/0/g' \
+12753-      -e 's/@''GNULIB_STRSIGNAL''@/0/g' \
+12754-      -e 's/@''GNULIB_STRVERSCMP''@/1/g' \
+12755-      -e 's/@''GNULIB_MDA_MEMCCPY''@/1/g' \
+12756-      -e 's/@''GNULIB_MDA_STRDUP''@/1/g' \
+12757-      -e 's/@''GNULIB_FREE_POSIX''@/1/g' \
+12758-      < ./string.in.h | \
+12759-  sed -e 's|@''HAVE_EXPLICIT_BZERO''@|1|g' \
+12760-      -e 's|@''HAVE_FFSL''@|1|g' \
+12761-      -e 's|@''HAVE_FFSLL''@|1|g' \
+12762-      -e 's|@''HAVE_MBSLEN''@|0|g' \
+12763-      -e 's|@''HAVE_DECL_MEMMEM''@|1|g' \
+12764-      -e 's|@''HAVE_MEMPCPY''@|1|g' \
+12765-      -e 's|@''HAVE_DECL_MEMRCHR''@|1|g' \
+12766-      -e 's|@''HAVE_MEMSET_EXPLICIT''@|0|g' \
+12767-      -e 's|@''HAVE_RAWMEMCHR''@|0|g' \
+12768-      -e 's|@''HAVE_STPCPY''@|1|g' \
+12769-      -e 's|@''HAVE_STPNCPY''@|1|g' \
+12770-      -e 's|@''HAVE_STRCHRNUL''@|1|g' \
+12771-      -e 's|@''HAVE_DECL_STRDUP''@|1|g' \
+12772-      -e 's|@''HAVE_DECL_STRNDUP''@|1|g' \
+12773-      -e 's|@''HAVE_DECL_STRNLEN''@|1|g' \
+12774-      -e 's|@''HAVE_STRPBRK''@|1|g' \
+12775-      -e 's|@''HAVE_STRSEP''@|1|g' \
+12776-      -e 's|@''HAVE_STRCASESTR''@|1|g' \
+12777-      -e 's|@''HAVE_DECL_STRTOK_R''@|1|g' \
+12778:      -e 's|@''HAVE_DECL_STRERROR_R''@|1|g' \
+12779:      -e 's|@''HAVE_STRERRORNAME_NP''@|1|g' \
+12780-      -e 's|@''HAVE_SIGABBREV_NP''@|1|g' \
+12781-      -e 's|@''HAVE_SIGDESCR_NP''@|1|g' \
+12782-      -e 's|@''HAVE_DECL_STRSIGNAL''@|1|g' \
+12783-      -e 's|@''HAVE_STRVERSCMP''@|1|g' \
+12784-      -e 's|@''REPLACE_FFSLL''@|0|g' \
+12785-      -e 's|@''REPLACE_MEMCHR''@|1|g' \
+12786-      -e 's|@''REPLACE_MEMMEM''@|0|g' \
+12787-      -e 's|@''REPLACE_MEMPCPY''@|0|g' \
+12788-      -e 's|@''REPLACE_FREE''@|1|g' \
+12789-      -e 's|@''REPLACE_STPCPY''@|0|g' \
+12790-      -e 's|@''REPLACE_STPNCPY''@|0|g' \
+12791-      -e 's|@''REPLACE_STRCHRNUL''@|0|g' \
+12792-      -e 's|@''REPLACE_STRDUP''@|0|g' \
+12793-      -e 's|@''REPLACE_STRNCAT''@|0|g' \
+12794-      -e 's|@''REPLACE_STRNDUP''@|0|g' \
+12795-      -e 's|@''REPLACE_STRNLEN''@|0|g' \
+12796-      -e 's|@''REPLACE_STRSTR''@|0|g' \
+12797-      -e 's|@''REPLACE_STRCASESTR''@|0|g' \
+12798-      -e 's|@''REPLACE_STRTOK_R''@|0|g' \
+12799:      -e 's|@''REPLACE_STRERROR''@|0|g' \
+12800:      -e 's|@''REPLACE_STRERROR_R''@|0|g' \
+12801:      -e 's|@''REPLACE_STRERRORNAME_NP''@|0|g' \
+12802-      -e 's|@''REPLACE_STRSIGNAL''@|0|g' \
+12803-      -e 's|@''UNDEFINE_STRTOK_R''@|1|g' \
+12804-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+12805-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+12806-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+12807-      > string.h-t
+12808-mv string.h-t string.h
+12809-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12810-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12811-      -e 's|@''HAVE_STRINGS_H''@|1|g' \
+12812-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12813-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12814-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12815-      -e 's|@''NEXT_STRINGS_H''@|<strings.h>|g' \
+12816-      -e 's/@''GNULIB_FFS''@/0/g' \
+12817-      -e 's|@''HAVE_FFS''@|1|g' \
+12818-      -e 's|@''HAVE_STRCASECMP''@|1|g' \
+12819-      -e 's|@''HAVE_DECL_STRNCASECMP''@|1|g' \
+12820-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+12821-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+12822-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+12823-      ./strings.in.h > strings.h-t
+12824-mv strings.h-t strings.h
+12825-/usr/bin/mkdir -p 'sys'
+12826-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+12827-      -e 's|@''GUARD_PREFIX''@|GL|g' \
+12828-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+12829-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+12830-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+12831-      -e 's|@''NEXT_SYS_SOCKET_H''@|<sys/socket.h>|g' \
+12832-      -e 's|@''HAVE_SYS_SOCKET_H''@|1|g' \
+12833-      -e 's/@''GNULIB_CLOSE''@/1/g' \
+12834-      -e 's/@''GNULIB_SOCKET''@/0/g' \
+12835-      -e 's/@''GNULIB_CONNECT''@/0/g' \
+12836-      -e 's/@''GNULIB_ACCEPT''@/0/g' \
+12837-      -e 's/@''GNULIB_BIND''@/0/g' \
+12838-      -e 's/@''GNULIB_GETPEERNAME''@/0/g' \
+12839-      -e 's/@''GNULIB_GETSOCKNAME''@/0/g' \
+12840-      -e 's/@''GNULIB_GETSOCKOPT''@/0/g' \
+12841-      -e 's/@''GNULIB_LISTEN''@/0/g' \
+--
+14723-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14724-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14725-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+14726-      -e 's|@''HAVE_FEATURES_H''@|1|g' \
+14727-      -e 's|@''NEXT_ARPA_INET_H''@|<arpa/inet.h>|g' \
+14728-      -e 's|@''HAVE_ARPA_INET_H''@|1|g' \
+14729-      -e 's/@''GNULIB_INET_NTOP''@/1/g' \
+14730-      -e 's/@''GNULIB_INET_PTON''@/1/g' \
+14731-      -e 's|@''HAVE_WS2TCPIP_H''@|0|g' \
+14732-      -e 's|@''HAVE_DECL_INET_NTOP''@|1|g' \
+14733-      -e 's|@''HAVE_DECL_INET_PTON''@|1|g' \
+14734-      -e 's|@''REPLACE_INET_NTOP''@|0|g' \
+14735-      -e 's|@''REPLACE_INET_PTON''@|0|g' \
+14736-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+14737-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+14738-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+14739-      ./arpa_inet.in.h > arpa/inet.h-t
+14740-mv arpa/inet.h-t arpa/inet.h
+14741-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14742-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14743:      -e 's|@''HAVE_ERROR_H''@|0|g' \
+14744-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14745-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14746:      -e 's|@''NEXT_ERROR_H''@|<error.h>|g' \
+14747:      -e 's|@''HAVE_ERROR''@|0|g' \
+14748:      -e 's|@''HAVE_ERROR_AT_LINE''@|0|g' \
+14749:      -e 's|@''REPLACE_ERROR''@|0|g' \
+14750:      -e 's|@''REPLACE_ERROR_AT_LINE''@|0|g' \
+14751-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+14752-      ./error.in.h > error.h-t
+14753-mv error.h-t error.h
+14754-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14755-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14756-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14757-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14758-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+14759-      -e 's|@''NEXT_FCNTL_H''@|<fcntl.h>|g' \
+14760-      -e 's/@''GNULIB_CREAT''@/0/g' \
+14761-      -e 's/@''GNULIB_FCNTL''@/1/g' \
+14762-      -e 's/@''GNULIB_NONBLOCKING''@/0/g' \
+14763-      -e 's/@''GNULIB_OPEN''@/1/g' \
+14764-      -e 's/@''GNULIB_OPENAT''@/0/g' \
+14765-      -e 's/@''GNULIB_MDA_CREAT''@/1/g' \
+14766-      -e 's/@''GNULIB_MDA_OPEN''@/1/g' \
+14767-      -e 's|@''HAVE_FCNTL''@|1|g' \
+14768-      -e 's|@''HAVE_OPENAT''@|1|g' \
+14769-      -e 's|@''REPLACE_CREAT''@|0|g' \
+14770-      -e 's|@''REPLACE_FCNTL''@|1|g' \
+14771-      -e 's|@''REPLACE_OPEN''@|0|g' \
+14772-      -e 's|@''REPLACE_OPENAT''@|0|g' \
+14773-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+14774-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+14775-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+14776-      ./fcntl.in.h > fcntl.h-t
+14777-mv fcntl.h-t fcntl.h
+14778-/usr/bin/mkdir -p 'malloc'
+14779-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14780-      -e 's|__always_inline|inline _GL_ATTRIBUTE_ALWAYS_INLINE|g' \
+14781-      -e 's|__glibc_likely|_GL_LIKELY|g' \
+14782-      -e 's|__glibc_unlikely|_GL_UNLIKELY|g' \
+14783-      -e '/libc_hidden_proto/d' \
+14784-      ./malloc/scratch_buffer.h > malloc/scratch_buffer.gl.h-t
+14785-mv malloc/scratch_buffer.gl.h-t malloc/scratch_buffer.gl.h
+14786-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14787-      -e 's/@''HAVE_INTTYPES_H''@/1/g' \
+14788-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14789-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14790-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+--
+14814-      ./inttypes.in.h > inttypes.h-t
+14815-mv inttypes.h-t inttypes.h
+14816-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14817-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14818-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14819-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14820-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+14821-      -e 's|@''NEXT_LIMITS_H''@|<limits.h>|g' \
+14822-      ./limits.in.h > limits.h-t
+14823-mv limits.h-t limits.h
+14824-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14825-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14826-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14827-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14828-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+14829-      -e 's|@''NEXT_NETDB_H''@|<netdb.h>|g' \
+14830-      -e 's|@''HAVE_NETDB_H''@|1|g' \
+14831-      -e 's/@''GNULIB_GETADDRINFO''@/1/g' \
+14832-      -e 's|@''HAVE_STRUCT_ADDRINFO''@|1|g' \
+14833-      -e 's|@''HAVE_DECL_FREEADDRINFO''@|1|g' \
+14834:      -e 's|@''HAVE_DECL_GAI_STRERROR''@|1|g' \
+14835-      -e 's|@''HAVE_DECL_GETADDRINFO''@|1|g' \
+14836-      -e 's|@''HAVE_DECL_GETNAMEINFO''@|1|g' \
+14837:      -e 's|@''REPLACE_GAI_STRERROR''@|0|g' \
+14838-      -e 's|@''REPLACE_GETADDRINFO''@|0|g' \
+14839-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+14840-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+14841-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+14842-      ./netdb.in.h > netdb.h-t
+14843-mv netdb.h-t netdb.h
+14844-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14845-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14846-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+14847-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+14848-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+14849-      -e 's|@''NEXT_SIGNAL_H''@|<signal.h>|g' \
+14850-      -e 's/@''GNULIB_PTHREAD_SIGMASK''@/IN_GNUTLS_GNULIB_TESTS/g' \
+14851-      -e 's/@''GNULIB_RAISE''@/IN_GNUTLS_GNULIB_TESTS/g' \
+14852-      -e 's/@''GNULIB_SIGNAL_H_SIGPIPE''@/0/g' \
+14853-      -e 's/@''GNULIB_SIGPROCMASK''@/IN_GNUTLS_GNULIB_TESTS/g' \
+14854-      -e 's/@''GNULIB_SIGACTION''@/0/g' \
+14855-      -e 's|@''HAVE_POSIX_SIGNALBLOCKING''@|1|g' \
+14856-      -e 's|@''HAVE_PTHREAD_SIGMASK''@|1|g' \
+14857-      -e 's|@''HAVE_RAISE''@|1|g' \
+14858-      -e 's|@''HAVE_SIGSET_T''@|1|g' \
+14859-      -e 's|@''HAVE_SIGINFO_T''@|1|g' \
+14860-      -e 's|@''HAVE_SIGACTION''@|1|g' \
+14861-      -e 's|@''HAVE_STRUCT_SIGACTION_SA_SIGACTION''@|1|g' \
+14862-      -e 's|@''HAVE_TYPE_VOLATILE_SIG_ATOMIC_T''@|1|g' \
+14863-      -e 's|@''HAVE_SIGHANDLER_T''@|1|g' \
+14864-      -e 's|@''REPLACE_PTHREAD_SIGMASK''@|0|g' \
+14865-      -e 's|@''REPLACE_RAISE''@|0|g' \
+14866-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+14867-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+14868-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+14869-      ./signal.in.h > signal.h-t
+14870-mv signal.h-t signal.h
+14871-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14872-  ./stdckdint.in.h > stdckdint.h-t
+14873-mv stdckdint.h-t stdckdint.h
+14874-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+14875-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+14876-      -e 's/@''HAVE_STDINT_H''@/1/g' \
+14877-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+--
+14918-      -e 's/@''GNULIB_FPRINTF''@/1/g' \
+14919-      -e 's/@''GNULIB_FPRINTF_POSIX''@/0/g' \
+14920-      -e 's/@''GNULIB_FPURGE''@/0/g' \
+14921-      -e 's/@''GNULIB_FPUTC''@/1/g' \
+14922-      -e 's/@''GNULIB_FPUTS''@/1/g' \
+14923-      -e 's/@''GNULIB_FREAD''@/1/g' \
+14924-      -e 's/@''GNULIB_FREOPEN''@/0/g' \
+14925-      -e 's/@''GNULIB_FSCANF''@/1/g' \
+14926-      -e 's/@''GNULIB_FSEEK''@/1/g' \
+14927-      -e 's/@''GNULIB_FSEEKO''@/1/g' \
+14928-      -e 's/@''GNULIB_FTELL''@/1/g' \
+14929-      -e 's/@''GNULIB_FTELLO''@/1/g' \
+14930-      -e 's/@''GNULIB_FWRITE''@/1/g' \
+14931-      -e 's/@''GNULIB_GETC''@/1/g' \
+14932-      -e 's/@''GNULIB_GETCHAR''@/1/g' \
+14933-      -e 's/@''GNULIB_GETDELIM''@/1/g' \
+14934-      -e 's/@''GNULIB_GETLINE''@/1/g' \
+14935-      -e 's/@''GNULIB_OBSTACK_PRINTF''@/0/g' \
+14936-      -e 's/@''GNULIB_OBSTACK_PRINTF_POSIX''@/0/g' \
+14937-      -e 's/@''GNULIB_PCLOSE''@/0/g' \
+14938:      -e 's/@''GNULIB_PERROR''@/IN_GNUTLS_GNULIB_TESTS/g' \
+14939-      -e 's/@''GNULIB_POPEN''@/0/g' \
+14940-      -e 's/@''GNULIB_PRINTF''@/1/g' \
+14941-      -e 's/@''GNULIB_PRINTF_POSIX''@/0/g' \
+14942-      -e 's/@''GNULIB_PUTC''@/1/g' \
+14943-      -e 's/@''GNULIB_PUTCHAR''@/1/g' \
+14944-      -e 's/@''GNULIB_PUTS''@/1/g' \
+14945-      -e 's/@''GNULIB_REMOVE''@/0/g' \
+14946-      -e 's/@''GNULIB_RENAME''@/0/g' \
+14947-      -e 's/@''GNULIB_RENAMEAT''@/0/g' \
+14948-      -e 's/@''GNULIB_SCANF''@/1/g' \
+14949-      -e 's/@''GNULIB_SNPRINTF''@/1/g' \
+14950-      -e 's/@''GNULIB_SPRINTF_POSIX''@/0/g' \
+14951-      -e 's/@''GNULIB_STDIO_H_NONBLOCKING''@/0/g' \
+14952-      -e 's/@''GNULIB_STDIO_H_SIGPIPE''@/0/g' \
+14953-      -e 's/@''GNULIB_TMPFILE''@/0/g' \
+14954-      -e 's/@''GNULIB_VASPRINTF''@/1/g' \
+14955-      -e 's/@''GNULIB_VDPRINTF''@/0/g' \
+14956-      -e 's/@''GNULIB_VFPRINTF''@/1/g' \
+14957-      -e 's/@''GNULIB_VFPRINTF_POSIX''@/0/g' \
+14958-      -e 's/@''GNULIB_VFSCANF''@/0/g' \
+14959-      -e 's/@''GNULIB_VSCANF''@/0/g' \
+14960-      -e 's/@''GNULIB_VPRINTF''@/1/g' \
+14961-      -e 's/@''GNULIB_VPRINTF_POSIX''@/0/g' \
+14962-      -e 's/@''GNULIB_VSNPRINTF''@/1/g' \
+14963-      -e 's/@''GNULIB_VSPRINTF_POSIX''@/0/g' \
+14964-      -e 's/@''GNULIB_MDA_FCLOSEALL''@/1/g' \
+14965-      -e 's/@''GNULIB_MDA_FDOPEN''@/1/g' \
+14966-      -e 's/@''GNULIB_MDA_FILENO''@/1/g' \
+14967-      -e 's/@''GNULIB_MDA_GETW''@/1/g' \
+14968-      -e 's/@''GNULIB_MDA_PUTW''@/1/g' \
+14969-      -e 's/@''GNULIB_MDA_TEMPNAM''@/1/g' \
+14970-      < ./stdio.in.h | \
+14971-  sed -e 's|@''HAVE_DECL_FCLOSEALL''@|0|g' \
+14972-      -e 's|@''HAVE_DECL_FPURGE''@|1|g' \
+14973-      -e 's|@''HAVE_DECL_FSEEKO''@|1|g' \
+14974-      -e 's|@''HAVE_DECL_FTELLO''@|1|g' \
+14975-      -e 's|@''HAVE_DECL_GETDELIM''@|1|g' \
+14976-      -e 's|@''HAVE_DECL_GETLINE''@|1|g' \
+14977-      -e 's|@''HAVE_DECL_GETW''@|1|g' \
+14978-      -e 's|@''HAVE_DECL_OBSTACK_PRINTF''@|1|g' \
+--
+14986-      -e 's|@''HAVE_POPEN''@|1|g' \
+14987-      -e 's|@''HAVE_RENAMEAT''@|1|g' \
+14988-      -e 's|@''HAVE_VASPRINTF''@|1|g' \
+14989-      -e 's|@''HAVE_VDPRINTF''@|1|g' \
+14990-      -e 's|@''REPLACE_DPRINTF''@|0|g' \
+14991-      -e 's|@''REPLACE_FCLOSE''@|0|g' \
+14992-      -e 's|@''REPLACE_FDOPEN''@|0|g' \
+14993-      -e 's|@''REPLACE_FFLUSH''@|0|g' \
+14994-      -e 's|@''REPLACE_FOPEN''@|0|g' \
+14995-      -e 's|@''REPLACE_FOPEN_FOR_FOPEN_GNU''@|0|g' \
+14996-      -e 's|@''REPLACE_FPRINTF''@|0|g' \
+14997-      -e 's|@''REPLACE_FPURGE''@|0|g' \
+14998-      -e 's|@''REPLACE_FREOPEN''@|0|g' \
+14999-      -e 's|@''REPLACE_FSEEK''@|1|g' \
+15000-      -e 's|@''REPLACE_FSEEKO''@|1|g' \
+15001-      -e 's|@''REPLACE_FTELL''@|0|g' \
+15002-      -e 's|@''REPLACE_FTELLO''@|0|g' \
+15003-      -e 's|@''REPLACE_GETDELIM''@|1|g' \
+15004-      -e 's|@''REPLACE_GETLINE''@|1|g' \
+15005-      -e 's|@''REPLACE_OBSTACK_PRINTF''@|0|g' \
+15006:      -e 's|@''REPLACE_PERROR''@|1|g' \
+15007-      -e 's|@''REPLACE_POPEN''@|0|g' \
+15008-      -e 's|@''REPLACE_PRINTF''@|0|g' \
+15009-      -e 's|@''REPLACE_REMOVE''@|0|g' \
+15010-      -e 's|@''REPLACE_RENAME''@|0|g' \
+15011-      -e 's|@''REPLACE_RENAMEAT''@|0|g' \
+15012-      -e 's|@''REPLACE_SNPRINTF''@|0|g' \
+15013-      -e 's|@''REPLACE_SPRINTF''@|0|g' \
+15014-      -e 's|@''REPLACE_STDIO_READ_FUNCS''@|0|g' \
+15015-      -e 's|@''REPLACE_STDIO_WRITE_FUNCS''@|0|g' \
+15016-      -e 's|@''REPLACE_TMPFILE''@|0|g' \
+15017-      -e 's|@''REPLACE_VASPRINTF''@|0|g' \
+15018-      -e 's|@''REPLACE_VDPRINTF''@|0|g' \
+15019-      -e 's|@''REPLACE_VFPRINTF''@|0|g' \
+15020-      -e 's|@''REPLACE_VPRINTF''@|0|g' \
+15021-      -e 's|@''REPLACE_VSNPRINTF''@|0|g' \
+15022-      -e 's|@''REPLACE_VSPRINTF''@|0|g' \
+15023-      -e 's|@''ASM_SYMBOL_PREFIX''@||g' \
+15024-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+15025-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+15026-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+15027-      > stdio.h-t
+15028-mv stdio.h-t stdio.h
+15029-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+15030-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+15031-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+15032-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+15033-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+15034-      -e 's|@''NEXT_STDLIB_H''@|<stdlib.h>|g' \
+15035-      -e 's/@''GNULIB__EXIT''@/0/g' \
+15036-      -e 's/@''GNULIB_ALIGNED_ALLOC''@/0/g' \
+15037-      -e 's/@''GNULIB_ATOLL''@/IN_GNUTLS_GNULIB_TESTS/g' \
+15038-      -e 's/@''GNULIB_CALLOC_GNU''@/1/g' \
+15039-      -e 's/@''GNULIB_CALLOC_POSIX''@/1/g' \
+15040-      -e 's/@''GNULIB_CANONICALIZE_FILE_NAME''@/1/g' \
+15041-      -e 's/@''GNULIB_FREE_POSIX''@/1/g' \
+15042-      -e 's/@''GNULIB_GETLOADAVG''@/0/g' \
+15043-      -e 's/@''GNULIB_GETPROGNAME''@/1/g' \
+15044-      -e 's/@''GNULIB_GETSUBOPT''@/0/g' \
+15045-      -e 's/@''GNULIB_GRANTPT''@/0/g' \
+15046-      -e 's/@''GNULIB_MALLOC_GNU''@/1/g' \
+--
+15194-      -e 's/@''GNULIB_MBSSEP''@/0/g' \
+15195-      -e 's/@''GNULIB_MBSTOK_R''@/0/g' \
+15196-      -e 's/@''GNULIB_MEMCHR''@/1/g' \
+15197-      -e 's/@''GNULIB_MEMMEM''@/1/g' \
+15198-      -e 's/@''GNULIB_MEMPCPY''@/1/g' \
+15199-      -e 's/@''GNULIB_MEMRCHR''@/0/g' \
+15200-      -e 's/@''GNULIB_MEMSET_EXPLICIT''@/1/g' \
+15201-      -e 's/@''GNULIB_RAWMEMCHR''@/1/g' \
+15202-      -e 's/@''GNULIB_STPCPY''@/1/g' \
+15203-      -e 's/@''GNULIB_STPNCPY''@/0/g' \
+15204-      -e 's/@''GNULIB_STRCHRNUL''@/0/g' \
+15205-      -e 's/@''GNULIB_STRDUP''@/1/g' \
+15206-      -e 's/@''GNULIB_STRNCAT''@/0/g' \
+15207-      -e 's/@''GNULIB_STRNDUP''@/1/g' \
+15208-      -e 's/@''GNULIB_STRNLEN''@/1/g' \
+15209-      -e 's/@''GNULIB_STRPBRK''@/0/g' \
+15210-      -e 's/@''GNULIB_STRSEP''@/0/g' \
+15211-      -e 's/@''GNULIB_STRSTR''@/0/g' \
+15212-      -e 's/@''GNULIB_STRCASESTR''@/0/g' \
+15213-      -e 's/@''GNULIB_STRTOK_R''@/1/g' \
+15214:      -e 's/@''GNULIB_STRERROR''@/1/g' \
+15215:      -e 's/@''GNULIB_STRERROR_R''@/IN_GNUTLS_GNULIB_TESTS/g' \
+15216:      -e 's/@''GNULIB_STRERRORNAME_NP''@/0/g' \
+15217-      -e 's/@''GNULIB_SIGABBREV_NP''@/0/g' \
+15218-      -e 's/@''GNULIB_SIGDESCR_NP''@/0/g' \
+15219-      -e 's/@''GNULIB_STRSIGNAL''@/0/g' \
+15220-      -e 's/@''GNULIB_STRVERSCMP''@/1/g' \
+15221-      -e 's/@''GNULIB_MDA_MEMCCPY''@/1/g' \
+15222-      -e 's/@''GNULIB_MDA_STRDUP''@/1/g' \
+15223-      -e 's/@''GNULIB_FREE_POSIX''@/1/g' \
+15224-      < ./string.in.h | \
+15225-  sed -e 's|@''HAVE_EXPLICIT_BZERO''@|1|g' \
+15226-      -e 's|@''HAVE_FFSL''@|1|g' \
+15227-      -e 's|@''HAVE_FFSLL''@|1|g' \
+15228-      -e 's|@''HAVE_MBSLEN''@|0|g' \
+15229-      -e 's|@''HAVE_DECL_MEMMEM''@|1|g' \
+15230-      -e 's|@''HAVE_MEMPCPY''@|1|g' \
+15231-      -e 's|@''HAVE_DECL_MEMRCHR''@|1|g' \
+15232-      -e 's|@''HAVE_MEMSET_EXPLICIT''@|0|g' \
+15233-      -e 's|@''HAVE_RAWMEMCHR''@|0|g' \
+15234-      -e 's|@''HAVE_STPCPY''@|1|g' \
+15235-      -e 's|@''HAVE_STPNCPY''@|1|g' \
+15236-      -e 's|@''HAVE_STRCHRNUL''@|1|g' \
+15237-      -e 's|@''HAVE_DECL_STRDUP''@|1|g' \
+15238-      -e 's|@''HAVE_DECL_STRNDUP''@|1|g' \
+15239-      -e 's|@''HAVE_DECL_STRNLEN''@|1|g' \
+15240-      -e 's|@''HAVE_STRPBRK''@|1|g' \
+15241-      -e 's|@''HAVE_STRSEP''@|1|g' \
+15242-      -e 's|@''HAVE_STRCASESTR''@|1|g' \
+15243-      -e 's|@''HAVE_DECL_STRTOK_R''@|1|g' \
+15244:      -e 's|@''HAVE_DECL_STRERROR_R''@|1|g' \
+15245:      -e 's|@''HAVE_STRERRORNAME_NP''@|1|g' \
+15246-      -e 's|@''HAVE_SIGABBREV_NP''@|1|g' \
+15247-      -e 's|@''HAVE_SIGDESCR_NP''@|1|g' \
+15248-      -e 's|@''HAVE_DECL_STRSIGNAL''@|1|g' \
+15249-      -e 's|@''HAVE_STRVERSCMP''@|1|g' \
+15250-      -e 's|@''REPLACE_FFSLL''@|0|g' \
+15251-      -e 's|@''REPLACE_MEMCHR''@|1|g' \
+15252-      -e 's|@''REPLACE_MEMMEM''@|0|g' \
+15253-      -e 's|@''REPLACE_MEMPCPY''@|0|g' \
+15254-      -e 's|@''REPLACE_FREE''@|1|g' \
+15255-      -e 's|@''REPLACE_STPCPY''@|0|g' \
+15256-      -e 's|@''REPLACE_STPNCPY''@|0|g' \
+15257-      -e 's|@''REPLACE_STRCHRNUL''@|0|g' \
+15258-      -e 's|@''REPLACE_STRDUP''@|0|g' \
+15259-      -e 's|@''REPLACE_STRNCAT''@|0|g' \
+15260-      -e 's|@''REPLACE_STRNDUP''@|0|g' \
+15261-      -e 's|@''REPLACE_STRNLEN''@|0|g' \
+15262-      -e 's|@''REPLACE_STRSTR''@|0|g' \
+15263-      -e 's|@''REPLACE_STRCASESTR''@|0|g' \
+15264-      -e 's|@''REPLACE_STRTOK_R''@|0|g' \
+15265:      -e 's|@''REPLACE_STRERROR''@|0|g' \
+15266:      -e 's|@''REPLACE_STRERROR_R''@|0|g' \
+15267:      -e 's|@''REPLACE_STRERRORNAME_NP''@|0|g' \
+15268-      -e 's|@''REPLACE_STRSIGNAL''@|0|g' \
+15269-      -e 's|@''UNDEFINE_STRTOK_R''@|1|g' \
+15270-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+15271-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+15272-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+15273-      > string.h-t
+15274-mv string.h-t string.h
+15275-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+15276-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+15277-      -e 's|@''HAVE_STRINGS_H''@|1|g' \
+15278-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+15279-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+15280-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+15281-      -e 's|@''NEXT_STRINGS_H''@|<strings.h>|g' \
+15282-      -e 's/@''GNULIB_FFS''@/0/g' \
+15283-      -e 's|@''HAVE_FFS''@|1|g' \
+15284-      -e 's|@''HAVE_STRCASECMP''@|1|g' \
+15285-      -e 's|@''HAVE_DECL_STRNCASECMP''@|1|g' \
+15286-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+15287-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
+15288-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+15289-      ./strings.in.h > strings.h-t
+15290-mv strings.h-t strings.h
+15291-/usr/bin/mkdir -p 'sys'
+15292-sed -e 1h -e '1s,.*,/* DO NOT EDIT! GENERATED AUTOMATICALLY! */,' -e 1G \
+15293-      -e 's|@''GUARD_PREFIX''@|GL_GGL|g' \
+15294-      -e 's|@''INCLUDE_NEXT''@|include_next|g' \
+15295-      -e 's|@''PRAGMA_SYSTEM_HEADER''@|#pragma GCC system_header|g' \
+15296-      -e 's|@''PRAGMA_COLUMNS''@||g' \
+15297-      -e 's|@''NEXT_SYS_SELECT_H''@|<sys/select.h>|g' \
+15298-      -e 's|@''HAVE_SYS_SELECT_H''@|1|g' \
+15299-      -e 's/@''GNULIB_PSELECT''@/IN_GNUTLS_GNULIB_TESTS/g' \
+15300-      -e 's/@''GNULIB_SELECT''@/1/g' \
+15301-      -e 's|@''HAVE_WINSOCK2_H''@|0|g' \
+15302-      -e 's|@''HAVE_PSELECT''@|1|g' \
+15303-      -e 's|@''REPLACE_PSELECT''@|0|g' \
+15304-      -e 's|@''REPLACE_SELECT''@|0|g' \
+15305-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
+15306-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
+15307-      ./sys_select.in.h > sys/select.h-t
+--
+18676-[171/223] Compiling source4/librpc/dcerpc.pc.in
+18677-[172/223] Creating bin/default/source4/dsdb/samdb/ldb_modules/dsdb-module.empty.c
+18678-[173/223] Compiling source4/dsdb/samdb.pc.in
+18679-[174/223] Creating bin/default/auth/ntlmssp/gensec_ntlmssp.empty.c
+18680-[175/223] Compiling auth/credentials/samba-credentials.pc.in
+18681-[176/223] Compiling nsswitch/libwbclient/wbclient.pc.in
+18682-[177/223] Compiling lib/util/samba-util.pc.in
+18683-[178/223] Creating bin/default/librpc/NDR_KRB5PAC.empty.c
+18684-[179/223] Compiling librpc/ndr_krb5pac.pc.in
+18685-[180/223] Creating bin/default/librpc/ndr-standard.empty.c
+18686-[181/223] Compiling librpc/ndr_standard.pc.in
+18687-[182/223] Creating bin/default/librpc/NDR_NBT.empty.c
+18688-[183/223] Compiling librpc/ndr_nbt.pc.in
+18689-[184/223] Creating bin/default/librpc/ndr-samba.empty.c
+18690-[185/223] Creating bin/default/librpc/dcerpc-samba.empty.c
+18691-[186/223] Creating bin/default/librpc/NDR_MISC.empty.c
+18692-[187/223] Compiling librpc/ndr.pc.in
+18693-[188/223] Creating bin/default/libcli/auth/cliauth.empty.c
+18694-[189/223] Creating bin/default/third_party/heimdal_build/gssapi.empty.c
+18695-[190/223] Creating bin/default/third_party/heimdal_build/asn1.empty.c
+18696:[191/223] Processing HEIMDAL_ERRORLIST: third_party/heimdal/lib/wind/gen-errorlist.py third_party/heimdal/lib/wind/rfc3454.txt third_party/heimdal/lib/wind/stringprep.py -> bin/default/third_party/heimdal/lib/wind/errorlist_table.c bin/default/third_party/heimdal/lib/wind/errorlist_table.h
+18697-[192/223] Processing HEIMDAL_NORMALIZE_TABLE: third_party/heimdal/lib/wind/gen-normalize.py third_party/heimdal/lib/wind/UnicodeData.txt third_party/heimdal/lib/wind/CompositionExclusions-3.2.0.txt -> bin/default/third_party/heimdal/lib/wind/normalize_table.h bin/default/third_party/heimdal/lib/wind/normalize_table.c
+18698-[193/223] Processing HEIMDAL_COMBINING_TABLE: third_party/heimdal/lib/wind/gen-combining.py third_party/heimdal/lib/wind/UnicodeData.txt -> bin/default/third_party/heimdal/lib/wind/combining_table.h bin/default/third_party/heimdal/lib/wind/combining_table.c
+18699-[194/223] Processing HEIMDAL_BIDI_TABLE: third_party/heimdal/lib/wind/gen-bidi.py third_party/heimdal/lib/wind/rfc3454.txt -> bin/default/third_party/heimdal/lib/wind/bidi_table.h bin/default/third_party/heimdal/lib/wind/bidi_table.c
+18700-[195/223] Processing HEIMDAL_MAP_TABLE: third_party/heimdal/lib/wind/gen-map.py third_party/heimdal/lib/wind/stringprep.py third_party/heimdal/lib/wind/rfc3454.txt -> bin/default/third_party/heimdal/lib/wind/map_table.h bin/default/third_party/heimdal/lib/wind/map_table.c
+18701-[196/223] Creating bin/default/third_party/heimdal_build/asn1_compile.objlist.empty.c
+18702-[197/223] Creating bin/default/third_party/heimdal_build/compile_et.objlist.empty.c
+18703-[198/223] Creating bin/default/third_party/heimdal_build/samba4kinit.objlist.empty.c
+18704-[199/223] Creating bin/default/third_party/heimdal_build/samba4kgetcred.objlist.empty.c
+18705-[200/223] Creating bin/default/third_party/heimdal_build/samba4kpasswd.objlist.empty.c
+18706-[201/223] Creating bin/default/third_party/heimdal_build/gssapi_krb5.empty.c
+18707-[202/223] Creating bin/default/third_party/heimdal_build/k5crypto.empty.c
+18708-[203/223] Creating bin/default/lib/samba-sockets.empty.c
+18709-[204/223] Creating bin/default/source3/smbd/build_options.c
+18710-[205/223] Compiling source3/libnet/netapi.pc.in
+18711-[206/223] Creating bin/default/source3/samba-passdb.empty.c
+18712-[207/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18713-[208/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18714-[209/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18715-[210/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18716-[211/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18717-[212/223] Compiling lib/fuzzing/fuzz_ndr_X.c
+18718-[213/223] Compiling source3/libsmb/smbclient.pc.in
+18719-[214/223] Creating bin/default/source3/modules/vfs.empty.c
+18720-[215/223] Compiling source3/modules/nfs41acl.x
+18721-[216/223] Creating bin/default/source3/modules/perfcount.empty.c
+18722-[217/223] Creating bin/default/source3/rpc_server/rpc.empty.c
+18723-[218/223] Creating bin/default/source3/rpc_server/RPC_SERVER.empty.c
+18724-[219/223] Creating bin/default/source3/rpc_server/RPC_SERVICE.empty.c
+18725-[220/223] Compiling packaging/systemd/smb.service.in
+18726-[221/223] Compiling packaging/systemd/nmb.service.in
+18727-[222/223] Compiling packaging/systemd/winbind.service.in
+18728-[223/223] Compiling packaging/systemd/samba.service.in
+18729-fooresult B.1,rfc4518-map
+18730-
+18731-[224/270] Processing third_party/heimdal/lib/com_err/parse.y
+18732-[225/270] Compiling third_party/heimdal/lib/com_err/lex.l
+18733-[226/270] Compiling lib/replace/replace.c
+18734-[227/270] Compiling third_party/heimdal/lib/roken/strlwr.c
+18735-[228/270] Compiling third_party/heimdal/lib/roken/strsep_copy.c
+18736-[229/270] Compiling third_party/heimdal/lib/roken/bswap.c
+--
+20285-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/dcerpc.pc (from bin/default/source4/librpc/dcerpc.pc)
+20286-[184/234] Creating bin/default/source4/dsdb/samdb/ldb_modules/dsdb-module.empty.c
+20287-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/samdb.pc (from bin/default/source4/dsdb/samdb.pc)
+20288-[186/234] Creating bin/default/auth/ntlmssp/gensec_ntlmssp.empty.c
+20289-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/samba-credentials.pc (from bin/default/auth/credentials/samba-credentials.pc)
+20290-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/wbclient.pc (from bin/default/nsswitch/libwbclient/wbclient.pc)
+20291-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/samba-util.pc (from bin/default/lib/util/samba-util.pc)
+20292-[190/234] Creating bin/default/librpc/NDR_KRB5PAC.empty.c
+20293-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/ndr_krb5pac.pc (from bin/default/librpc/ndr_krb5pac.pc)
+20294-[192/234] Creating bin/default/librpc/ndr-standard.empty.c
+20295-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/ndr_standard.pc (from bin/default/librpc/ndr_standard.pc)
+20296-[194/234] Creating bin/default/librpc/NDR_NBT.empty.c
+20297-[196/234] Creating bin/default/librpc/ndr-samba.empty.c
+20298-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/ndr_nbt.pc (from bin/default/librpc/ndr_nbt.pc)
+20299-[197/234] Creating bin/default/librpc/dcerpc-samba.empty.c
+20300-[198/234] Creating bin/default/librpc/NDR_MISC.empty.c
+20301-[200/234] Creating bin/default/libcli/auth/cliauth.empty.c
+20302-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/ndr.pc (from bin/default/librpc/ndr.pc)
+20303-[201/234] Creating bin/default/third_party/heimdal_build/gssapi.empty.c
+20304-[202/234] Creating bin/default/third_party/heimdal_build/asn1.empty.c
+20305:[203/234] Processing HEIMDAL_ERRORLIST: third_party/heimdal/lib/wind/gen-errorlist.py third_party/heimdal/lib/wind/rfc3454.txt third_party/heimdal/lib/wind/stringprep.py -> bin/default/third_party/heimdal/lib/wind/errorlist_table.c bin/default/third_party/heimdal/lib/wind/errorlist_table.h
+20306-[204/234] Processing HEIMDAL_NORMALIZE_TABLE: third_party/heimdal/lib/wind/gen-normalize.py third_party/heimdal/lib/wind/UnicodeData.txt third_party/heimdal/lib/wind/CompositionExclusions-3.2.0.txt -> bin/default/third_party/heimdal/lib/wind/normalize_table.h bin/default/third_party/heimdal/lib/wind/normalize_table.c
+20307-[205/234] Processing HEIMDAL_COMBINING_TABLE: third_party/heimdal/lib/wind/gen-combining.py third_party/heimdal/lib/wind/UnicodeData.txt -> bin/default/third_party/heimdal/lib/wind/combining_table.h bin/default/third_party/heimdal/lib/wind/combining_table.c
+20308-[206/234] Processing HEIMDAL_BIDI_TABLE: third_party/heimdal/lib/wind/gen-bidi.py third_party/heimdal/lib/wind/rfc3454.txt -> bin/default/third_party/heimdal/lib/wind/bidi_table.h bin/default/third_party/heimdal/lib/wind/bidi_table.c
+20309-[207/234] Processing HEIMDAL_MAP_TABLE: third_party/heimdal/lib/wind/gen-map.py third_party/heimdal/lib/wind/stringprep.py third_party/heimdal/lib/wind/rfc3454.txt -> bin/default/third_party/heimdal/lib/wind/map_table.h bin/default/third_party/heimdal/lib/wind/map_table.c
+20310-[208/234] Creating bin/default/third_party/heimdal_build/samba4kinit.objlist.empty.c
+20311-[209/234] Creating bin/default/third_party/heimdal_build/samba4kgetcred.objlist.empty.c
+20312-[210/234] Creating bin/default/third_party/heimdal_build/samba4kpasswd.objlist.empty.c
+20313-[211/234] Creating bin/default/third_party/heimdal_build/gssapi_krb5.empty.c
+20314-[212/234] Creating bin/default/third_party/heimdal_build/k5crypto.empty.c
+20315-[213/234] Creating bin/default/lib/samba-sockets.empty.c
+20316-[214/234] Creating bin/default/source3/smbd/build_options.c
+20317-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/netapi.pc (from bin/default/source3/libnet/netapi.pc)
+20318-[216/234] Creating bin/default/source3/samba-passdb.empty.c
+20319-[217/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20320-[218/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20321-[219/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20322-[220/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20323-[221/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20324-[222/234] Compiling lib/fuzzing/fuzz_ndr_X.c
+20325-+ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/pkgconfig/smbclient.pc (from bin/default/source3/libsmb/smbclient.pc)
+20326-[224/234] Creating bin/default/source3/modules/vfs.empty.c
+20327-[225/234] Compiling source3/modules/nfs41acl.x
+20328-[226/234] Compiling source3/modules/nfs41acl.x
+20329-[227/234] Creating bin/default/source3/modules/perfcount.empty.c
+20330-[228/234] Creating bin/default/source3/rpc_server/rpc.empty.c
+20331-[229/234] Creating bin/default/source3/rpc_server/RPC_SERVER.empty.c
+20332-[230/234] Creating bin/default/source3/rpc_server/RPC_SERVICE.empty.c
+20333-[231/234] Compiling packaging/systemd/smb.service.in
+20334-[232/234] Compiling packaging/systemd/nmb.service.in
+20335-[233/234] Compiling packaging/systemd/winbind.service.in
+20336-[234/234] Compiling packaging/systemd/samba.service.in
+20337-fooresult B.1,rfc4518-map
+20338-
+20339-[235/276] Compiling lib/replace/closefrom.c
+20340-[236/276] Compiling lib/replace/replace.c
+20341-[237/276] Compiling lib/replace/strptime.c
+20342-[238/276] Compiling third_party/heimdal/lib/roken/strcollect.c
+20343-[239/276] Compiling third_party/heimdal/lib/roken/bswap.c
+20344-[240/276] Compiling third_party/heimdal/lib/roken/mergesort.c
+20345-[241/276] Compiling third_party/heimdal/lib/roken/erealloc.c
+--
+20874-
+20875-[551/605] Processing librpc/idl/dcerpc.idl
+20876-librpc/idl/claims.idl:102: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20877-librpc/idl/claims.idl:106: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20878-
+20879-[552/605] Processing librpc/idl/dfsblobs.idl
+20880-[553/605] Processing librpc/idl/dns.idl
+20881-librpc/idl/dcerpc.idl:663: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20882-librpc/idl/dcerpc.idl:640: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20883-
+20884-[554/605] Processing librpc/idl/dnsp.idl
+20885-librpc/idl/dnsp.idl:294: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20886-
+20887-[555/605] Processing librpc/idl/drsblobs.idl
+20888-librpc/idl/dns.idl:283: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20889-
+20890-[556/605] Processing librpc/idl/idmap.idl
+20891-[557/605] Processing librpc/idl/krb5pac.idl
+20892-[558/605] Processing librpc/idl/krb5ccache.idl
+20893-librpc/idl/auth.idl:145: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20894:librpc/idl/auth.idl:128: error: Unable to determine origin of type `struct cli_credentials'
+20895:librpc/idl/auth.idl:128: error: Unable to determine origin of type `struct cli_credentials'
+20896-
+20897-[559/605] Processing librpc/idl/messaging.idl
+20898-librpc/idl/krb5ccache.idl:75: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20899-librpc/idl/krb5ccache.idl:88: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20900-
+20901-[560/605] Processing librpc/idl/misc.idl
+20902-[561/605] Processing librpc/idl/nbt.idl
+20903-[562/605] Processing librpc/idl/ntlmssp.idl
+20904-librpc/idl/ntlmssp.idl:308: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20905-
+20906-[563/605] Processing librpc/idl/preg.idl
+20907-librpc/idl/nbt.idl:688: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20908-
+20909-[564/605] Processing librpc/idl/security.idl
+20910-librpc/idl/preg.idl:45: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20911-
+20912-[565/605] Processing librpc/idl/server_id.idl
+20913-librpc/idl/security.idl:652: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20914-
+20915-[566/605] Processing librpc/idl/smb_acl.idl
+20916-[567/605] Processing librpc/idl/xattr.idl
+20917-librpc/idl/drsblobs.idl:681: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20918-librpc/idl/drsblobs.idl:382: warning: pointless array cntr: 'cntr_service_keys_0': length=0
+20919-librpc/idl/drsblobs.idl:382: warning: pointless array `service_keys' will always have size 0
+20920-librpc/idl/drsblobs.idl:382: warning: pointless array `service_keys' will always have size 0
+20921-
+20922-[568/605] Processing librpc/idl/windows_event_ids.idl
+20923-[569/605] Processing librpc/idl/winbind.idl
+20924-librpc/idl/krb5pac.idl:249: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20925-librpc/idl/krb5pac.idl:78: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20926-librpc/idl/krb5pac.idl:178: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20927-librpc/idl/krb5pac.idl:184: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20928-librpc/idl/krb5pac.idl:190: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20929-
+20930-[570/605] Processing source4/librpc/idl/ntp_signd.idl
+20931-[571/605] Processing source4/librpc/idl/opendb.idl
+20932-librpc/idl/xattr.idl:235: warning: helper() is pidl-specific and deprecated. Use `include' instead
+20933-
+20934-[572/605] Processing source4/librpc/idl/sasl_helpers.idl
+20935-[573/605] Processing source4/librpc/idl/winsif.idl
+--
+20965-[586/605] Processing HEIMDAL_RFC2459_ASN1_ASN1: third_party/heimdal/lib/asn1/rfc2459.asn1 third_party/heimdal/lib/asn1/rfc2459.opt -> bin/default/third_party/heimdal/lib/asn1/asn1_rfc2459_asn1.c bin/default/third_party/heimdal/lib/asn1/rfc2459_asn1.h bin/default/third_party/heimdal/lib/asn1/rfc2459_asn1-priv.h bin/default/third_party/heimdal/lib/asn1/rfc2459_asn1_oids.c
+20966-[587/605] Processing third_party/heimdal/lib/asn1/rfc4108.asn1
+20967-[588/605] Processing HEIMDAL_KRB5_ASN1_ASN1: third_party/heimdal/lib/asn1/krb5.asn1 third_party/heimdal/lib/asn1/krb5.opt -> bin/default/third_party/heimdal/lib/asn1/asn1_krb5_asn1.c bin/default/third_party/heimdal/lib/asn1/krb5_asn1.h bin/default/third_party/heimdal/lib/asn1/krb5_asn1-priv.h bin/default/third_party/heimdal/lib/asn1/krb5_asn1_oids.c
+20968-[589/605] Processing third_party/heimdal/lib/asn1/pkinit.asn1
+20969-[590/605] Processing HEIMDAL_CMS_ASN1_ASN1: third_party/heimdal/lib/asn1/cms.asn1 third_party/heimdal/lib/asn1/cms.opt -> bin/default/third_party/heimdal/lib/asn1/asn1_cms_asn1.c bin/default/third_party/heimdal/lib/asn1/cms_asn1.h bin/default/third_party/heimdal/lib/asn1/cms_asn1-priv.h bin/default/third_party/heimdal/lib/asn1/cms_asn1_oids.c
+20970-[591/605] Processing third_party/heimdal/lib/asn1/ocsp.asn1
+20971-[592/605] Processing third_party/heimdal/lib/asn1/pkcs8.asn1
+20972-[593/605] Processing third_party/heimdal/lib/asn1/pkcs9.asn1
+20973-[594/605] Processing third_party/heimdal/lib/asn1/pkcs12.asn1
+20974-[595/605] Processing third_party/heimdal/lib/asn1/pkcs10.asn1
+20975-[596/605] Processing source3/librpc/idl/open_files.idl
+20976-[597/605] Processing source3/librpc/idl/perfcount.idl
+20977-[598/605] Processing source3/librpc/idl/secrets.idl
+20978-[599/605] Processing source3/librpc/idl/smbXsrv.idl
+20979-source4/librpc/idl/irpc.idl:28: warning: subcontext() is deprecated. Use represent_as() or transmit_as() instead
+20980-source4/librpc/idl/irpc.idl:70: warning: [out] argument `info' not a pointer
+20981-source4/librpc/idl/irpc.idl:83: warning: top-level [out] pointer `dcname' is not a [ref] pointer
+20982-source4/librpc/idl/irpc.idl:91: warning: [out] argument `num_addrs' not a pointer
+20983-source4/librpc/idl/irpc.idl:113: warning: [out] argument `generic_reply' not a pointer
+20984-source4/librpc/idl/irpc.idl:159: warning: [out] argument `info' not a pointer
+20985:source4/librpc/idl/irpc.idl:70: error: nbtd_information: [out] argument 'info' is not a pointer or array, skip client functions
+20986:source4/librpc/idl/irpc.idl:83: error: nbtd_getdcname: [out] argument 'dcname' is a pointer to type 'string', skip client functions
+20987:source4/librpc/idl/irpc.idl:91: error: nbtd_proxy_wins_challenge: [out] argument 'num_addrs' is not a pointer or array, skip client functions
+20988:source4/librpc/idl/irpc.idl:113: error: kdc_check_generic_kerberos: [out] argument 'generic_reply' is not a pointer or array, skip client functions
+20989:source4/librpc/idl/irpc.idl:159: error: smbsrv_information: [out] argument 'info' is not a pointer or array, skip client functions
+20990-
+20991-[600/605] Processing source3/librpc/idl/leases_db.idl
+20992-[601/605] Processing source3/librpc/idl/libnetapi.idl
+20993-librpc/idl/winbind.idl:280: warning: [out] argument `validation' not a pointer
+20994-librpc/idl/winbind.idl:282: warning: [out] argument `authoritative' not a pointer
+20995:librpc/idl/winbind.idl:280: error: winbind_SamLogon: [out] argument 'validation' is not a pointer or array, skip client functions
+20996-
+20997-[602/605] Processing source3/librpc/idl/libnet_join.idl
+20998-[603/605] Processing source3/librpc/idl/rpc_host.idl
+20999-[604/605] Processing source3/librpc/idl/ads.idl
+21000-[605/605] Processing s3_param_proto_h: script/generate_param.py bin/default/docs-xml/smbdotconf/parameters.all.xml -> bin/default/source3/param/param_proto.h
+21001:source3/librpc/idl/ads.idl:2:10: fatal error: config.h: No such file or directory
+21002-    2 | #include "config.h"
+21003-      |          ^~~~~~~~~~
+21004-compilation terminated.
+21005:source3/librpc/idl/libnet_join.idl:3: error: Failed to parse source3/librpc/idl/ads.idl
+21006-source3/librpc/idl/libnet_join.idl:50: warning: [out] argument `account_name' not a pointer
+21007-source3/librpc/idl/libnet_join.idl:51: warning: [out] argument `netbios_domain_name' not a pointer
+21008-source3/librpc/idl/libnet_join.idl:52: warning: [out] argument `dns_domain_name' not a pointer
+21009-source3/librpc/idl/libnet_join.idl:53: warning: [out] argument `forest_name' not a pointer
+21010-source3/librpc/idl/libnet_join.idl:54: warning: [out] argument `dn' not a pointer
+21011-source3/librpc/idl/libnet_join.idl:55: warning: [out] argument `domain_guid' not a pointer
+21012-source3/librpc/idl/libnet_join.idl:57: warning: [out] argument `modified_config' not a pointer
+21013-source3/librpc/idl/libnet_join.idl:58: warning: [out] argument `error_string' not a pointer
+21014-source3/librpc/idl/libnet_join.idl:59: warning: [out] argument `domain_is_ad' not a pointer
+21015-source3/librpc/idl/libnet_join.idl:60: warning: [out] argument `set_encryption_types' not a pointer
+21016-source3/librpc/idl/libnet_join.idl:61: warning: [out] argument `krb5_salt' not a pointer
+21017-source3/librpc/idl/libnet_join.idl:62: warning: top-level [out] pointer `dcinfo' is not a [ref] pointer
+21018-source3/librpc/idl/libnet_join.idl:64: warning: [out] argument `account_rid' not a pointer
+21019-source3/librpc/idl/libnet_join.idl:83: warning: [out] argument `netbios_domain_name' not a pointer
+21020-source3/librpc/idl/libnet_join.idl:84: warning: [out] argument `dns_domain_name' not a pointer
+21021-source3/librpc/idl/libnet_join.idl:85: warning: [out] argument `forest_name' not a pointer
+21022-source3/librpc/idl/libnet_join.idl:86: warning: [out] argument `modified_config' not a pointer
+21023-source3/librpc/idl/libnet_join.idl:87: warning: [out] argument `error_string' not a pointer
+21024-source3/librpc/idl/libnet_join.idl:88: warning: [out] argument `disabled_machine_account' not a pointer
+21025-source3/librpc/idl/libnet_join.idl:90: warning: [out] argument `deleted_machine_account' not a pointer
+21026-
+21027-[606/667] Processing lib/param/param_proto.h: lib/param/loadparm.c lib/param/util.c lib/param/param_table.c -> bin/default/lib/param/param_proto.h
+21028-[607/667] Processing source4/librpc/rpc/dcerpc_proto.h: source4/librpc/rpc/dcerpc.c source4/librpc/rpc/dcerpc_auth.c source4/librpc/rpc/dcerpc_schannel.c source4/librpc/rpc/dcerpc_util.c source4/librpc/rpc/dcerpc_smb.c source4/librpc/rpc/dcerpc_sock.c source4/librpc/rpc/dcerpc_roh_channel_in.c source4/librpc/rpc/dcerpc_roh_channel_out.c source4/librpc/rpc/dcerpc_roh.c source4/librpc/rpc/dcerpc_connect.c source4/librpc/rpc/dcerpc_secondary.c -> bin/default/source4/librpc/rpc/dcerpc_proto.h
+21029-[608/667] Processing source4/dsdb/samdb/ldb_modules/util_proto.h: source4/dsdb/samdb/ldb_modules/util.c source4/dsdb/samdb/ldb_modules/acl_util.c source4/dsdb/samdb/ldb_modules/schema_util.c source4/dsdb/samdb/ldb_modules/netlogon.c -> bin/default/source4/dsdb/samdb/ldb_modules/util_proto.h
+21030-[609/667] Compiling source4/dsdb/samdb/ldb_modules/ridalloc.c
+21031-[610/667] Processing source4/dsdb/samdb/samdb_proto.h: source4/dsdb/samdb/samdb.c source4/dsdb/samdb/samdb_privilege.c source4/dsdb/samdb/cracknames.c source4/dsdb/repl/replicated_objects.c -> bin/default/source4/dsdb/samdb/samdb_proto.h
+21032-[611/667] Processing source4/dsdb/common/proto.h: source4/dsdb/common/util.c source4/dsdb/common/util_trusts.c source4/dsdb/common/util_groups.c source4/dsdb/common/util_samr.c source4/dsdb/common/dsdb_dn.c source4/dsdb/common/dsdb_access.c source4/dsdb/common/util_links.c source4/dsdb/common/rodc_helper.c -> bin/default/source4/dsdb/common/proto.h
+21033-[612/667] Processing source4/dsdb/schema/proto.h: source4/dsdb/schema/schema_init.c source4/dsdb/schema/schema_set.c source4/dsdb/schema/schema_query.c source4/dsdb/schema/schema_syntax.c source4/dsdb/schema/schema_description.c source4/dsdb/schema/schema_convert_to_ol.c source4/dsdb/schema/schema_inferiors.c source4/dsdb/schema/schema_prefixmap.c source4/dsdb/schema/schema_info_attr.c source4/dsdb/schema/schema_filtered.c source4/dsdb/schema/dsdb_dn.c -> bin/default/source4/dsdb/schema/proto.h
+21034-[613/667] Compiling source4/auth/gensec/gensec_tstream.c
+21035-[614/667] Compiling source4/auth/kerberos/kerberos_pac.c
+21036-[615/667] Compiling source4/auth/kerberos/kerberos_util.c
+21037-[616/667] Compiling source4/auth/kerberos/srv_keytab.c
+21038-[617/667] Processing source4/auth/ntlm/auth_proto.h: source4/auth/ntlm/auth.c source4/auth/ntlm/auth_util.c source4/auth/ntlm/auth_simple.c -> bin/default/source4/auth/ntlm/auth_proto.h
+21039-[618/667] Compiling source4/auth/session.c
+21040-[619/667] Compiling source4/auth/unix_token.c
+21041-[620/667] Compiling source4/auth/system_session.c
+21042-[621/667] Compiling source4/auth/sam.c
+21043-[622/667] Processing auth/gensec/gensec_toplevel_proto.h: auth/gensec/gensec.c auth/gensec/gensec_start.c auth/gensec/gensec_util.c -> bin/default/auth/gensec/gensec_toplevel_proto.h
+21044-[623/667] Compiling source4/lib/socket/interface.c
+21045-[624/667] Processing lib/ldb-samba/ldif_handlers_proto.h: lib/ldb-samba/ldif_handlers.c lib/ldb-samba/ldb_matching_rules.c -> bin/default/lib/ldb-samba/ldif_handlers_proto.h
+--
+26756-make[5]: 'Kconfig.versions' is up to date.
+26757-make[6]: 'conf' is up to date.
+26758-boolean symbol CRYPTO_LIB_ARC4 tested for 'm'? test forced to 'n'
+26759-#
+26760-# configuration written to .config
+26761-#
+26762-make[4]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+26763-rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/modules
+26764-make  -C "/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15" KCFLAGS="-fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/hostpkg/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Tue Dec  1 14:22:35 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls= KBUILD_EXTRA_SYMBOLS="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/cryptodev-linux.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/fullconenat-nft.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/gpio-button-hotplug.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/nat46.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-mcs.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-clients.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-dp.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-drv.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-ecm.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-macsec.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-ssdk.symvers" CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.163 EXTRA_CFLAGS="-I/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/include -fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15=backports-6.6.15 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-drv -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-clients " KLIB_BUILD="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163" MODPROBE=true KLIB=/lib/modules/6.6.163 KERNEL_SUBLEVEL=6 KBUILD_LDFLAGS_MODULE_PREREQ= modules
+26765-make[4]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+26766-make[5]: 'Kconfig.versions' is up to date.
+26767-make[7]: 'Kconfig.versions' is up to date.
+26768-make[8]: 'conf' is up to date.
+26769-boolean symbol CRYPTO_LIB_ARC4 tested for 'm'? test forced to 'n'
+26770-#
+26771-# configuration written to .config
+26772-#
+26773-Building backport-include/backport/autoconf.h ... done.
+26774-  CC [M]  /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.o
+26775-/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c: In function 'nl80211_common_reg_change_event':
+26776:/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:17871:9: error: too many arguments to function 'genlmsg_multicast_allns'
+26777-17871 |         genlmsg_multicast_allns(&nl80211_fam, msg, 0,
+26778-      |         ^~~~~~~~~~~~~~~~~~~~~~~
+26779-In file included from /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/backport-include/net/genetlink.h:3,
+26780-                 from /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:25:
+26781-./include/net/genetlink.h:487:5: note: declared here
+26782-  487 | int genlmsg_multicast_allns(const struct genl_family *family,
+26783-      |     ^~~~~~~~~~~~~~~~~~~~~~~
+26784-/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c: In function 'nl80211_send_beacon_hint_event':
+26785:/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:18571:9: error: too many arguments to function 'genlmsg_multicast_allns'
+26786-18571 |         genlmsg_multicast_allns(&nl80211_fam, msg, 0,
+26787-      |         ^~~~~~~~~~~~~~~~~~~~~~~
+26788-./include/net/genetlink.h:487:5: note: declared here
+26789-  487 | int genlmsg_multicast_allns(const struct genl_family *family,
+26790-      |     ^~~~~~~~~~~~~~~~~~~~~~~
+26791-make[9]: *** [scripts/Makefile.build:243: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.o] Error 1
+26792-make[8]: *** [scripts/Makefile.build:480: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless] Error 2
+26793-make[7]: *** [Makefile:1948: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15] Error 2
+26794-make[6]: *** [Makefile.build:13: modules] Error 2
+26795-make[5]: *** [Makefile.real:105: modules] Error 2
+26796-make[4]: *** [Makefile:121: modules] Error 2
+26797-make[4]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+26798-make[3]: *** [Makefile:448: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/.built] Error 2
+26799-make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/mac80211'
+26800-time: package/kernel/mac80211/regular/compile#1.30#0.20#1.52
+26801:    ERROR: package/kernel/mac80211 failed to build (build variant: regular).
+26802-make[2]: *** [package/Makefile:173: package/kernel/mac80211/compile] Error 1
+26803-make[2]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt'
+26804-make[1]: *** [package/Makefile:167: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+26805-make[1]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt'
+26806-make: *** [/home/runner/work/wrt/wrt/OpenWrt/include/toplevel.mk:248: world] Error 2
+26807-exit_code=2

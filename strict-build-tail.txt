@@ -1,0 +1,1200 @@
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libevents-samba4.so (from bin/default/source4/lib/events/libevents-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libndr-nbt.so.0.0.1 (from bin/default/librpc/libndr-nbt.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsamba-security-samba4.so (from bin/default/libcli/security/libsamba-security-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libndr.so.3.0.0 (from bin/default/librpc/libndr.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtevent-util-samba4.so (from bin/default/lib/util/libtevent-util-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libndr-standard.so.0.0.1 (from bin/default/librpc/libndr-standard.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtdb-samba4.so (from bin/default/lib/tdb/libtdb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/tdbrestore (from bin/default/lib/tdb/tdbrestore.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/tdbdump (from bin/default/lib/tdb/tdbdump.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/tdbbackup (from bin/default/lib/tdb/tdbbackup.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/tdbtool (from bin/default/lib/tdb/tdbtool.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldb-samba4.so (from bin/default/lib/ldb/libldb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/asq.so (from bin/default/lib/ldb/libldb_module_asq.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/server_sort.so (from bin/default/lib/ldb/libldb_module_server_sort.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/paged_searches.so (from bin/default/lib/ldb/libldb_module_paged_searches.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/rdn_name.so (from bin/default/lib/ldb/libldb_module_rdn_name.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/sample.so (from bin/default/lib/ldb/libldb_module_sample.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/skel.so (from bin/default/lib/ldb/libldb_module_skel.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/tdb.so (from bin/default/lib/ldb/libldb_module_tdb.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldb-tdb-int-samba4.so (from bin/default/lib/ldb/libldb-tdb-int-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldb-tdb-err-map-samba4.so (from bin/default/lib/ldb/libldb-tdb-err-map-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldb-key-value-samba4.so (from bin/default/lib/ldb/libldb-key-value-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/ldb.so (from bin/default/lib/ldb/libldb_module_ldb.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbadd (from bin/default/lib/ldb/ldbadd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldb-cmdline-samba4.so (from bin/default/lib/ldb/libldb-cmdline-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbsearch (from bin/default/lib/ldb/ldbsearch.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbdel (from bin/default/lib/ldb/ldbdel.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbmodify (from bin/default/lib/ldb/ldbmodify.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbedit (from bin/default/lib/ldb/ldbedit.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ldbrename (from bin/default/lib/ldb/ldbrename.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libserver-role-samba4.so (from bin/default/lib/param/libserver-role-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsamba-hostconfig.so.0.0.1 (from bin/default/lib/param/libsamba-hostconfig.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libprinter-driver-samba4.so (from bin/default/lib/printer_driver/libprinter-driver-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-spoolss-samba4.so (from bin/default/source3/libcli-spoolss-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsecrets3-samba4.so (from bin/default/source3/libsecrets3-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libutil-tdb-samba4.so (from bin/default/lib/util/libutil-tdb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsamba-credentials.so.1.0.0 (from bin/default/auth/credentials/libsamba-credentials.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libauthkrb5-samba4.so (from bin/default/source4/auth/kerberos/libauthkrb5-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libkrb5samba-samba4.so (from bin/default/lib/krb5_wrap/libkrb5samba-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libndr-krb5pac.so.0.0.1 (from bin/default/librpc/libndr-krb5pac.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdbwrap-samba4.so (from bin/default/lib/dbwrap/libdbwrap-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtdb-wrap-samba4.so (from bin/default/lib/tdb_wrap/libtdb-wrap-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcommon-auth-samba4.so (from bin/default/auth/libcommon-auth-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libMESSAGING-SEND-samba4.so (from bin/default/source4/lib/messaging/libMESSAGING-SEND-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libserver-id-db-samba4.so (from bin/default/lib/util/libserver-id-db-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcluster-samba4.so (from bin/default/source4/cluster/libcluster-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libmessages-dgm-samba4.so (from bin/default/lib/messaging/libmessages-dgm-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libmsghdr-samba4.so (from bin/default/lib/util/libmsghdr-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libmessages-util-samba4.so (from bin/default/source3/libmessages-util-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libndr-samba-samba4.so (from bin/default/librpc/libndr-samba-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libasn1util-samba4.so (from bin/default/lib/util/libasn1util-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libstable-sort-samba4.so (from bin/default/lib/util/libstable-sort-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libldbsamba-samba4.so (from bin/default/lib/ldb-samba/libldbsamba-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsamdb-common-samba4.so (from bin/default/source4/dsdb/libsamdb-common-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libflag-mapping-samba4.so (from bin/default/libds/common/libflag-mapping-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcliauth-samba4.so (from bin/default/libcli/auth/libcliauth-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-ldap-common-samba4.so (from bin/default/libcli/ldap/libcli-ldap-common-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libCHARSET3-samba4.so (from bin/default/source3/libCHARSET3-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsamba3-util-samba4.so (from bin/default/source3/libsamba3-util-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsmbconf.so.0.0.1 (from bin/default/source3/libsmbconf.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsamba-cluster-support-samba4.so (from bin/default/source3/libsamba-cluster-support-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtalloc-report-printf-samba4.so (from bin/default/lib/util/libtalloc-report-printf-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libutil-reg-samba4.so (from bin/default/libcli/registry/libutil-reg-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsmbd-shim-samba4.so (from bin/default/source3/libsmbd-shim-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libgensec-samba4.so (from bin/default/auth/gensec/libgensec-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsamba-modules-samba4.so (from bin/default/lib/util/libsamba-modules-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libwbclient.so.0.16 (from bin/default/nsswitch/libwbclient/libwbclient.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsamdb.so.0.0.1 (from bin/default/source4/dsdb/libsamdb.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdcerpc-samba-samba4.so (from bin/default/librpc/libdcerpc-samba-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libdcerpc-binding.so.0.0.1 (from bin/default/librpc/libdcerpc-binding.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libgpo-samba4.so (from bin/default/libgpo/libgpo-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libads-samba4.so (from bin/default/source3/libads-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtrusts-util-samba4.so (from bin/default/source3/libtrusts-util-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsamba-passdb.so.0.28.0 (from bin/default/source3/libsamba-passdb.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libmsrpc3-samba4.so (from bin/default/source3/libmsrpc3-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/liblibcli-netlogon3-samba4.so (from bin/default/source3/liblibcli-netlogon3-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libndr-samba4.so (from bin/default/source4/librpc/libndr-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libnpa-tstream-samba4.so (from bin/default/libcli/named_pipe_auth/libnpa-tstream-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-cldap-samba4.so (from bin/default/libcli/cldap/libcli-cldap-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libgse-samba4.so (from bin/default/source3/libgse-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-ldap-samba4.so (from bin/default/source4/libcli/ldap/libcli-ldap-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libnetif-samba4.so (from bin/default/source4/lib/socket/libnetif-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-nbt-samba4.so (from bin/default/libcli/nbt/libcli-nbt-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/liblibsmb-samba4.so (from bin/default/source3/liblibsmb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcli-smb-common-samba4.so (from bin/default/libcli/smb/libcli-smb-common-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsmb-transport-samba4.so (from bin/default/libcli/smb/libsmb-transport-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/liblibcli-lsa3-samba4.so (from bin/default/source3/liblibcli-lsa3-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libauth-samba4.so (from bin/default/source3/auth/libauth-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libMESSAGING-samba4.so (from bin/default/source4/lib/messaging/libMESSAGING-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libdcerpc.so.0.0.1 (from bin/default/source4/librpc/libdcerpc.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsmbclient-raw-samba4.so (from bin/default/source4/libcli/libsmbclient-raw-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libhttp-samba4.so (from bin/default/libcli/http/libhttp-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdcerpc-pkt-auth-samba4.so (from bin/default/librpc/libdcerpc-pkt-auth-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libshares-samba4.so (from bin/default/source4/param/libshares-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ndrdump (from bin/default/librpc/tools/ndrdump.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcmdline-samba4.so (from bin/default/lib/cmdline/libcmdline-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdcerpc-samba4.so (from bin/default/source4/librpc/libdcerpc-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libdcerpc-samr.so.0.0.1 (from bin/default/source4/librpc/libdcerpc-samr.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdsdb-module-samba4.so (from bin/default/source4/dsdb/samdb/ldb_modules/libdsdb-module-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libauth4-samba4.so (from bin/default/source4/auth/ntlm/libauth4-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libauth-unix-token-samba4.so (from bin/default/source4/auth/libauth-unix-token-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libLIBWBCLIENT-OLD-samba4.so (from bin/default/source4/libcli/wbclient/libLIBWBCLIENT-OLD-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libnss_winbind.so.2 (from bin/default/nsswitch/lib_plugin_nss_winbind.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libnss_wins.so.2 (from bin/default/nsswitch/lib_plugin_nss_wins.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/krb5/async_dns_krb5_locator.so (from bin/default/nsswitch/lib_plugin_async_dns_krb5_locator.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/krb5/winbind_krb5_locator.so (from bin/default/nsswitch/lib_plugin_winbind_krb5_locator.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libnetapi.so.1.0.0 (from bin/default/source3/libnetapi.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsmbd-base-samba4.so (from bin/default/source3/libsmbd-base-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libnet-keytab-samba4.so (from bin/default/source3/libnet-keytab-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/wbinfo (from bin/default/nsswitch/wbinfo.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libsmbpasswdparser-samba4.so (from bin/default/source4/lib/samba3/libsmbpasswdparser-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/ldbsamba_extensions.so (from bin/default/lib/ldb-samba/libldb_module_ldbsamba_extensions.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libregistry-samba4.so (from bin/default/source4/lib/registry/libregistry-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/ldb/ildap.so (from bin/default/lib/ldb-samba/libldb_module_ildap.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/regdiff (from bin/default/source4/lib/registry/regdiff.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/regpatch (from bin/default/source4/lib/registry/regpatch.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/regshell (from bin/default/source4/lib/registry/regshell.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/regtree (from bin/default/source4/lib/registry/regtree.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtalloc-report-samba4.so (from bin/default/lib/util/libtalloc-report-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libtorture-samba4.so (from bin/default/lib/torture/libtorture-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libgpext-samba4.so (from bin/default/libgpo/libgpext-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libdnsserver-common-samba4.so (from bin/default/source4/dns_server/libdnsserver-common-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/oLschema2ldif (from bin/default/source4/utils/oLschema2ldif/oLschema2ldif.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libposix-eadb-samba4.so (from bin/default/source4/ntvfs/posix/libposix-eadb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/gentest (from bin/default/source4/torture/gentest.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/locktest (from bin/default/source4/torture/locktest.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/masktest (from bin/default/source4/torture/masktest.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libdcerpc-server-core.so.0.0.1 (from bin/default/librpc/libdcerpc-server-core.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/cifsdd (from bin/default/source4/client/cifsdd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/dumpmscat (from bin/default/lib/mscat/dumpmscat.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libmscat-samba4.so (from bin/default/lib/mscat/libmscat-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libgss-preauth-samba4.so (from bin/default/third_party/heimdal_build/libgss-preauth-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libkdc-samba4.so (from bin/default/third_party/heimdal_build/libkdc-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libheimntlm-samba4.so (from bin/default/third_party/heimdal_build/libheimntlm-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libhdb-samba4.so (from bin/default/third_party/heimdal_build/libhdb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libREG-FULL-samba4.so (from bin/default/source3/libREG-FULL-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libcmdline-contexts-samba4.so (from bin/default/source3/libcmdline-contexts-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/samba-bgqd (from bin/default/source3/samba-bgqd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libprinting-migrate-samba4.so (from bin/default/source3/libprinting-migrate-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libRPC-SERVER-LOOP-samba4.so (from bin/default/source3/rpc_server/libRPC-SERVER-LOOP-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libxattr-tdb-samba4.so (from bin/default/source3/libxattr-tdb-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/smbd (from bin/default/source3/smbd/smbd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbclient (from bin/default/source3/client/smbclient.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/libsmbclient.so.0.7.0 (from bin/default/source3/libsmb/libsmbclient.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbspool (from bin/default/source3/smbspool.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/fake_perms.so (from bin/default/source3/modules/libvfs_module_fake_perms.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/recycle.so (from bin/default/source3/modules/libvfs_module_recycle.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/fruit.so (from bin/default/source3/modules/libvfs_module_fruit.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/readonly.so (from bin/default/source3/modules/libvfs_module_readonly.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/cap.so (from bin/default/source3/modules/libvfs_module_cap.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/shadow_copy2.so (from bin/default/source3/modules/libvfs_module_shadow_copy2.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/xattr_tdb.so (from bin/default/source3/modules/libvfs_module_xattr_tdb.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/catia.so (from bin/default/source3/modules/libvfs_module_catia.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/io_uring.so (from bin/default/source3/modules/libvfs_module_io_uring.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/crossrename.so (from bin/default/source3/modules/libvfs_module_crossrename.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/streams_xattr.so (from bin/default/source3/modules/libvfs_module_streams_xattr.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/offline.so (from bin/default/source3/modules/libvfs_module_offline.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/btrfs.so (from bin/default/source3/modules/libvfs_module_btrfs.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/vfs/widelinks.so (from bin/default/source3/modules/libvfs_module_widelinks.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/samba-dcerpcd (from bin/default/source3/rpc_server/samba-dcerpcd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libRPC-WORKER-samba4.so (from bin/default/source3/rpc_server/libRPC-WORKER-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_classic (from bin/default/source3/rpc_server/rpcd_classic.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_lsad (from bin/default/source3/rpc_server/rpcd_lsad.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_winreg (from bin/default/source3/rpc_server/rpcd_winreg.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_spoolss (from bin/default/source3/rpc_server/rpcd_spoolss.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_fsrvp (from bin/default/source3/rpc_server/rpcd_fsrvp.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_epmapper (from bin/default/source3/rpc_server/rpcd_epmapper.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/rpcd_mdssvc (from bin/default/source3/rpc_server/rpcd_mdssvc.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libidmap-samba4.so (from bin/default/source3/winbindd/libidmap-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba/libnss-info-samba4.so (from bin/default/source3/winbindd/libnss-info-samba4.inst.so)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/rpcclient (from bin/default/source3/rpcclient/rpcclient.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/profiles (from bin/default/source3/utils/profiles.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbcontrol (from bin/default/source3/utils/smbcontrol.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbtree (from bin/default/source3/utils/smbtree.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbpasswd (from bin/default/source3/utils/smbpasswd.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/pdbedit (from bin/default/source3/utils/pdbedit.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbget (from bin/default/source3/utils/smbget.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/nmblookup (from bin/default/source3/utils/nmblookup.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbcacls (from bin/default/source3/utils/smbcacls.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbcquotas (from bin/default/source3/utils/smbcquotas.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/eventlogadm (from bin/default/source3/utils/eventlogadm.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/sharesec (from bin/default/source3/utils/sharesec.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/ntlm_auth (from bin/default/source3/utils/ntlm_auth.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/dbwrap_tool (from bin/default/source3/utils/dbwrap_tool.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/testparm (from bin/default/source3/utils/testparm.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/net (from bin/default/source3/utils/net.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/mvxattr (from bin/default/source3/utils/mvxattr.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/smbstatus (from bin/default/source3/utils/smbstatus.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/mdsearch (from bin/default/source3/utils/mdsearch.inst)
++ install /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/nmbd (from bin/default/source3/nmbd/nmbd.inst)
+Waf: Leaving directory `/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/bin/default'
+'install' finished successfully (2m33.245s)
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.built
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/packages /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs/usr/lib
+cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/*.so* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs/usr/lib/
+# rpath-install
+cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs/usr/lib/
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/tmp
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs/CONTROL
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/fakeroot /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/bash /home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-build -m "" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages
+Packaged contents of /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-libs into /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/samba4-libs_4.18.11-r1_aarch64_cortex-a53.ipk
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs.installed /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs/usr/lib
+cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/*.so* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs/usr/lib/
+# rpath-install
+cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/lib/samba /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs/usr/lib/
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs.installed
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/packages /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/bin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/{smbpasswd,pdbedit,testparm} /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/bin/
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/sbin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/smbd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/sbin/
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/nmbd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/sbin/
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/nmblookup /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/usr/bin/
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/config /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/init.d
+install -m0600 ./files/samba.config /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/config/samba4
+install -m0644 ./files/smb.conf.template /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba
+install -m0755 ./files/samba.init /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/init.d/samba4
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/tmp
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/CONTROL
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm; echo "$V_Package_samba4_server_conffiles" > conffiles;  )
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/fakeroot /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/bash /home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-build -m "" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba/smb.conf': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba/smbpasswd': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba/secrets.tdb': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba/passdb.tdb': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/samba/lmhosts': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/nsswitch.conf': No such file or directory
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/find: '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server/etc/krb5.conf': No such file or directory
+Packaged contents of /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-aarch64_cortex-a53/samba4-server into /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/samba4-server_4.18.11-r1_aarch64_cortex-a53.ipk
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server.installed /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/bin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/{smbpasswd,pdbedit,testparm} /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/bin/
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/sbin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/smbd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/sbin/
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/sbin/nmbd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/sbin/
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/ipkg-install/usr/bin/nmblookup /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/usr/bin/
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/config /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/samba /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/init.d
+install -m0600 ./files/samba.config /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/config/samba4
+install -m0644 ./files/smb.conf.template /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/samba
+install -m0755 ./files/samba.init /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/etc/init.d/samba4
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server.installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-libs/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.samba4-libs_installed
+echo "samba4-libs" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/samba4.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/samba-4.18.11/.pkgdir/samba4-server/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.samba4-server_installed
+echo "samba4-server" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/samba4.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/samba4'
+time: package/feeds/packages/samba4/compile#553.36#66.41#174.36
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-samba4'
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.prepared_41722a1d0608ce9cbccf4a3960352bdd_6664517399ebbbc92a37c5bb081b5c53_check
+for d in luasrc ucode htdocs root src; do if [ -d ./$d ]; then mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/$d; cp -fpR ./$d/* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/$d/; fi; done
+true
+[ ! -d ./src/ ] || cp -fpR ./src/. /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.prepared_41722a1d0608ce9cbccf4a3960352bdd_6664517399ebbbc92a37c5bb081b5c53
+rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.configured_*
+rm -f /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.luci-app-samba4_installed
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.configured_811dc2f0ccfbe4b68a068320f8578dbe
+rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.built
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.built_check
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.built
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4.installed /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/www
+cp -pR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/htdocs/* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/www/
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/www/ -type f -name '*.js' | while read src; do if jsmin < "$src" > "$src.o"; then mv "$src.o" "$src"; fi; done
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/www/ -type f -name '*.css' | while read src; do if csstidy "$src" --template=highest --remove_last_semicolon=true "$src.o"; then mv "$src.o" "$src"; fi; done
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/
+cp -pR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/root/* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4.installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-app-samba4/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-app-samba4_installed
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/packages /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4 /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/www
+cp -pR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/htdocs/* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/www/
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/www/ -type f -name '*.js' | while read src; do if jsmin < "$src" > "$src.o"; then mv "$src.o" "$src"; fi; done
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/www/ -type f -name '*.css' | while read src; do if csstidy "$src" --template=highest --remove_last_semicolon=true "$src.o"; then mv "$src.o" "$src"; fi; done
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/
+cp -pR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/root/* /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4 -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/wrt/wrt/OpenWrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/patchelf" /home/runner/work/wrt/wrt/OpenWrt/scripts/rstrip.sh /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci/tmp
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/CONTROL
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm; echo "$V_Package_luci_app_samba4_postinst" > postinst-pkg; chmod 0755 postinst-pkg; )
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/fakeroot /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/bash /home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-build -m "" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci
+Packaged contents of /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-app-samba4 into /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci/luci-app-samba4_26.315.10333~cc142cd_all.ipk
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/packages /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/etc/uci-defaults
+echo "uci set luci.languages.zh_cn='简体中文 (Simplified Chinese)'; uci commit luci" > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/etc/uci-defaults/luci-i18n-samba4-zh-cn
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/usr/lib/lua/luci/i18n
+po2lmo /home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-samba4/po/zh_Hans/samba4.po /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/usr/lib/lua/luci/i18n/samba4.zh-cn.lmo;
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/wrt/wrt/OpenWrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/patchelf" /home/runner/work/wrt/wrt/OpenWrt/scripts/rstrip.sh /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci/tmp
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/CONTROL
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/fakeroot /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/bash /home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-build -m "" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci
+Packaged contents of /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/ipkg-all/luci-i18n-samba4-zh-cn into /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/luci/luci-i18n-samba4-zh-cn_26.315.10333~cc142cd_all.ipk
+echo "luci-app-samba4" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-samba4.default.install
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn.installed /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn/etc/uci-defaults
+echo "uci set luci.languages.zh_cn='简体中文 (Simplified Chinese)'; uci commit luci" > /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn/etc/uci-defaults/luci-i18n-samba4-zh-cn
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn/usr/lib/lua/luci/i18n
+po2lmo /home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-samba4/po/zh_Hans/samba4.po /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn/usr/lib/lua/luci/i18n/samba4.zh-cn.lmo;
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn.installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-samba4/.pkgdir/luci-i18n-samba4-zh-cn/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-i18n-samba4-zh-cn_installed
+echo "luci-i18n-samba4-zh-cn" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-samba4.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-samba4'
+time: package/feeds/luci/luci-app-samba4/compile#0.27#0.16#0.41
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/utils/bzip2'
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/utils/bzip2'
+time: package/utils/bzip2/compile#0.09#0.03#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/argp-standalone'
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/argp-standalone'
+time: package/libs/argp-standalone/compile#0.08#0.04#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/musl-fts'
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/musl-fts'
+time: package/libs/musl-fts/compile#0.07#0.04#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/elfutils'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '1' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libelf.version || { echo '1' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libelf.version;  cp /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libelf.version /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libelf1.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/elfutils-0.191/.pkgdir/libelf/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libelf_installed
+echo "libelf" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/elfutils.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/elfutils'
+time: package/libs/elfutils/compile#0.08#0.04#0.12
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libbpf'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '1' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libbpf.version || { echo '1' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libbpf.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libbpf-1.4.3/.pkgdir/libbpf/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libbpf_installed
+echo "libbpf" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libbpf.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libbpf'
+time: package/libs/libbpf/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/iproute2-iptiny/iproute2-6.9.0/.pkgdir/ip-tiny/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ip-tiny_installed
+echo "ip-tiny" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iproute2.iptiny.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+time: package/network/utils/iproute2/iptiny/compile#0.08#0.04#0.12
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/iproute2-ipfull/iproute2-6.9.0/.pkgdir/ip-full/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ip-full_installed
+echo "ip-full" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iproute2.ipfull.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+time: package/network/utils/iproute2/ipfull/compile#0.08#0.03#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/iproute2-tctiny/iproute2-6.9.0/.pkgdir/tc-tiny/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.tc-tiny_installed
+echo "tc-tiny" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iproute2.tctiny.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iproute2'
+time: package/network/utils/iproute2/tctiny/compile#0.08#0.04#0.12
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/sqm-scripts'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/sqm-scripts-1.6.0/.pkgdir/sqm-scripts/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.sqm-scripts_installed
+echo "sqm-scripts" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/sqm-scripts.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/sqm-scripts'
+time: package/feeds/packages/sqm-scripts/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-sqm'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-sqm/.pkgdir/luci-app-sqm/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-app-sqm_installed
+echo "luci-app-sqm" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-sqm.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-sqm/.pkgdir/luci-i18n-sqm-zh-cn/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-i18n-sqm-zh-cn_installed
+echo "luci-i18n-sqm-zh-cn" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-sqm.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-sqm'
+time: package/feeds/luci/luci-app-sqm/compile#0.16#0.10#0.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libwebsockets'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libwebsockets-full/libwebsockets-4.3.3/.pkgdir/libwebsockets-full/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libwebsockets-full_installed
+echo "libwebsockets-full" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libwebsockets.full.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libwebsockets'
+time: package/feeds/packages/libwebsockets/full/compile#0.11#0.04#0.17
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/ttyd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ttyd-1.7.3/.pkgdir/ttyd/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ttyd_installed
+echo "ttyd" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/ttyd.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/ttyd'
+time: package/feeds/packages/ttyd/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-ttyd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-ttyd/.pkgdir/luci-app-ttyd/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-app-ttyd_installed
+echo "luci-app-ttyd" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-ttyd.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-ttyd/.pkgdir/luci-i18n-ttyd-zh-cn/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-i18n-ttyd-zh-cn_installed
+echo "luci-i18n-ttyd-zh-cn" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-ttyd.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-ttyd'
+time: package/feeds/luci/luci-app-ttyd/compile#0.15#0.11#0.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libcap-ng'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libcap-ng-0.8.4/.pkgdir/libcap-ng/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libcap-ng_installed
+echo "libcap-ng" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libcap-ng.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libcap-ng'
+time: package/feeds/packages/libcap-ng/compile#0.07#0.02#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libnfnetlink'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '0' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnfnetlink.version || { echo '0' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnfnetlink.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libnfnetlink-1.0.2/.pkgdir/libnfnetlink/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libnfnetlink_installed
+echo "libnfnetlink" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnfnetlink.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libnfnetlink'
+time: package/libs/libnfnetlink/compile#0.06#0.03#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libnetfilter-conntrack'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '3' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnetfilter-conntrack.version || { echo '3' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnetfilter-conntrack.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libnetfilter_conntrack-1.0.9/.pkgdir/libnetfilter-conntrack/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libnetfilter-conntrack_installed
+echo "libnetfilter-conntrack" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnetfilter-conntrack.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/libs/libnetfilter-conntrack'
+time: package/libs/libnetfilter-conntrack/compile#0.05#0.04#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/miniupnpd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/miniupnpd-nftables/miniupnpd-2.3.9/.pkgdir/miniupnpd-nftables/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.miniupnpd-nftables_installed
+echo "miniupnpd-nftables" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/miniupnpd.nftables.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/miniupnpd'
+time: package/feeds/packages/miniupnpd/nftables/compile#0.06#0.03#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-upnp'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-upnp/.pkgdir/luci-app-upnp/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-app-upnp_installed
+echo "luci-app-upnp" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-upnp.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-upnp/.pkgdir/luci-i18n-upnp-zh-cn/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-i18n-upnp-zh-cn_installed
+echo "luci-i18n-upnp-zh-cn" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-upnp.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-upnp'
+time: package/feeds/luci/luci-app-upnp/compile#0.15#0.11#0.26
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/etherwake'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/etherwake-1.09.orig/.pkgdir/etherwake/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.etherwake_installed
+echo "etherwake" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/etherwake.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/etherwake'
+time: package/feeds/packages/etherwake/compile#0.06#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-wol'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-wol/.pkgdir/luci-app-wol/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-app-wol_installed
+echo "luci-app-wol" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-wol.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-app-wol/.pkgdir/luci-i18n-wol-zh-cn/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-i18n-wol-zh-cn_installed
+echo "luci-i18n-wol-zh-cn" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-app-wol.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/applications/luci-app-wol'
+time: package/feeds/luci/luci-app-wol/compile#0.16#0.10#0.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-ip'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lib-ip/.pkgdir/luci-lib-ip/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lib-ip_installed
+echo "luci-lib-ip" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lib-ip.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-ip'
+time: package/feeds/luci/luci-lib-ip/compile#0.10#0.06#0.15
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-jsonc'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lib-jsonc/.pkgdir/luci-lib-jsonc/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lib-jsonc_installed
+echo "luci-lib-jsonc" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lib-jsonc.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-jsonc'
+time: package/feeds/luci/luci-lib-jsonc/compile#0.09#0.06#0.15
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-nixio'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lib-nixio/.pkgdir/luci-lib-nixio/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lib-nixio_installed
+echo "luci-lib-nixio" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lib-nixio.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-nixio'
+time: package/feeds/luci/luci-lib-nixio/compile#0.10#0.07#0.16
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-base'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lib-base/.pkgdir/luci-lib-base/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lib-base_installed
+echo "luci-lib-base" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lib-base.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-base'
+time: package/feeds/luci/luci-lib-base/compile#0.08#0.05#0.13
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/contrib/package/ucode-mod-lua'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ucode-mod-lua/.pkgdir/ucode-mod-lua/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ucode-mod-lua_installed
+echo "ucode-mod-lua" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/ucode-mod-lua.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/contrib/package/ucode-mod-lua'
+time: package/feeds/luci/ucode-mod-lua/compile#0.05#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/modules/luci-lua-runtime'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lua-runtime/.pkgdir/luci-lua-runtime/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lua-runtime_installed
+echo "luci-lua-runtime" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lua-runtime.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/modules/luci-lua-runtime'
+time: package/feeds/luci/luci-lua-runtime/compile#0.10#0.05#0.15
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/modules/luci-compat'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-compat/.pkgdir/luci-compat/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-compat_installed
+echo "luci-compat" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-compat.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/modules/luci-compat'
+time: package/feeds/luci/luci-compat/compile#0.09#0.05#0.14
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-ipkg'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/luci-lib-ipkg/.pkgdir/luci-lib-ipkg/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.luci-lib-ipkg_installed
+echo "luci-lib-ipkg" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/luci-lib-ipkg.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/luci/libs/luci-lib-ipkg'
+time: package/feeds/luci/luci-lib-ipkg/compile#0.08#0.05#0.13
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/firmware/nss-firmware'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/nss-firmware-2022.07.12~ade6bff5/.pkgdir/nss-firmware-ipq6018/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.nss-firmware-ipq6018_installed
+echo "nss-firmware-ipq6018" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/nss-firmware.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/nss-firmware-2022.07.12~ade6bff5/.pkgdir/nss-firmware-default/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.nss-firmware-default_installed
+echo "nss-firmware-default" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/nss-firmware.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/firmware/nss-firmware'
+time: package/feeds/nss_packages/nss-firmware/compile#0.07#0.04#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-mcs'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-mcs-12.5.2024.02.27~26d6424/.pkgdir/kmod-qca-mcs/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-mcs_installed
+echo "kmod-qca-mcs" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-mcs.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-mcs'
+time: package/feeds/nss_packages/qca-mcs/compile#0.07#0.03#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/qca-ssdk'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-ssdk-2024.06.13~c451136b/.pkgdir/kmod-qca-ssdk/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-ssdk_installed
+echo "kmod-qca-ssdk" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-ssdk.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/qca-ssdk'
+time: package/kernel/qca-ssdk/compile#0.07#0.04#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/qca-nss-dp'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-dp-2024.04.16~5bf8b91e/.pkgdir/kmod-qca-nss-dp/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-dp_installed
+echo "kmod-qca-nss-dp" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-dp.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/qca-nss-dp'
+time: package/kernel/qca-nss-dp/compile#0.06#0.04#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-drv'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-drv-12.5.2024.04.06~53a0dc1/.pkgdir/kmod-qca-nss-drv/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv_installed
+echo "kmod-qca-nss-drv" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-drv.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-drv'
+time: package/feeds/nss_packages/qca-nss-drv/compile#0.07#0.03#0.11
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/nat46'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/nat46-2022.09.19~4c5beee2/.pkgdir/kmod-nat46/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-nat46_installed
+echo "kmod-nat46" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/nat46.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/nat46'
+time: package/kernel/nat46/compile#0.06#0.04#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/ipv6/6rd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/6rd/.pkgdir/6rd/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.6rd_installed
+echo "6rd" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/6rd.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/ipv6/6rd'
+time: package/network/ipv6/6rd/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-clients'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-tun6rd/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-tun6rd_installed
+echo "kmod-qca-nss-drv-tun6rd" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-l2tpv2/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-l2tpv2_installed
+echo "kmod-qca-nss-drv-l2tpv2" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-pptp/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-pptp_installed
+echo "kmod-qca-nss-drv-pptp" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-pppoe/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-pppoe_installed
+echo "kmod-qca-nss-drv-pppoe" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-map-t/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-map-t_installed
+echo "kmod-qca-nss-drv-map-t" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-tunipip6/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-tunipip6_installed
+echo "kmod-qca-nss-drv-tunipip6" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-qdisc/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-qdisc_installed
+echo "kmod-qca-nss-drv-qdisc" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-igs/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-igs_installed
+echo "kmod-qca-nss-drv-igs" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-bridge-mgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-bridge-mgr_installed
+echo "kmod-qca-nss-drv-bridge-mgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-vlan-mgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-vlan-mgr_installed
+echo "kmod-qca-nss-drv-vlan-mgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-lag-mgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-lag-mgr_installed
+echo "kmod-qca-nss-drv-lag-mgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-gre/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-gre_installed
+echo "kmod-qca-nss-drv-gre" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-pvxlanmgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-pvxlanmgr_installed
+echo "kmod-qca-nss-drv-pvxlanmgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-eogremgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-eogremgr_installed
+echo "kmod-qca-nss-drv-eogremgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-clmapmgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-clmapmgr_installed
+echo "kmod-qca-nss-drv-clmapmgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-vxlanmgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-vxlanmgr_installed
+echo "kmod-qca-nss-drv-vxlanmgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-match/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-match_installed
+echo "kmod-qca-nss-drv-match" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-mirror/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-mirror_installed
+echo "kmod-qca-nss-drv-mirror" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-clients-12.5.2024.03.05~9a53b18/.pkgdir/kmod-qca-nss-drv-wifi-meshmgr/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-drv-wifi-meshmgr_installed
+echo "kmod-qca-nss-drv-wifi-meshmgr" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-clients.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-clients'
+time: package/feeds/nss_packages/qca-nss-clients/compile#0.12#0.08#0.23
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/ethtool'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ethtool-tiny/ethtool-6.6/.pkgdir/ethtool/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ethtool_installed
+echo "ethtool" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/ethtool.tiny.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/ethtool'
+time: package/network/utils/ethtool/tiny/compile#0.06#0.02#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-ecm'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-ecm-12.5.2024.06.20~92c7fa1/.pkgdir/kmod-qca-nss-ecm/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-ecm_installed
+echo "kmod-qca-nss-ecm" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-ecm.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-ecm'
+time: package/feeds/nss_packages/qca-nss-ecm/compile#0.07#0.03#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-macsec'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/qca-nss-macsec-12.4.5.2023.10.16~b94e22d/.pkgdir/kmod-qca-nss-macsec/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-qca-nss-macsec_installed
+echo "kmod-qca-nss-macsec" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/qca-nss-macsec.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/nss_packages/qca-nss-macsec'
+time: package/feeds/nss_packages/qca-nss-macsec/compile#0.06#0.04#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/boost'
+Selected Boost API aapcs for architecture aarch64 and cpu type "cortex-a53" 
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/boost'
+time: package/feeds/packages/boost/host-compile#0.55#0.37#0.89
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/boost'
+Selected Boost API aapcs for architecture aarch64 and cpu type "cortex-a53" 
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/boost_1_86_0/.pkgdir/boost-program_options/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.boost-program_options_installed
+echo "boost-program_options" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/boost.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/boost_1_86_0/.pkgdir/boost-system/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.boost-system_installed
+echo "boost-system" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/boost.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/boost_1_86_0/.pkgdir/boost/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.boost_installed
+echo "boost" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/boost.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/boost'
+time: package/feeds/packages/boost/compile#0.59#0.35#1.04
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/c-ares'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/c-ares-1.34.6/.pkgdir/libcares/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libcares_installed
+echo "libcares" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/c-ares.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/c-ares'
+time: package/feeds/packages/c-ares/compile#0.07#0.02#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/chinadns-ng'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/chinadns-ng-2025.08.09/.pkgdir/chinadns-ng/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.chinadns-ng_installed
+echo "chinadns-ng" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/chinadns-ng.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/chinadns-ng'
+time: package/feeds/packages/chinadns-ng/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/coremark'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/coremark-d5fad6bd094899101a4e5fd53af7298160ced6ab/.pkgdir/coremark/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.coremark_installed
+echo "coremark" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/coremark.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/coremark'
+time: package/feeds/packages/coremark/compile#0.06#0.02#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/acl'
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/acl'
+time: package/feeds/packages/acl/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/coreutils'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/coreutils-9.7/.pkgdir/coreutils/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.coreutils_installed
+echo "coreutils" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/coreutils.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/coreutils-9.7/.pkgdir/coreutils-base64/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.coreutils-base64_installed
+echo "coreutils-base64" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/coreutils.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/coreutils-9.7/.pkgdir/coreutils-nohup/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.coreutils-nohup_installed
+echo "coreutils-nohup" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/coreutils.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/coreutils'
+time: package/feeds/packages/coreutils/compile#0.11#0.05#0.15
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/dns2socks'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/dns2socks-2.1/.pkgdir/dns2socks/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.dns2socks_installed
+echo "dns2socks" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/dns2socks.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/dns2socks'
+time: package/feeds/packages/dns2socks/compile#0.06#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/dns2tcp'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/dns2tcp-1.1.2/.pkgdir/dns2tcp/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.dns2tcp_installed
+echo "dns2tcp" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/dns2tcp.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/dns2tcp'
+time: package/feeds/packages/dns2tcp/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/iperf3'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/iperf-nossl/iperf-3.22/.pkgdir/iperf3/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.iperf3_installed
+echo "iperf3" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iperf3.nossl.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/iperf-nossl/iperf-3.22/.pkgdir/libiperf3/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libiperf3_installed
+echo "libiperf3" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iperf3.nossl.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/iperf3'
+time: package/feeds/packages/iperf3/nossl/compile#0.06#0.04#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/ipt2socks'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ipt2socks-1.1.4/.pkgdir/ipt2socks/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ipt2socks_installed
+echo "ipt2socks" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/ipt2socks.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/ipt2socks'
+time: package/feeds/packages/ipt2socks/compile#0.05#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libnatpmp'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '1' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnatpmp.version || { echo '1' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnatpmp.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/libnatpmp-20230423/.pkgdir/libnatpmp/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libnatpmp_installed
+echo "libnatpmp" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/libnatpmp.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/libs/libnatpmp'
+time: package/feeds/packages/libnatpmp/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/lua-neturl'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/neturl-1.2-1/.pkgdir/lua-neturl/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.lua-neturl_installed
+echo "lua-neturl" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/lua-neturl.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/lua-neturl'
+time: package/feeds/packages/lua-neturl/compile#0.06#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/microsocks'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/microsocks-1.0.5/.pkgdir/microsocks/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.microsocks_installed
+echo "microsocks" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/microsocks.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/microsocks'
+time: package/feeds/packages/microsocks/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/miniupnpc'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/miniupnpc-2.2.8/.pkgdir/libminiupnpc/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libminiupnpc_installed
+echo "libminiupnpc" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/miniupnpc.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/miniupnpc'
+time: package/feeds/packages/miniupnpc/compile#0.06#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/node'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+echo '115' | cmp -s - /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/node.version || { echo '115' > /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/node.version;  } 
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/node-v20.20.2/.pkgdir/node/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.node_installed
+echo "node" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/node.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/node'
+time: package/feeds/packages/node/compile#0.38#0.18#0.56
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/golang/golang'
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/lang/golang/golang'
+time: package/feeds/packages/golang/host-compile#0.29#0.20#0.47
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/sing-box'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/sing-box-full/sing-box-1.12.25/.pkgdir/sing-box/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.sing-box_installed
+echo "sing-box" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/sing-box.full.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/sing-box'
+time: package/feeds/packages/sing-box/full/compile#0.09#0.07#0.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/tcping'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/tcping-2020.07.04~db910183/.pkgdir/tcping/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.tcping_installed
+echo "tcping" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/tcping.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/tcping'
+time: package/feeds/packages/tcping/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/trojan-plus'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/dl
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.trojan-plus-10.0.3.tar.zst.flock -c '  	/home/runner/work/wrt/wrt/OpenWrt/scripts/download.pl "/home/runner/work/wrt/wrt/OpenWrt/dl" "trojan-plus-10.0.3.tar.zst" "adad9914b2c1cffa0f8c2b10610f7119f77090ae5259872af0b82d2547500100" "" || (  /home/runner/work/wrt/wrt/OpenWrt/scripts/dl_github_archive.py --dl-dir="/home/runner/work/wrt/wrt/OpenWrt/dl" --url="https://github.com/peter-tank/trojan-plus.git" --version="a6394cdd718669b0c7491493a78e61f6f0f899b3" --subdir="trojan-plus-10.0.3" --source="trojan-plus-10.0.3.tar.zst" --hash="adad9914b2c1cffa0f8c2b10610f7119f77090ae5259872af0b82d2547500100" --submodules  || ( 	echo "Checking out files from the git repository..."; mkdir -p /home/runner/work/wrt/wrt/OpenWrt/tmp/dl && cd /home/runner/work/wrt/wrt/OpenWrt/tmp/dl && rm -rf trojan-plus-10.0.3 && [ \! -d trojan-plus-10.0.3 ] && git clone  https://github.com/peter-tank/trojan-plus.git trojan-plus-10.0.3 && (cd trojan-plus-10.0.3 && git checkout a6394cdd718669b0c7491493a78e61f6f0f899b3) && export TAR_TIMESTAMP=`cd trojan-plus-10.0.3 && git log -1 --format='\''@%ct'\''` && echo "Generating formal git archive (apply .gitattributes rules)" && (cd trojan-plus-10.0.3 && git config core.abbrev 8 && git archive --format=tar HEAD --output=../trojan-plus-10.0.3.tar.git) && tar --ignore-failed-read -C trojan-plus-10.0.3 -f trojan-plus-10.0.3.tar.git -r .git .gitmodules 2>/dev/null && rm -rf trojan-plus-10.0.3 && mkdir trojan-plus-10.0.3 && tar -C trojan-plus-10.0.3 -xf trojan-plus-10.0.3.tar.git && (cd trojan-plus-10.0.3 && git submodule update --init --recursive --  && rm -rf .git .gitmodules) && echo "Packing checkout..." && 	tar --numeric-owner --owner=0 --group=0 --mode=a-s --sort=name ${TAR_TIMESTAMP:+--mtime="$TAR_TIMESTAMP"} -c trojan-plus-10.0.3 | 	zstd -T0 --ultra -20 -c > /home/runner/work/wrt/wrt/OpenWrt/tmp/dl/trojan-plus-10.0.3.tar.zst && mv /home/runner/work/wrt/wrt/OpenWrt/tmp/dl/trojan-plus-10.0.3.tar.zst /home/runner/work/wrt/wrt/OpenWrt/dl/ && rm -rf trojan-plus-10.0.3; );  )    '
+Hash of the local file trojan-plus-10.0.3.tar.zst does not match (file: 490defd6444434c23233789c9adb7a40a6e387606f10d8436b0a81205c7559a7, requested: adad9914b2c1cffa0f8c2b10610f7119f77090ae5259872af0b82d2547500100) - deleting download.
+trojan-plus-10.0.3.tar.zst: Download from https://github.com/peter-tank/trojan-plus.git failed
+trojan-plus-10.0.3.tar.zst: Wrong hash (probably caused by .gitattributes), expecting adad9914b2c1cffa0f8c2b10610f7119f77090ae5259872af0b82d2547500100, got 84c9cfe946ae6f1977351a31658208396d46184630875faa93d670962b6e446b
+Checking out files from the git repository...
+Cloning into 'trojan-plus-10.0.3'...
+Note: switching to 'a6394cdd718669b0c7491493a78e61f6f0f899b3'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at a6394cd Bump 10.0.3 - #tproxy implement tcp tproxy of iptables - minor fixes
+Generating formal git archive (apply .gitattributes rules)
+Packing checkout...
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.prepared_d7a0ac68056a2daec9de3e9e4077237a_6664517399ebbbc92a37c5bb081b5c53_check
+. /home/runner/work/wrt/wrt/OpenWrt/include/shell.sh; zstdcat /home/runner/work/wrt/wrt/OpenWrt/dl/trojan-plus-10.0.3.tar.zst | tar -C /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.. -xf -
+[ ! -d ./src/ ] || cp -fpR ./src/. /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.prepared_d7a0ac68056a2daec9de3e9e4077237a_6664517399ebbbc92a37c5bb081b5c53
+rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.configured_*
+rm -f /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.trojan-plus_installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3; CFLAGS="-Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3=trojan-plus-10.0.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro " CXXFLAGS="-pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3=trojan-plus-10.0.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wall -Wextra -DPIC -fPIC -std=c++11 -O3 " LDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -Wl,--gc-sections -flto=auto -fuse-linker-plugin -znow -zrelro " cmake --no-warn-unused-cli -DCMAKE_SYSTEM_NAME=Linux -DCMAKE_SYSTEM_VERSION=1 -DCMAKE_SYSTEM_PROCESSOR=aarch64 -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_CXX_FLAGS_RELEASE="-DNDEBUG" -DCMAKE_C_COMPILER_LAUNCHER="" -DCMAKE_C_COMPILER="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc" -DCMAKE_CXX_COMPILER_LAUNCHER="" -DCMAKE_CXX_COMPILER="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-g++" -DCMAKE_ASM_COMPILER_LAUNCHER="" -DCMAKE_ASM_COMPILER="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc" -DCMAKE_EXE_LINKER_FLAGS:STRING="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -Wl,--gc-sections -flto=auto -fuse-linker-plugin -znow -zrelro" -DCMAKE_MODULE_LINKER_FLAGS:STRING="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -Wl,--gc-sections -flto=auto -fuse-linker-plugin -znow -zrelro -Wl,-Bsymbolic-functions" -DCMAKE_SHARED_LINKER_FLAGS:STRING="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/lib -L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib -fuse-ld=bfd -Wl,--gc-sections -flto=auto -fuse-linker-plugin -znow -zrelro -Wl,-Bsymbolic-functions" -DCMAKE_AR="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc-ar" -DCMAKE_NM="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc-nm" -DCMAKE_RANLIB="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc-ranlib" -DCMAKE_FIND_ROOT_PATH="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr;/home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl" -DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=BOTH -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY -DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY -DCMAKE_STRIP=: -DCMAKE_INSTALL_PREFIX=/usr -DDL_LIBRARY=/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl -DCMAKE_PREFIX_PATH=/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl -DCMAKE_SKIP_RPATH=TRUE -DCMAKE_EXPORT_PACKAGE_REGISTRY=FALSE -DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=FALSE -DCMAKE_FIND_PACKAGE_NO_SYSTEM_PACKAGE_REGISTRY=TRUE -DCMAKE_GENERATOR="Ninja" -DENABLE_MYSQL=OFF -DENABLE_NAT=ON -DENABLE_REUSE_PORT=ON -DENABLE_SSL_KEYLOG=ON -DENABLE_TLS13_CIPHERSUITES=ON -DFORCE_TCP_FASTOPEN=OFF -DSYSTEMD_SERVICE=OFF -DOPENSSL_USE_STATIC_LIBS=FALSE -DBoost_DEBUG=ON -DBoost_NO_BOOST_CMAKE=ON /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3 )
+Not searching for unused variables given on the command line.
+-- The CXX compiler identification is GNU 13.3.0
+-- The C compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/bin/aarch64-openwrt-linux-musl-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Using and shipping https://github.com/Microsoft/GSL version 
+Cloning into '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/external/GSL'...
+Note: switching to '0f6dbc9'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 0f6dbc9 Merge pull request #892 from JordanMaples/dev/jomaples/gsl3.1.0
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1706 ] _boost_TEST_VERSIONS = "1.85.0;1.85;1.84.0;1.84;1.83.0;1.83;1.82.0;1.82;1.81.0;1.81;1.80.0;1.80;1.79.0;1.79;1.78.0;1.78;1.77.0;1.77;1.76.0;1.76;1.75.0;1.75;1.74.0;1.74;1.73.0;1.73;1.72.0;1.72;1.71.0;1.71;1.70.0;1.70;1.69.0;1.69;1.68.0;1.68;1.67.0;1.67;1.66.0;1.66"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1707 ] Boost_USE_MULTITHREADED = "TRUE"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1708 ] Boost_USE_STATIC_LIBS = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1709 ] Boost_USE_STATIC_RUNTIME = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1710 ] Boost_ADDITIONAL_VERSIONS = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1711 ] Boost_NO_SYSTEM_PATHS = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1743 ] BOOST_ROOT = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1744 ] ENV{BOOST_ROOT} = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1745 ] BOOST_INCLUDEDIR = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1746 ] ENV{BOOST_INCLUDEDIR} = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1747 ] BOOST_LIBRARYDIR = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1748 ] ENV{BOOST_LIBRARYDIR} = <unset>
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1820 ] _boost_INCLUDE_SEARCH_DIRS = "PATHS;C:/boost/include;C:/boost;/sw/local/include"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1821 ] _boost_PATH_SUFFIXES = "boost-1_85_0;boost_1_85_0;boost/boost-1_85_0;boost/boost_1_85_0;boost-1_85;boost_1_85;boost/boost-1_85;boost/boost_1_85;boost-1_84_0;boost_1_84_0;boost/boost-1_84_0;boost/boost_1_84_0;boost-1_84;boost_1_84;boost/boost-1_84;boost/boost_1_84;boost-1_83_0;boost_1_83_0;boost/boost-1_83_0;boost/boost_1_83_0;boost-1_83;boost_1_83;boost/boost-1_83;boost/boost_1_83;boost-1_82_0;boost_1_82_0;boost/boost-1_82_0;boost/boost_1_82_0;boost-1_82;boost_1_82;boost/boost-1_82;boost/boost_1_82;boost-1_81_0;boost_1_81_0;boost/boost-1_81_0;boost/boost_1_81_0;boost-1_81;boost_1_81;boost/boost-1_81;boost/boost_1_81;boost-1_80_0;boost_1_80_0;boost/boost-1_80_0;boost/boost_1_80_0;boost-1_80;boost_1_80;boost/boost-1_80;boost/boost_1_80;boost-1_79_0;boost_1_79_0;boost/boost-1_79_0;boost/boost_1_79_0;boost-1_79;boost_1_79;boost/boost-1_79;boost/boost_1_79;boost-1_78_0;boost_1_78_0;boost/boost-1_78_0;boost/boost_1_78_0;boost-1_78;boost_1_78;boost/boost-1_78;boost/boost_1_78;boost-1_77_0;boost_1_77_0;boost/boost-1_77_0;boost/boost_1_77_0;boost-1_77;boost_1_77;boost/boost-1_77;boost/boost_1_77;boost-1_76_0;boost_1_76_0;boost/boost-1_76_0;boost/boost_1_76_0;boost-1_76;boost_1_76;boost/boost-1_76;boost/boost_1_76;boost-1_75_0;boost_1_75_0;boost/boost-1_75_0;boost/boost_1_75_0;boost-1_75;boost_1_75;boost/boost-1_75;boost/boost_1_75;boost-1_74_0;boost_1_74_0;boost/boost-1_74_0;boost/boost_1_74_0;boost-1_74;boost_1_74;boost/boost-1_74;boost/boost_1_74;boost-1_73_0;boost_1_73_0;boost/boost-1_73_0;boost/boost_1_73_0;boost-1_73;boost_1_73;boost/boost-1_73;boost/boost_1_73;boost-1_72_0;boost_1_72_0;boost/boost-1_72_0;boost/boost_1_72_0;boost-1_72;boost_1_72;boost/boost-1_72;boost/boost_1_72;boost-1_71_0;boost_1_71_0;boost/boost-1_71_0;boost/boost_1_71_0;boost-1_71;boost_1_71;boost/boost-1_71;boost/boost_1_71;boost-1_70_0;boost_1_70_0;boost/boost-1_70_0;boost/boost_1_70_0;boost-1_70;boost_1_70;boost/boost-1_70;boost/boost_1_70;boost-1_69_0;boost_1_69_0;boost/boost-1_69_0;boost/boost_1_69_0;boost-1_69;boost_1_69;boost/boost-1_69;boost/boost_1_69;boost-1_68_0;boost_1_68_0;boost/boost-1_68_0;boost/boost_1_68_0;boost-1_68;boost_1_68;boost/boost-1_68;boost/boost_1_68;boost-1_67_0;boost_1_67_0;boost/boost-1_67_0;boost/boost_1_67_0;boost-1_67;boost_1_67;boost/boost-1_67;boost/boost_1_67;boost-1_66_0;boost_1_66_0;boost/boost-1_66_0;boost/boost_1_66_0;boost-1_66;boost_1_66;boost/boost-1_66;boost/boost_1_66"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1836 ] location of version.hpp: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/boost/version.hpp
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1876 ] Boost_VERSION = "108600"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1877 ] Boost_VERSION_STRING = "1.86.0"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1878 ] Boost_VERSION_MACRO = "108600"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1879 ] Boost_VERSION_MAJOR = "1"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1880 ] Boost_VERSION_MINOR = "86"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1881 ] Boost_VERSION_PATCH = "0"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1882 ] Boost_VERSION_COUNT = "3"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1906 ] Boost_LIB_PREFIX = ""
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1907 ] Boost_NAMESPACE = "boost"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:953 ] _boost_COMPILER = "-gcc13" (guessed)
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1943 ] _boost_MULTITHREADED = "-mt"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2021 ] _boost_ARCHITECTURE_TAG = "" (detected)
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2025 ] _boost_RELEASE_ABI_TAG = "-"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2026 ] _boost_DEBUG_ABI_TAG = "-d"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2086 ] _boost_LIBRARY_SEARCH_DIRS_RELEASE = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/lib;/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/../lib;/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/stage/lib;PATHS;C:/boost/lib;C:/boost;/sw/local/lib"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2087 ] _boost_LIBRARY_SEARCH_DIRS_DEBUG = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/lib;/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/../lib;/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/stage/lib;PATHS;C:/boost/lib;C:/boost;/sw/local/lib"
+CMake Warning at /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1398 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1523 (_Boost_COMPONENT_DEPENDENCIES)
+  /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2135 (_Boost_MISSING_DEPENDENCIES)
+  CMakeLists.txt:199 (find_package)
+
+
+CMake Warning at /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1398 (message):
+  New Boost version may have incorrect or missing dependencies and imported
+  targets
+Call Stack (most recent call first):
+  /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:1523 (_Boost_COMPONENT_DEPENDENCIES)
+  /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2135 (_Boost_MISSING_DEPENDENCIES)
+  CMakeLists.txt:199 (find_package)
+
+
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2272 ] Searching for SYSTEM_LIBRARY_RELEASE: boost_system-gcc13-mt-1_86;boost_system-gcc13-mt;boost_system-gcc13-mt;boost_system-mt-1_86;boost_system-mt;boost_system-mt;boost_system-mt;boost_system
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:807 ] Boost_LIBRARY_DIR_RELEASE = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:809 ] _boost_LIBRARY_SEARCH_DIRS_RELEASE = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib;NO_DEFAULT_PATH;NO_CMAKE_FIND_ROOT_PATH"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2327 ] Searching for SYSTEM_LIBRARY_DEBUG: boost_system-gcc13-mt-d-1_86;boost_system-gcc13-mt-d;boost_system-gcc13-mt-d;boost_system-mt-d-1_86;boost_system-mt-d;boost_system-mt-d;boost_system-mt;boost_system
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:807 ] Boost_LIBRARY_DIR_DEBUG = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:809 ] _boost_LIBRARY_SEARCH_DIRS_DEBUG = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib;NO_DEFAULT_PATH;NO_CMAKE_FIND_ROOT_PATH"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2272 ] Searching for PROGRAM_OPTIONS_LIBRARY_RELEASE: boost_program_options-gcc13-mt-1_86;boost_program_options-gcc13-mt;boost_program_options-gcc13-mt;boost_program_options-mt-1_86;boost_program_options-mt;boost_program_options-mt;boost_program_options-mt;boost_program_options
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:807 ] Boost_LIBRARY_DIR_RELEASE = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:809 ] _boost_LIBRARY_SEARCH_DIRS_RELEASE = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib;NO_DEFAULT_PATH;NO_CMAKE_FIND_ROOT_PATH"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:2327 ] Searching for PROGRAM_OPTIONS_LIBRARY_DEBUG: boost_program_options-gcc13-mt-d-1_86;boost_program_options-gcc13-mt-d;boost_program_options-gcc13-mt-d;boost_program_options-mt-d-1_86;boost_program_options-mt-d;boost_program_options-mt-d;boost_program_options-mt;boost_program_options
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:807 ] Boost_LIBRARY_DIR_DEBUG = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib"
+-- [ /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/share/cmake-3.29/Modules/FindBoost.cmake:809 ] _boost_LIBRARY_SEARCH_DIRS_DEBUG = "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib;NO_DEFAULT_PATH;NO_CMAKE_FIND_ROOT_PATH"
+-- Found Boost: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include (found suitable version "1.86.0", minimum required is "1.66.0") found components: system program_options
+-- Found OpenSSL: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/lib/libcrypto.so (found suitable version "3.0.14", minimum required is "1.1.0")
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.configured_68b329da9893e34099c7d8ad5cb9c940
+rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.built
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.built_check
+MAKEFLAGS="" /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/ninja  -j1 -C /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3 
+ninja: Entering directory `/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3'
+[1/25] Building CXX object CMakeFiles/trojan.dir/src/core/authenticator.cpp.o
+[2/25] Building CXX object CMakeFiles/trojan.dir/src/core/config.cpp.o
+[3/25] Building CXX object CMakeFiles/trojan.dir/src/core/log.cpp.o
+[4/25] Building CXX object CMakeFiles/trojan.dir/src/core/service.cpp.o
+[5/25] Building CXX object CMakeFiles/trojan.dir/src/core/version.cpp.o
+[6/25] Building CXX object CMakeFiles/trojan.dir/src/core/pipeline.cpp.o
+[7/25] Building CXX object CMakeFiles/trojan.dir/src/core/icmpd.cpp.o
+[8/25] Building CXX object CMakeFiles/trojan.dir/src/core/utils.cpp.o
+[9/25] Building CXX object CMakeFiles/trojan.dir/src/main.cpp.o
+[10/25] Building CXX object CMakeFiles/trojan.dir/src/proto/socks5address.cpp.o
+[11/25] Building CXX object CMakeFiles/trojan.dir/src/proto/trojanrequest.cpp.o
+[12/25] Building CXX object CMakeFiles/trojan.dir/src/proto/udppacket.cpp.o
+[13/25] Building CXX object CMakeFiles/trojan.dir/src/proto/pipelinerequest.cpp.o
+[14/25] Building CXX object CMakeFiles/trojan.dir/src/session/clientsession.cpp.o
+[15/25] Building CXX object CMakeFiles/trojan.dir/src/session/forwardsession.cpp.o
+[16/25] Building CXX object CMakeFiles/trojan.dir/src/session/natsession.cpp.o
+[17/25] Building CXX object CMakeFiles/trojan.dir/src/session/serversession.cpp.o
+[18/25] Building CXX object CMakeFiles/trojan.dir/src/session/socketsession.cpp.o
+[19/25] Building CXX object CMakeFiles/trojan.dir/src/session/session.cpp.o
+[20/25] Building CXX object CMakeFiles/trojan.dir/src/session/pipelinecomponent.cpp.o
+[21/25] Building CXX object CMakeFiles/trojan.dir/src/session/udpforwardsession.cpp.o
+[22/25] Building CXX object CMakeFiles/trojan.dir/src/session/pipelinesession.cpp.o
+[23/25] Building CXX object CMakeFiles/trojan.dir/src/ssl/ssldefaults.cpp.o
+[24/25] Building CXX object CMakeFiles/trojan.dir/src/ssl/sslsession.cpp.o
+[25/25] Linking CXX executable trojan
+DESTDIR="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install" MAKEFLAGS="" /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/ninja  -j1 -C /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3 install
+ninja: Entering directory `/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/bin/trojan
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/etc/trojan/config.json
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/man/man1/trojan.1
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/config.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/overview.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/README.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/authenticator.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/protocol.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/usage.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/build.md
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/examples
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/examples/client.json-example
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/examples/forward.json-example
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/examples/server.json-example
+-- Installing: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/share/doc/trojan/examples/nat.json-example
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.built
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus.installed /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus/usr/sbin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/bin/trojan /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus/usr/sbin/trojan-plus
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus.installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/.pkgdir/trojan-plus/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.trojan-plus_installed
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus
+/home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-remove trojan-plus /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/trojan-plus_10.0.3-r2_aarch64_cortex-a53.ipk
+removed '/home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/trojan-plus_10.0.3-r2_aarch64_cortex-a53.ipk'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/bin/targets/qualcommax/ipq60xx/packages /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus/usr/sbin
+install -m0755 /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-install/usr/bin/trojan /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus/usr/sbin/trojan-plus
+find /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus -name 'CVS' -o -name '.svn' -o -name '.#*' -o -name '*~'| xargs -r rm -rf
+export CROSS="aarch64-openwrt-linux-musl-"  NO_RENAME=1 ; NM="aarch64-openwrt-linux-musl-nm" STRIP="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/sstrip -z" STRIP_KMOD="/home/runner/work/wrt/wrt/OpenWrt/scripts/strip-kmod.sh" PATCHELF="/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/patchelf" /home/runner/work/wrt/wrt/OpenWrt/scripts/rstrip.sh /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus
+rstrip.sh: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus/usr/sbin/trojan-plus: executable
+install -d -m0755 /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/tmp
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus/CONTROL
+(cd /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus/CONTROL; ( echo "$CONTROL"; printf "Description: "; echo "$DESCRIPTION" | sed -e 's,^[[:space:]]*, ,g'; ) > control; chmod 644 control; ( echo "#!/bin/sh"; echo "[ \"\${IPKG_NO_SCRIPT}\" = \"1\" ] && exit 0"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_postinst \$0 \$@"; ) > postinst; ( echo "#!/bin/sh"; echo "[ -s "\${IPKG_INSTROOT}/lib/functions.sh" ] || exit 0"; echo ". \${IPKG_INSTROOT}/lib/functions.sh"; echo "default_prerm \$0 \$@"; ) > prerm; chmod 0755 postinst prerm;  )
+/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/fakeroot /home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/bin/bash /home/runner/work/wrt/wrt/OpenWrt/scripts/ipkg-build -m "" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages
+Packaged contents of /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/trojan-plus-10.0.3/ipkg-aarch64_cortex-a53/trojan-plus into /home/runner/work/wrt/wrt/OpenWrt/bin/packages/aarch64_cortex-a53/packages/trojan-plus_10.0.3-r2_aarch64_cortex-a53.ipk
+echo "trojan-plus" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/trojan-plus.default.install
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus/host /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/packages
+find /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus -name '*.la' | xargs -r rm -f; 
+if [ -f /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/packages/trojan-plus.list ]; then /home/runner/work/wrt/wrt/OpenWrt/scripts/clean-package.sh "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/packages/trojan-plus.list" "/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl"; fi
+if [ -d /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus ]; then (cd /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus; find ./ > /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus.files); 	SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.staging-dir.flock -c ' mv /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus.files /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/packages/trojan-plus.list && cp -fpR /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus/* /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/; '; fi
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/tmp/stage-trojan-plus
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.trojan-plus_installed
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/trojan-plus'
+time: package/feeds/packages/trojan-plus/compile#61.11#3.94#50.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/unzip'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/unzip-6.0/unzip60/.pkgdir/unzip/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.unzip_installed
+echo "unzip" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/unzip.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/utils/unzip'
+time: package/feeds/packages/unzip/compile#0.05#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/wsdd2'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/wsdd2-2023.12.21~b676d8ac/.pkgdir/wsdd2/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.wsdd2_installed
+echo "wsdd2" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/wsdd2.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/wsdd2'
+time: package/feeds/packages/wsdd2/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/zerotier'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ZeroTierOne-1.14.1/.pkgdir/zerotier/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.zerotier_installed
+echo "zerotier" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/zerotier.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/feeds/packages/net/zerotier'
+time: package/feeds/packages/zerotier/compile#0.09#0.04#0.13
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/ath11k-firmware'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ath11k-firmware-2024.03.14~795809c7/.pkgdir/ath11k-firmware-ipq6018/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ath11k-firmware-ipq6018_installed
+echo "ath11k-firmware-ipq6018" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/ath11k-firmware.default.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ath11k-firmware-2024.03.14~795809c7/.pkgdir/ath11k-firmware-qcn9074/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ath11k-firmware-qcn9074_installed
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/ath11k-firmware'
+time: package/firmware/ath11k-firmware/compile#0.27#0.05#0.32
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/ipq-wifi'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ipq-wifi-2024.06.30~e82cba7e/.pkgdir/ipq-wifi-cmiot_ax18/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ipq-wifi-cmiot_ax18_installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ipq-wifi-2024.06.30~e82cba7e/.pkgdir/ipq-wifi-jdcloud_ax1800-pro/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ipq-wifi-jdcloud_ax1800-pro_installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ipq-wifi-2024.06.30~e82cba7e/.pkgdir/ipq-wifi-jdcloud_ax6600/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ipq-wifi-jdcloud_ax6600_installed
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/ipq-wifi-2024.06.30~e82cba7e/.pkgdir/ipq-wifi-zn_m2/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.ipq-wifi-zn_m2_installed
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/ipq-wifi'
+time: package/firmware/ipq-wifi/compile#0.08#0.02#0.10
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/wireless-regdb'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/wireless-regdb-2024.05.08/.pkgdir/wireless-regdb/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.wireless-regdb_installed
+echo "wireless-regdb" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/wireless-regdb.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/firmware/wireless-regdb'
+time: package/firmware/wireless-regdb/compile#0.05#0.03#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/cryptodev-linux'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/cryptodev-linux-cryptodev-linux-1.13/.pkgdir/kmod-cryptodev/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.kmod-cryptodev_installed
+echo "kmod-cryptodev" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/cryptodev-linux.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/cryptodev-linux'
+time: package/kernel/cryptodev-linux/compile#0.05#0.03#0.09
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/config/wifi-scripts'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/wifi-scripts-1.0/.pkgdir/wifi-scripts/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.wifi-scripts_installed
+echo "wifi-scripts" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/wifi-scripts.default.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/config/wifi-scripts'
+time: package/network/config/wifi-scripts/compile#0.05#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/services/hostapd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/hostapd-wpad-basic-mbedtls/hostapd-2024.03.09~695277a5/.pkgdir/hostapd-common/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.hostapd-common_installed
+echo "hostapd-common" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/hostapd.wpad-basic-mbedtls.install
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/hostapd-wpad-basic-mbedtls/hostapd-2024.03.09~695277a5/.pkgdir/wpad-basic-mbedtls/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.wpad-basic-mbedtls_installed
+echo "wpad-basic-mbedtls" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/hostapd.wpad-basic-mbedtls.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/services/hostapd'
+time: package/network/services/hostapd/wpad-basic-mbedtls/compile#0.14#0.11#0.25
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/services/hostapd'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/hostapd-wpad-full-openssl/hostapd-2024.03.09~695277a5/.pkgdir/wpad-openssl/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.wpad-openssl_installed
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/services/hostapd'
+time: package/network/services/hostapd/wpad-full-openssl/compile#0.15#0.08#0.23
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iw'
+mkdir -p /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+SHELL= flock /home/runner/work/wrt/wrt/OpenWrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/iw-tiny/iw-6.9/.pkgdir/iw/. /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+touch /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.iw_installed
+echo "iw" >> /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/iw.tiny.install
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/network/utils/iw'
+time: package/network/utils/iw/tiny/compile#0.06#0.02#0.08
+make[3]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/mac80211'
+rm -f /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/.built
+touch /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/.built_check
+. /home/runner/work/wrt/wrt/OpenWrt/include/shell.sh; var2file "V_mac80211_config" /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/.config
+make -C "/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15" KCFLAGS="-fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/hostpkg/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Tue Dec  1 14:22:35 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls= KBUILD_EXTRA_SYMBOLS="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/cryptodev-linux.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/fullconenat-nft.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/gpio-button-hotplug.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/nat46.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-mcs.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-clients.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-dp.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-drv.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-ecm.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-macsec.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-ssdk.symvers" CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.163 EXTRA_CFLAGS="-I/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/include -fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15=backports-6.6.15 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-drv -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-clients " KLIB_BUILD="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163" MODPROBE=true KLIB=/lib/modules/6.6.163 KERNEL_SUBLEVEL=6 KBUILD_LDFLAGS_MODULE_PREREQ= allnoconfig
+make[4]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+make[5]: 'Kconfig.versions' is up to date.
+make[6]: 'conf' is up to date.
+boolean symbol CRYPTO_LIB_ARC4 tested for 'm'? test forced to 'n'
+#
+# configuration written to .config
+#
+make[4]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+rm -rf /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/modules
+make  -C "/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15" KCFLAGS="-fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fno-caller-saves " HOSTCFLAGS="-O2 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/hostpkg/include -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Tue Dec  1 14:22:35 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/wrt/wrt/OpenWrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls= KBUILD_EXTRA_SYMBOLS="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/cryptodev-linux.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/fullconenat-nft.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/gpio-button-hotplug.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/nat46.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-mcs.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-clients.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-dp.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-drv.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-ecm.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-nss-macsec.symvers /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/symvers/qca-ssdk.symvers" CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.6.163 EXTRA_CFLAGS="-I/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/include -fmacro-prefix-map=/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15=backports-6.6.15 -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-drv -I/home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include/qca-nss-clients " KLIB_BUILD="/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/linux-6.6.163" MODPROBE=true KLIB=/lib/modules/6.6.163 KERNEL_SUBLEVEL=6 KBUILD_LDFLAGS_MODULE_PREREQ= modules
+make[4]: Entering directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+make[5]: 'Kconfig.versions' is up to date.
+make[7]: 'Kconfig.versions' is up to date.
+make[8]: 'conf' is up to date.
+boolean symbol CRYPTO_LIB_ARC4 tested for 'm'? test forced to 'n'
+#
+# configuration written to .config
+#
+Building backport-include/backport/autoconf.h ... done.
+  CC [M]  /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.o
+/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c: In function 'nl80211_common_reg_change_event':
+/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:17871:9: error: too many arguments to function 'genlmsg_multicast_allns'
+17871 |         genlmsg_multicast_allns(&nl80211_fam, msg, 0,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/backport-include/net/genetlink.h:3,
+                 from /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:25:
+./include/net/genetlink.h:487:5: note: declared here
+  487 | int genlmsg_multicast_allns(const struct genl_family *family,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c: In function 'nl80211_send_beacon_hint_event':
+/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.c:18571:9: error: too many arguments to function 'genlmsg_multicast_allns'
+18571 |         genlmsg_multicast_allns(&nl80211_fam, msg, 0,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+./include/net/genetlink.h:487:5: note: declared here
+  487 | int genlmsg_multicast_allns(const struct genl_family *family,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+make[9]: *** [scripts/Makefile.build:243: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless/nl80211.o] Error 1
+make[8]: *** [scripts/Makefile.build:480: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/net/wireless] Error 2
+make[7]: *** [Makefile:1948: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15] Error 2
+make[6]: *** [Makefile.build:13: modules] Error 2
+make[5]: *** [Makefile.real:105: modules] Error 2
+make[4]: *** [Makefile:121: modules] Error 2
+make[4]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15'
+make[3]: *** [Makefile:448: /home/runner/work/wrt/wrt/OpenWrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq60xx/mac80211-regular/backports-6.6.15/.built] Error 2
+make[3]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt/package/kernel/mac80211'
+time: package/kernel/mac80211/regular/compile#1.30#0.20#1.52
+    ERROR: package/kernel/mac80211 failed to build (build variant: regular).
+make[2]: *** [package/Makefile:173: package/kernel/mac80211/compile] Error 1
+make[2]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt'
+make[1]: *** [package/Makefile:167: /home/runner/work/wrt/wrt/OpenWrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+make[1]: Leaving directory '/home/runner/work/wrt/wrt/OpenWrt'
+make: *** [/home/runner/work/wrt/wrt/OpenWrt/include/toplevel.mk:248: world] Error 2
+exit_code=2
