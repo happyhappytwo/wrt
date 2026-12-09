@@ -359,6 +359,54 @@ add_wg_chk() {
 
 
 
+add_zn_m2_device() {
+    # 目标仓库(lapeng668/immortalwrt)没有 zn_m2：构建时补 DTS/设备定义/板型固件
+    local qdir="$BUILD_DIR/target/linux/qualcommax"
+    [ -d "$qdir" ] || return 0
+    [ -d "$BASE_PATH/patches/zn_m2" ] || return 0
+
+    local dtsdir="$qdir/files/arch/arm64/boot/dts/qcom"
+    mkdir -p "$dtsdir"
+    \cp -f "$BASE_PATH/patches/zn_m2/ipq6000-m2.dts"      "$dtsdir/"
+    \cp -f "$BASE_PATH/patches/zn_m2/ipq6000-cmiot.dtsi"  "$dtsdir/"
+    \cp -f "$BASE_PATH/patches/zn_m2/ipq6018-common.dtsi" "$dtsdir/"
+
+    local mk="$qdir/image/ipq60xx.mk"
+    if ! grep -q 'define Device/zn_m2' "$mk"; then
+        cat >> "$mk" <<'EOF'
+
+define Device/zn_m2
+	$(call Device/FitImage)
+	$(call Device/UbiFit)
+	DEVICE_VENDOR := ZN
+	DEVICE_MODEL := M2
+	BLOCKSIZE := 128k
+	PAGESIZE := 2048
+	SOC := ipq6000
+	DEVICE_DTS_CONFIG := config@cp03-c1
+endef
+TARGET_DEVICES += zn_m2
+EOF
+    fi
+
+    # 板型 BDF 走 rootfs overlay，避免改动 ipq-wifi 包
+    local bdfdir="$BUILD_DIR/files/lib/firmware/ath11k/IPQ6018/hw1.0"
+    mkdir -p "$bdfdir"
+    \cp -f "$BASE_PATH/patches/zn_m2/board-zn_m2.ipq6018" "$bdfdir/board-2.bin"
+}
+
+add_boost_system_stub() {
+    # Boost 1.90 移除了 boost-system，small8 的 trojan-plus 仍依赖它，补一个空壳包
+    local dst="$BUILD_DIR/package/boost-system"
+    [ -d "$BASE_PATH/patches/boost-system" ] || return 0
+    [ -d "$BUILD_DIR/package" ] || return 0
+    if [ ! -f "$dst/Makefile" ]; then
+        mkdir -p "$dst/files"
+        \cp -f "$BASE_PATH/patches/boost-system/Makefile" "$dst/"
+        \cp -f "$BASE_PATH/patches/boost-system/files/README" "$dst/files/"
+    fi
+}
+
 main() {
     clone_repo
     clean_up
@@ -386,6 +434,8 @@ main() {
    # update_pw_ha_chk
    # install_opkg_distfeeds
    # update_nss_pbuf_performance
+    add_zn_m2_device
+    add_boost_system_stub
     install_feeds
 }
 
