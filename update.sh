@@ -436,6 +436,20 @@ add_boost_system_stub() {
     fi
 }
 
+add_nf_conntrack6_stub() {
+    # Linux 5.0+ 把 IPv6 conntrack 并入 nf_conntrack，OpenWrt 已无 kmod-nf-conntrack6 包，
+    # 但 small8/firewall、jool、openvswitch 仍依赖它，导致安装 dockerd（依赖 uci-firewall）时失败。
+    # 补一个空壳包，依赖 kmod-nf-conntrack，让依赖名可解析。
+    local dst="$BUILD_DIR/package/nf-conntrack6"
+    [ -d "$BASE_PATH/patches/nf-conntrack6" ] || return 0
+    [ -d "$BUILD_DIR/package" ] || return 0
+    if [ ! -f "$dst/Makefile" ]; then
+        mkdir -p "$dst/files"
+        \cp -f "$BASE_PATH/patches/nf-conntrack6/Makefile" "$dst/"
+        \cp -f "$BASE_PATH/patches/nf-conntrack6/files/README" "$dst/files/"
+    fi
+}
+
 main() {
     clone_repo
     clean_up
@@ -465,6 +479,7 @@ main() {
    # update_nss_pbuf_performance
     add_zn_m2_device
     add_boost_system_stub
+    add_nf_conntrack6_stub
     install_feeds
 }
 
