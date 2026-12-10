@@ -126,7 +126,7 @@ install_small8() {
         adguardhome luci-app-adguardhome ddns-go luci-app-ddns-go taskd luci-lib-xterm luci-lib-taskd \
         luci-app-store quickstart luci-app-quickstart luci-app-istorex luci-app-cloudflarespeedtest \
         luci-theme-argon netdata luci-app-netdata lucky luci-app-lucky luci-app-openclash mihomo \
-        luci-app-mihomo luci-app-homeproxy || true
+        luci-app-mihomo luci-app-homeproxy UnblockNeteaseMusic luci-app-unblockmusic || true
 }
 
 install_feeds() {
@@ -424,6 +424,41 @@ insert_before(f"{bf}/lib/upgrade/platform.sh", "\tqihoo,360v6)\n", "\tzn,m2|\\\n
 PYEOF
 }
 
+fix_unblockneteasemusic() {
+    # small8 的包会把程序装进空的嵌套目录；0.29.0 的独立 bundle 位于 precompiled/
+    local makefile="$BUILD_DIR/feeds/small8/UnblockNeteaseMusic/Makefile"
+    [ -f "$makefile" ] || return 0
+    python3 - "$makefile" <<'PY'
+import pathlib
+import sys
+
+path = pathlib.Path(sys.argv[1])
+text = path.read_text()
+replacements = [
+    (
+        "\ttar -xzvf $(DL_DIR)/$(PKG_SOURCE) -C $(PKG_BUILD_DIR)\n"
+        "\tmkdir -p $(PKG_BUILD_DIR)/$(PKG_NAME)\n"
+        "\techo -e $(PKG_VERSION) > $(PKG_BUILD_DIR)/$(PKG_NAME)/core_ver",
+        "\ttar -xzf $(DL_DIR)/$(PKG_SOURCE) --strip-components=1 -C $(PKG_BUILD_DIR)\n"
+        "\techo -e $(PKG_VERSION) > $(PKG_BUILD_DIR)/core_ver",
+    ),
+    (
+        "\t$(CP) $(PKG_BUILD_DIR)/$(PKG_NAME)/* $(1)/usr/share/$(PKG_NAME)",
+        "\t$(CP) $(PKG_BUILD_DIR)/precompiled/* $(1)/usr/share/$(PKG_NAME)/\n"
+        "\t$(INSTALL_DATA) $(PKG_BUILD_DIR)/ca.crt $(PKG_BUILD_DIR)/server.crt \\\n"
+        "\t\t$(PKG_BUILD_DIR)/server.key $(PKG_BUILD_DIR)/package.json \\\n"
+        "\t\t$(PKG_BUILD_DIR)/core_ver $(1)/usr/share/$(PKG_NAME)/",
+    ),
+]
+for old, new in replacements:
+    if old in text:
+        text = text.replace(old, new, 1)
+    elif new not in text:
+        raise SystemExit(f"UnblockNeteaseMusic Makefile 未匹配到待修复内容: {old!r}")
+path.write_text(text)
+PY
+}
+
 add_boost_system_stub() {
     # Boost 1.90 移除了 boost-system，small8 的 trojan-plus 仍依赖它，补一个空壳包
     local dst="$BUILD_DIR/package/boost-system"
@@ -469,6 +504,7 @@ main() {
     fix_build_for_openssl
 #    update_ath11k_fw
     fix_mkpkg_format_invalid
+    fix_unblockneteasemusic
     chanage_cpuusage
    # update_tcping
     add_wg_chk
