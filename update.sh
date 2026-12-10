@@ -393,6 +393,35 @@ EOF
     local bdfdir="$BUILD_DIR/files/lib/firmware/ath11k/IPQ6018/hw1.0"
     mkdir -p "$bdfdir"
     \cp -f "$BASE_PATH/patches/zn_m2/board-zn_m2.ipq6018" "$bdfdir/board-2.bin"
+
+    # 补齐 zn_m2 的 base-files 规则（WiFi caldata / 有线网口 / LED / sysupgrade）
+    # 目标 immortalwrt 缺这些 zn,m2 规则：caldata 缺失→WiFi 起不来；网口不映射→有线无 IP
+    python3 - "$BUILD_DIR/target/linux/qualcommax/ipq60xx/base-files" <<'PYEOF'
+import sys, os
+bf = sys.argv[1]
+def insert_before(path, anchor, text, first_only=False):
+    if not os.path.isfile(path):
+        print("skip(missing):", path); return
+    s = open(path).read()
+    if 'zn,m2' in s:
+        print("skip(exists):", path); return
+    if anchor not in s:
+        print("!! anchor NOT found:", path, repr(anchor)); return
+    s = s.replace(anchor, text + anchor, 1) if first_only else s.replace(anchor, text + anchor)
+    open(path,'w').write(s)
+    print("patched:", os.path.relpath(path, bf))
+
+insert_before(f"{bf}/etc/hotplug.d/firmware/11-ath11k-caldata", "\tnetgear,wax214)\n", "\tzn,m2|\\\n")
+insert_before(f"{bf}/etc/board.d/02_network", "\tqihoo,360v6)\n", "\tzn,m2|\\\n", first_only=True)
+insert_before(f"{bf}/etc/board.d/01_leds", "esac\n",
+    'zn,m2)\n'
+    '\tucidef_set_led_netdev "wan" "WAN" "blue:wan" "wan"\n'
+    '\tucidef_set_led_netdev "wlan2g" "WLAN2G" "blue:wlan2g" "phy1-ap0"\n'
+    '\tucidef_set_led_netdev "wlan5g" "WLAN5G" "blue:wlan5g" "phy0-ap0"\n'
+    '\tucidef_set_led_netdev "lan" "LAN" "blue:lan" "br-lan"\n'
+    '\t;;\n', first_only=True)
+insert_before(f"{bf}/lib/upgrade/platform.sh", "\tqihoo,360v6)\n", "\tzn,m2|\\\n")
+PYEOF
 }
 
 add_boost_system_stub() {
