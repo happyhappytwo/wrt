@@ -459,6 +459,39 @@ path.write_text(text)
 PY
 }
 
+fix_unblockmusic_init_env() {
+    # 0.29.0 的独立 bundle 把证书路径写死为 __dirname/../server.{key,crt}，
+    # 而证书与 app.js 同装在 /usr/share/UnblockNeteaseMusic/，bundle 默认找不到证书，
+    # 一启动就崩溃 -> procd 反复重启。bundle 支持 SIGN_KEY/SIGN_CERT 覆盖，
+    # 在启动 node 前导出，让两个 node 进程（http/https）都能定位证书。
+    local init="$BUILD_DIR/feeds/small8/luci-app-unblockmusic/root/etc/init.d/unblockmusic"
+    [ -f "$init" ] || return 0
+    python3 - "$init" <<'PY'
+import pathlib
+import sys
+
+path = pathlib.Path(sys.argv[1])
+text = path.read_text()
+old = (
+    "            export ENABLE_LOCAL_VIP=true\n"
+    "        fi\n"
+    "        node /usr/share/UnblockNeteaseMusic/app.js -p 5200 $musictype >>/tmp/unblockmusic.log 2>&1 &"
+)
+new = (
+    "            export ENABLE_LOCAL_VIP=true\n"
+    "        fi\n"
+    "        export SIGN_KEY=/usr/share/UnblockNeteaseMusic/server.key\n"
+    "        export SIGN_CERT=/usr/share/UnblockNeteaseMusic/server.crt\n"
+    "        node /usr/share/UnblockNeteaseMusic/app.js -p 5200 $musictype >>/tmp/unblockmusic.log 2>&1 &"
+)
+if old in text:
+    text = text.replace(old, new, 1)
+elif new not in text:
+    raise SystemExit("unblockmusic init 脚本未匹配到 nodejs 启动块，无法注入证书环境变量")
+path.write_text(text)
+PY
+}
+
 add_boost_system_stub() {
     # Boost 1.90 移除了 boost-system，small8 的 trojan-plus 仍依赖它，补一个空壳包
     local dst="$BUILD_DIR/package/boost-system"
@@ -505,6 +538,7 @@ main() {
 #    update_ath11k_fw
     fix_mkpkg_format_invalid
     fix_unblockneteasemusic
+    fix_unblockmusic_init_env
     chanage_cpuusage
    # update_tcping
     add_wg_chk
