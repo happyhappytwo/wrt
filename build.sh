@@ -61,7 +61,7 @@ fi
 
 TARGET_DIR="$BASE_PATH/$BUILD_DIR/bin/targets"
 if [[ -d $TARGET_DIR ]]; then
-    find "$TARGET_DIR" -type f \( -name "*.bin" -o -name "*.ubi" -o -name "*.manifest" -o -name "*efi.img.gz" \) -exec rm -f {} +
+    find "$TARGET_DIR" -type f \( -name "*.bin" -o -name "*.ubi" -o -name "*.manifest" -o -name "*efi.img.gz" -o -name "*.ipk" -o -name "*.apk" \) -exec rm -f {} +
 fi
 
 make download -j$(nproc)
@@ -72,3 +72,13 @@ FIRMWARE_DIR="$BASE_PATH/firmware"
 mkdir -p "$FIRMWARE_DIR"
 find "$TARGET_DIR" -type f \( -name "*.bin" -o -name "*.ubi" -o -name "*.manifest" -o -name "*efi.img.gz" \) -exec cp -f {} "$FIRMWARE_DIR/" \;
 \rm -f "$BASE_PATH/firmware/Packages.manifest" 2>/dev/null
+
+# 收集本次编译产出的插件包（ipk/apk）并打包，方便离线安装
+PKG_DIR="$FIRMWARE_DIR/packages"
+mkdir -p "$PKG_DIR"
+find "$TARGET_DIR" -type f \( -name "*.ipk" -o -name "*.apk" \) -exec cp -f {} "$PKG_DIR/" \;
+if [ -n "$(ls -A "$PKG_DIR" 2>/dev/null)" ]; then
+    tar -czf "$FIRMWARE_DIR/packages.tar.gz" -C "$PKG_DIR" .
+else
+    rmdir "$PKG_DIR"
+fi

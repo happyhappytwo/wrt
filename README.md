@@ -24,3 +24,6 @@ cd wrt_relese
 
 编译CMCC RAX3000M:  
 ./build.sh cmcc_rax3000m_immwrt21  
+
+编译ZN M2、连我Link NN6000 V2（同一次编译产出两台设备的固件，并附带插件包 packages.tar.gz）:  
+./build.sh zn_m2_libwrt  

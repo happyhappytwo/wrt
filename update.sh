@@ -384,15 +384,11 @@ define Device/zn_m2
 	PAGESIZE := 2048
 	SOC := ipq6000
 	DEVICE_DTS_CONFIG := config@cp03-c1
+	DEVICE_PACKAGES := ipq-wifi-zn_m2
 endef
 TARGET_DEVICES += zn_m2
 EOF
     fi
-
-    # 板型 BDF 走 rootfs overlay，避免改动 ipq-wifi 包
-    local bdfdir="$BUILD_DIR/files/lib/firmware/ath11k/IPQ6018/hw1.0"
-    mkdir -p "$bdfdir"
-    \cp -f "$BASE_PATH/patches/zn_m2/board-zn_m2.ipq6018" "$bdfdir/board-2.bin"
 
     # 补齐 zn_m2 的 base-files 规则（WiFi caldata / 有线网口 / LED / sysupgrade）
     # 目标 immortalwrt 缺这些 zn,m2 规则：caldata 缺失→WiFi 起不来；网口不映射→有线无 IP
@@ -422,6 +418,143 @@ insert_before(f"{bf}/etc/board.d/01_leds", "esac\n",
     '\t;;\n', first_only=True)
 insert_before(f"{bf}/lib/upgrade/platform.sh", "\tqihoo,360v6)\n", "\tzn,m2|\\\n")
 PYEOF
+}
+
+add_nn6000_device() {
+    # 目标仓库(lapeng668/immortalwrt)没有 link_nn6000-v2：构建时补 DTS/设备定义/base-files 规则
+    local qdir="$BUILD_DIR/target/linux/qualcommax"
+    [ -d "$qdir" ] || return 0
+    [ -d "$BASE_PATH/patches/nn6000" ] || return 0
+
+    local dtsdir="$qdir/files/arch/arm64/boot/dts/qcom"
+    mkdir -p "$dtsdir"
+    \cp -f "$BASE_PATH/patches/nn6000/ipq6000-nn6000-v2.dts" "$dtsdir/"
+
+    local mk="$qdir/image/ipq60xx.mk"
+    if ! grep -q 'define Device/link_nn6000-v2' "$mk"; then
+        cat >> "$mk" <<'EOF'
+
+define Device/link_nn6000-v2
+	$(call Device/FitImage)
+	$(call Device/EmmcImage)
+	DEVICE_VENDOR := Link
+	DEVICE_MODEL := NN6000
+	DEVICE_VARIANT := v2
+	KERNEL_SIZE := 12288k
+	SOC := ipq6000
+	DEVICE_DTS_CONFIG := config@cp03-c1
+	DEVICE_PACKAGES := ipq-wifi-link_nn6000
+	IMAGE/factory.bin := append-kernel | pad-to $$(KERNEL_SIZE) | append-rootfs | append-metadata
+endef
+TARGET_DEVICES += link_nn6000-v2
+EOF
+    fi
+
+    # eMMC 机型：caldata 从 0:ART 提取、四个 LAN + 一个 WAN、sysupgrade 按 BOOTCONFIG 选 A/B 槽
+    python3 - "$qdir/ipq60xx/base-files" <<'PYEOF'
+import sys, os
+bf = sys.argv[1]
+def patch(path, replacements):
+    if not os.path.isfile(path):
+        print("skip(missing):", path); return
+    s = open(path).read()
+    if 'link,nn6000-v2' in s:
+        print("skip(exists):", path); return
+    for old, new in replacements:
+        if old not in s:
+            print("!! anchor NOT found:", path, repr(old)); return
+        s = s.replace(old, new, 1)
+    open(path,'w').write(s)
+    print("patched:", os.path.relpath(path, bf))
+
+patch(f"{bf}/etc/hotplug.d/firmware/11-ath11k-caldata", [
+    ("\tjdcloud,re-cs-02|\\\n", "\tlink,nn6000-v2|\\\n\tjdcloud,re-cs-02|\\\n"),
+])
+
+patch(f"{bf}/etc/board.d/02_network", [
+    ("\tlinksys,mr7350|\\\n", "\tlink,nn6000-v2|\\\n\tlinksys,mr7350|\\\n"),
+])
+
+upgrade_old = (
+    "\tjdcloud,re-ss-01|\\\n"
+    "\tjdcloud,re-cs-02|\\\n"
+    "\tjdcloud,re-cs-07)\n"
+    "\t\tCI_KERNPART=\"0:HLOS\"\n"
+)
+upgrade_new = (
+    "\tlink,nn6000-v2)\n"
+    "\t\tlocal cfgpart=$(find_mmc_part \"0:BOOTCONFIG\")\n"
+    "\t\tpart_num=\"$(hexdump -e '1/1 \"%01x|\"' -n 1 -s 148 -C $cfgpart | cut -f 1 -d \"|\" | head -n1)\"\n"
+    "\t\tif [ \"$part_num\" -eq \"1\" ]; then\n"
+    "\t\t\tCI_KERNPART=\"0:HLOS_1\"\n"
+    "\t\t\tCI_ROOTPART=\"rootfs_1\"\n"
+    "\t\telse\n"
+    "\t\t\tCI_KERNPART=\"0:HLOS\"\n"
+    "\t\t\tCI_ROOTPART=\"rootfs\"\n"
+    "\t\tfi\n"
+    "\t\temmc_do_upgrade \"$1\"\n"
+    "\t\t;;\n"
+) + upgrade_old
+
+copy_old = (
+    "\tjdcloud,re-ss-01|\\\n"
+    "\tjdcloud,re-cs-02|\\\n"
+    "\tjdcloud,re-cs-07)\n"
+    "\t\temmc_copy_config\n"
+)
+copy_new = (
+    "\tlink,nn6000-v2|\\\n"
+) + copy_old
+
+patch(f"{bf}/lib/upgrade/platform.sh", [
+    (upgrade_old, upgrade_new),
+    (copy_old, copy_new),
+])
+PYEOF
+}
+
+add_local_ipq_wifi_packages() {
+    # 目标仓库的 ipq-wifi 不包含这两块板子的 BDF，且多设备构建需要按设备安装，
+    # 因此本地生成 ipq-wifi-zn_m2 / ipq-wifi-link_nn6000 包（每台设备的 rootfs 各装各的 board-2.bin）
+    local pkgroot="$BUILD_DIR/package"
+    [ -d "$pkgroot" ] || return 0
+
+    make_bdf_pkg() {
+        local name=$1 title=$2 src=$3
+        local dst="$pkgroot/$name"
+        [ -f "$src" ] || return 0
+        [ -f "$dst/Makefile" ] && return 0
+        mkdir -p "$dst/files"
+        \cp -f "$src" "$dst/files/board-2.bin"
+        cat > "$dst/Makefile" <<EOF
+include \$(TOPDIR)/rules.mk
+
+PKG_NAME:=$name
+PKG_VERSION:=1
+PKG_RELEASE:=1
+
+include \$(INCLUDE_DIR)/package.mk
+
+define Package/$name
+  SECTION:=firmware
+  CATEGORY:=Firmware
+  TITLE:=board-2.bin for $title
+endef
+
+define Build/Compile
+endef
+
+define Package/$name/install
+	\$(INSTALL_DIR) \$(1)/lib/firmware/ath11k/IPQ6018/hw1.0
+	\$(INSTALL_DATA) \$(CURDIR)/files/board-2.bin \$(1)/lib/firmware/ath11k/IPQ6018/hw1.0/board-2.bin
+endef
+
+\$(eval \$(call BuildPackage,$name))
+EOF
+    }
+
+    make_bdf_pkg "ipq-wifi-zn_m2" "ZN M2" "$BASE_PATH/patches/zn_m2/board-zn_m2.ipq6018"
+    make_bdf_pkg "ipq-wifi-link_nn6000" "Link NN6000" "$BASE_PATH/patches/nn6000/board-link_nn6000.ipq6018"
 }
 
 fix_unblockneteasemusic() {
@@ -548,6 +681,8 @@ main() {
    # install_opkg_distfeeds
    # update_nss_pbuf_performance
     add_zn_m2_device
+    add_nn6000_device
+    add_local_ipq_wifi_packages
     add_boost_system_stub
     add_nf_conntrack6_stub
     install_feeds
