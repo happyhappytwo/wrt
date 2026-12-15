@@ -48,12 +48,17 @@ clean_up() {
 }
 
 reset_feeds_conf() {
-    git reset --hard origin/$REPO_BRANCH
-    git clean -f -d
-    git pull
+    git fetch origin $REPO_BRANCH
     if [[ $COMMIT_HASH != "none" ]]; then
+        # pin 到指定上游 commit：--depth 1 浅克隆只有 tip 对象，
+        # 上游前进后直接 checkout 旧 sha 会失败，需先单独拉取该 commit
+        git fetch --depth 1 origin $COMMIT_HASH
         git checkout $COMMIT_HASH
+    else
+        git reset --hard origin/$REPO_BRANCH
+        git pull
     fi
+    git clean -f -d
 }
 
 update_feeds() {
