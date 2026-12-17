@@ -35,8 +35,9 @@ COMMIT_HASH=${COMMIT_HASH:-none}
 
 $BASE_PATH/update.sh "$REPO_URL" "$REPO_BRANCH" "$BASE_PATH/$BUILD_DIR" "$COMMIT_HASH"
 
-# 仅 zn_m2_libwrt：把 SSH 横幅的 LibWrt 品牌换成 OpenWrt（源仓库不动）
-if [[ $Dev == "zn_m2_libwrt" ]]; then
+# 仅 zn_m2_libwrt 的 LibWrt 源仓库：把 SSH 横幅的 LibWrt 品牌换成 OpenWrt（源仓库不动）
+# RTL9617C 源仓库为 ImmortalWrt 品牌，保留其原始横幅
+if [[ $Dev == "zn_m2_libwrt" && $REPO_URL != *rtl9617c-immortalwrt* ]]; then
     cat > "$BASE_PATH/$BUILD_DIR/package/base-files/files/etc/banner" <<'OWRT_BANNER'
   _______                     ________        __
  |       |.-----.-----.-----.|  |  |  |.----.|  |_

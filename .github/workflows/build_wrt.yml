@@ -80,6 +80,20 @@ jobs:
         sudo -E systemctl daemon-reload
         sudo -E timedatectl set-timezone "Asia/Shanghai"
 
+    # RTL9617C 需要 clang/lld 编译 Taroko MIPS 协处理器固件（PE offload），
+    # 且 PON OMCI 组件需要 aarch64 musl 的 Rust 标准库
+    - name: Install RTL9617C Toolchain
+      if: inputs.model == 'zn_m2_libwrt'
+      env:
+        DEBIAN_FRONTEND: noninteractive
+      run: |
+        sudo -E apt -yqq install clang lld llvm
+        rustup target add aarch64-unknown-linux-musl
+        clang --version
+        ld.lld --version
+        llvm-objcopy --version
+        rustc --print target-libdir --target aarch64-unknown-linux-musl
+
     - name: Initialization Values
       run: |
         export BUILD_DATE=$(TZ=UTC-8 date +"%y.%m.%d_%H.%M.%S")
