@@ -130,7 +130,7 @@ install_small8() {
         luci-app-passwall alist luci-app-alist smartdns luci-app-smartdns v2dat mosdns luci-app-mosdns \
         adguardhome luci-app-adguardhome ddns-go luci-app-ddns-go taskd luci-lib-xterm luci-lib-taskd \
         luci-app-store quickstart luci-app-quickstart luci-app-istorex luci-app-cloudflarespeedtest \
-        luci-theme-argon netdata luci-app-netdata lucky luci-app-lucky luci-app-openclash mihomo \
+        luci-theme-argon luci-app-argon-config netdata luci-app-netdata lucky luci-app-lucky luci-app-openclash mihomo \
         luci-app-mihomo luci-app-homeproxy UnblockNeteaseMusic luci-app-unblockmusic || true
 }
 
@@ -680,14 +680,16 @@ main() {
     chanage_cpuusage
    # update_tcping
     add_wg_chk
-    add_ax6600_led
     set_custom_task
    # update_pw_ha_chk
    # install_opkg_distfeeds
    # update_nss_pbuf_performance
-    add_zn_m2_device
-    add_nn6000_device
-    add_local_ipq_wifi_packages
+    if [[ $REPO_URL != *rtl9617c-immortalwrt* ]]; then
+        add_ax6600_led
+        add_zn_m2_device
+        add_nn6000_device
+        add_local_ipq_wifi_packages
+    fi
     add_boost_system_stub
     add_nf_conntrack6_stub
     install_feeds
