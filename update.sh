@@ -656,6 +656,62 @@ add_nf_conntrack6_stub() {
     fi
 }
 
+fix_rtl9617c_wifi_mac() {
+    # TYFZA1 的两颗 AP 芯片若未提供有效工厂 MAC，hostapd 创建 phy*-ap0 时会被
+    # nl80211 拒绝（Invalid address for specified address family）。仅在地址无效时
+    # 从有线 MAC 派生，保留有效的工厂 MAC。
+    local base_files="$BUILD_DIR/target/linux/rtl9617c/base-files"
+    local hotplug_dir="$base_files/etc/hotplug.d/ieee80211"
+    [ -d "$base_files" ] || return 0
+
+    mkdir -p "$hotplug_dir"
+    cat > "$hotplug_dir/10-tyfza1-wifi-mac" <<'EOF'
+[ "$ACTION" = "add" ] || exit 0
+
+. /lib/functions.sh
+. /lib/functions/system.sh
+
+[ "$(board_name)" = "tianyi,tyfza1-4ge-asic" ] || exit 0
+
+valid_mac() {
+	case "$1" in
+	??:??:??:??:??:??) ;;
+	*) return 1 ;;
+	esac
+	case "$1" in
+	00:00:00:00:00:00|ff:ff:ff:ff:ff:ff|FF:FF:FF:FF:FF:FF) return 1 ;;
+	esac
+	[ $((0x${1%%:*} & 1)) -eq 0 ]
+}
+
+phy_dir="/sys${DEVPATH}"
+phy_name="${DEVPATH##*/}"
+phy_idx="${phy_name#phy}"
+case "$phy_idx" in
+''|*[!0-9]*) exit 0 ;;
+esac
+
+current_mac="$(cat "$phy_dir/macaddress" 2>/dev/null)"
+valid_mac "$current_mac" && exit 0
+
+base_mac=""
+for dev in lan1 lan2 lan3 lan4; do
+	candidate="$(cat "/sys/class/net/$dev/address" 2>/dev/null)"
+	if valid_mac "$candidate"; then
+		base_mac="$candidate"
+		break
+	fi
+done
+[ -n "$base_mac" ] || exit 0
+
+wifi_mac="$(macaddr_add "$base_mac" $((16 + phy_idx)))"
+if valid_mac "$wifi_mac" && echo "$wifi_mac" > "$phy_dir/macaddress"; then
+	logger -t rtl9617c-wifi-mac "invalid factory MAC on $phy_name, using $wifi_mac"
+fi
+EOF
+    chmod 755 "$hotplug_dir/10-tyfza1-wifi-mac"
+}
+
 main() {
     clone_repo
     clean_up
@@ -692,6 +748,7 @@ main() {
     fi
     add_boost_system_stub
     add_nf_conntrack6_stub
+    fix_rtl9617c_wifi_mac
     install_feeds
 }
 
