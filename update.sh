@@ -656,6 +656,31 @@ add_nf_conntrack6_stub() {
     fi
 }
 
+set_rtl9617c_lan4_as_wan() {
+    # RTL9617C 板子没有独立 WAN 网口，板级默认 wan 是 PON 光口 pon0；
+    # 这里把 4 口板型的 lan4 改成 WAN（DHCP），br-lan 只保留 lan1~lan3。
+    # 只改 4 口板型，2 口的 tyfca1 保持 pon0 不变。
+    local board_sh="$BUILD_DIR/target/linux/rtl9617c/base-files/etc/board.d/02_network"
+    [ -f "$board_sh" ] || return 0
+
+    python3 - "$board_sh" <<'PY'
+import pathlib
+import sys
+
+path = pathlib.Path(sys.argv[1])
+text = path.read_text()
+old = 'ucidef_set_interfaces_lan_wan "lan1 lan2 lan3 lan4" "pon0"'
+new = 'ucidef_set_interfaces_lan_wan "lan1 lan2 lan3" "lan4"'
+if new in text:
+    print("skip(exists):", path)
+elif old not in text:
+    raise SystemExit("02_network 未匹配到 4 口 LAN + pon0 WAN 的默认行，无法把 lan4 改成 WAN")
+else:
+    path.write_text(text.replace(old, new))
+    print("patched: lan4 -> wan")
+PY
+}
+
 main() {
     clone_repo
     clean_up
@@ -692,6 +717,7 @@ main() {
     fi
     add_boost_system_stub
     add_nf_conntrack6_stub
+    set_rtl9617c_lan4_as_wan
     install_feeds
 }
 
