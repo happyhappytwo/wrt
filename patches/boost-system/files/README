@@ -1,0 +1,5 @@
+boost-system is a compatibility stub.
+
+Boost.System is header-only since Boost 1.69 and its headers are provided by
+the "boost" package. This package exists only so that packages declaring a
+dependency on the historical "boost-system" package can still be installed.

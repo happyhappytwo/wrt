@@ -1,0 +1,31 @@
+#!/bin/sh
+# cpuusage — 替换 LuCI 概览页原生 top 统计
+# 输出: CPU: x% HWE: y% ECM: z
+#   CPU = 100 - idle（与上游 LuCI 一致）
+#   HWE = qca-nss-drv 硬件卸载引擎负载（多核取最忙核）
+#   ECM = ECM 连接数
+
+# --- CPU 总占用：按 "idle" 关键字定位，不依赖行号/固定字段序 ---
+cpu=$(top -bn1 2>/dev/null | awk '/CPU:/ {for(i=1;i<=NF;i++) if($i=="idle"){printf "%d", 100-$(i-1); exit}}')
+[ -n "$cpu" ] || cpu=0
+out="CPU: ${cpu}%"
+
+# --- NSS HWE：提取含 % 的数字取最大，兼容两种统计文件 ---
+for f in /sys/kernel/debug/qca-nss-drv/stats/cpu_load_ubi \
+         /sys/kernel/debug/qca-nss-drv/stats/cpu_load; do
+    [ -r "$f" ] || continue
+    hwe=$(awk '{if(match($0, /[0-9]+%/)){v=substr($0,RSTART,RLENGTH);gsub(/%/,"",v);if(v+0>m)m=v+0}} END{printf "%d", m+0}' "$f" 2>/dev/null)
+    [ -n "$hwe" ] && out="${out} HWE: ${hwe}%"
+    break
+done
+
+# --- ECM 连接数：两个常见路径都试 ---
+for e in /sys/kernel/debug/ecm/ecm_db/connection_count_simple \
+         /sys/kernel/debug/ecm/ecm_db/connection_count; do
+    [ -r "$e" ] || continue
+    ec=$(cat "$e" 2>/dev/null)
+    [ -n "$ec" ] && out="${out} ECM: ${ec}"
+    break
+done
+
+printf '%s' "$out"

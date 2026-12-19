@@ -1,0 +1,9 @@
+firmware/
+.pc/
+libwrt/
+OpenWrt/
+test/
+compilecfg/test.ini
+deconfig/test.config
+*.swp
+.vscode/settings.json

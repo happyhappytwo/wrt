@@ -1,0 +1,12 @@
+This is a compatibility package.
+
+On Linux 5.0 and newer the IPv6 connection tracking code is built into
+nf_conntrack itself, so OpenWrt no longer ships a separate
+kmod-nf-conntrack6 kernel module.
+
+A few out-of-tree packages (jool, openvswitch, small8 firewall) still
+declare a dependency on kmod-nf-conntrack6. Installing dockerd pulls in
+uci-firewall, which may resolve to one of those packages and then fail
+on the missing kmod-nf-conntrack6. This package keeps that name
+resolvable and pulls in kmod-nf-conntrack, which already provides the
+IPv6 connection tracking functionality.
