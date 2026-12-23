@@ -2,6 +2,7 @@ firmware/
 .pc/
 libwrt/
 OpenWrt/
+ZWRT/
 test/
 compilecfg/test.ini
 deconfig/test.config
