@@ -666,6 +666,13 @@ main() {
     clone_repo
     clean_up
     reset_feeds_conf
+    # ZWRT 已固定官方 feeds，避免通用 small8/qmodem 和软件包补丁污染目标源码
+    if [[ $REPO_URL == *fxfall/ZWRT* ]]; then
+        ./scripts/feeds clean
+        ./scripts/feeds update -a
+        ./scripts/feeds install -a
+        return
+    fi
     update_feeds
     remove_unwanted_packages
    # fix_default_set

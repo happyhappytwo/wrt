@@ -27,3 +27,7 @@ cd wrt_relese
 
 编译ZN M2、连我Link NN6000 V2（同一次编译产出两台设备的固件，并附带插件包 packages.tar.gz）:  
 ./build.sh zn_m2_libwrt  
+
+编译中兴ZXHN G7615V2（MT7916开源MT76驱动，包含LuCI、PON与FTTR组件）:
+
+./build.sh zwrt-zte_g7615v2-mt76

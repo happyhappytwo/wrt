@@ -19,6 +19,7 @@ on:
           - redmi_ax5_libwrt
           - zn_m2_libwrt
           - x64_immwrt
+          - zwrt-zte_g7615v2-mt76
       runs-on:
         required: true
         description: Runs on...
