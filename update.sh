@@ -671,6 +671,15 @@ main() {
         ./scripts/feeds clean
         ./scripts/feeds update -a
         ./scripts/feeds install -a
+        # istore 仅在 small8 源提供：只安装所需包，避免整源引入与 ZWRT 官方包冲突
+        if ! grep -q "small8" ./feeds.conf.default; then
+            [ -z "$(tail -c 1 ./feeds.conf.default)" ] || echo "" >>./feeds.conf.default
+            echo "src-git small8 https://github.com/kenzok8/small-package" >>./feeds.conf.default
+        fi
+        ./scripts/feeds update small8
+        for pkg in luci-lib-taskd taskd luci-lib-xterm quickstart luci-app-quickstart luci-app-store luci-app-istorex; do
+            ./scripts/feeds install -p small8 "$pkg" || true
+        done
         return
     fi
     update_feeds
