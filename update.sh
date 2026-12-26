@@ -671,6 +671,12 @@ main() {
         ./scripts/feeds clean
         ./scripts/feeds update -a
         ./scripts/feeds install -a
+        # 上游主题仅提供繁体翻译，这里补入简体 po（生成 luci-i18n-aerowrt-zh-cn）
+        local theme_dir="$BUILD_DIR/package/utils/luci-theme-aerowrt"
+        if [[ -f "$BASE_PATH/patches/aerowrt-zh-cn/aerowrt.po" && -d "$theme_dir" ]]; then
+            mkdir -p "$theme_dir/po/zh_Hans"
+            \cp -f "$BASE_PATH/patches/aerowrt-zh-cn/aerowrt.po" "$theme_dir/po/zh_Hans/aerowrt.po"
+        fi
         # istore 仅在 small8 源提供：只安装所需包，避免整源引入与 ZWRT 官方包冲突
         if ! grep -q "small8" ./feeds.conf.default; then
             [ -z "$(tail -c 1 ./feeds.conf.default)" ] || echo "" >>./feeds.conf.default
