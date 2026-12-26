@@ -69,12 +69,24 @@ if grep -q "^CONFIG_PACKAGE_luci-app-store=y" "$CONFIG_FILE"; then
             missing="$missing $sym"
         fi
     done
-    echo "---- kconfig 定义与依赖 ----"
-    for sym in $ISTORE_SYMS; do
-        defs=$(grep -A6 "^config ${sym}\$" tmp/.config-package.in 2>/dev/null | grep -E 'depends|select' | head -4)
-        echo "[$sym]"
-        echo "${defs:-  <tmp/.config-package.in 中未定义>}"
+    echo "---- kconfig 文件 ----"
+    if [[ -f tmp/.config-package.in ]]; then
+        echo "  行数: $(wc -l < tmp/.config-package.in), config 条目: $(grep -c '^config ' tmp/.config-package.in)"
+    else
+        echo "  tmp/.config-package.in 不存在"
+        ls tmp/ 2>/dev/null | head -10
+    fi
+    for sym in PACKAGE_taskd PACKAGE_luci-lib-xterm PACKAGE_luci-app-store PACKAGE_luci-app-istorex; do
+        ln=$(grep -n "^config ${sym}\$" tmp/.config-package.in 2>/dev/null | head -1 | cut -d: -f1)
+        if [[ -n $ln ]]; then
+            echo "  [$sym] 定义于第 ${ln} 行:"
+            sed -n "${ln},$((ln + 8))p" tmp/.config-package.in | sed 's/^/    /'
+        else
+            echo "  [$sym] 未在 kconfig 中定义"
+        fi
     done
+    echo "---- taskd Makefile ----"
+    grep -n 'DEPENDS' package/feeds/small8/taskd/Makefile 2>/dev/null || echo "  未找到 Makefile"
     echo "---- small8 包目录 ----"
     ls -d package/feeds/small8/taskd package/feeds/small8/luci-lib-taskd package/feeds/small8/luci-app-store 2>/dev/null || echo "  small8 包目录缺失"
     if [[ -n $missing ]]; then
