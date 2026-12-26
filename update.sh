@@ -686,6 +686,11 @@ main() {
         for pkg in luci-lib-taskd taskd luci-lib-xterm quickstart luci-app-quickstart luci-app-store luci-app-istorex; do
             ./scripts/feeds install -p small8 "$pkg" || true
         done
+        # small8 的 taskd 依赖 script-utils，ZWRT 的 feeds 中没有该包，
+        # kconfig 会把 taskd 及整条 istore 链强制为 n，这里移除该依赖
+        if [[ -f package/feeds/small8/taskd/Makefile ]]; then
+            sed -i 's/[[:space:]]*+script-utils//' package/feeds/small8/taskd/Makefile
+        fi
         return
     fi
     update_feeds
