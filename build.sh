@@ -56,6 +56,21 @@ fi
 cd "$BASE_PATH/$BUILD_DIR"
 make defconfig
 
+# 校验 istore 链路是否被 defconfig 真正选中，避免"编译成功但插件未编入"
+if grep -q "^CONFIG_PACKAGE_luci-app-store=y" "$CONFIG_FILE"; then
+    ISTORE_SYMS="PACKAGE_taskd PACKAGE_luci-lib-taskd PACKAGE_luci-lib-xterm PACKAGE_quickstart PACKAGE_luci-app-quickstart PACKAGE_luci-app-store PACKAGE_luci-app-istorex"
+    missing=""
+    for sym in $ISTORE_SYMS; do
+        grep -q "^CONFIG_${sym}=y" .config || missing="$missing $sym"
+    done
+    echo "---- istore 配置检查 ----"
+    grep -E "PACKAGE_(taskd|luci-lib-taskd|luci-lib-xterm|quickstart|luci-app-quickstart|luci-app-store|luci-app-istorex)=" .config | head -20 || true
+    if [[ -n $missing ]]; then
+        echo "ERROR: 以下 istore 相关配置未被 defconfig 选中:$missing"
+        exit 1
+    fi
+fi
+
 if [[ $Build_Mod == "debug" ]]; then
     exit 0
 fi
