@@ -59,12 +59,24 @@ make defconfig
 # 校验 istore 链路是否被 defconfig 真正选中，避免"编译成功但插件未编入"
 if grep -q "^CONFIG_PACKAGE_luci-app-store=y" "$CONFIG_FILE"; then
     ISTORE_SYMS="PACKAGE_taskd PACKAGE_luci-lib-taskd PACKAGE_luci-lib-xterm PACKAGE_quickstart PACKAGE_luci-app-quickstart PACKAGE_luci-app-store PACKAGE_luci-app-istorex"
+    echo "---- istore 配置检查 ----"
+    grep -m1 '^CONFIG_TARGET_ARCH_PACKAGES=' .config || echo "ARCH: 未定义"
     missing=""
     for sym in $ISTORE_SYMS; do
-        grep -q "^CONFIG_${sym}=y" .config || missing="$missing $sym"
+        line=$(grep -m1 -E "^(CONFIG_${sym}=|# CONFIG_${sym} is not set)" .config || true)
+        echo "${sym}: ${line:-<未出现在 .config>}"
+        if [[ $line != "CONFIG_${sym}=y" ]]; then
+            missing="$missing $sym"
+        fi
     done
-    echo "---- istore 配置检查 ----"
-    grep -E "PACKAGE_(taskd|luci-lib-taskd|luci-lib-xterm|quickstart|luci-app-quickstart|luci-app-store|luci-app-istorex)=" .config | head -20 || true
+    echo "---- kconfig 定义与依赖 ----"
+    for sym in $ISTORE_SYMS; do
+        defs=$(grep -A6 "^config ${sym}\$" tmp/.config-package.in 2>/dev/null | grep -E 'depends|select' | head -4)
+        echo "[$sym]"
+        echo "${defs:-  <tmp/.config-package.in 中未定义>}"
+    done
+    echo "---- small8 包目录 ----"
+    ls -d package/feeds/small8/taskd package/feeds/small8/luci-lib-taskd package/feeds/small8/luci-app-store 2>/dev/null || echo "  small8 包目录缺失"
     if [[ -n $missing ]]; then
         echo "ERROR: 以下 istore 相关配置未被 defconfig 选中:$missing"
         exit 1
