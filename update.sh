@@ -671,6 +671,12 @@ main() {
         ./scripts/feeds clean
         ./scripts/feeds update -a
         ./scripts/feeds install -a
+        # 上游机型 profile 的 DEVICE_PACKAGES 默认强制带 Design 主题，这里从源码中移除
+        for mk in target/linux/zte/image/pon-onus.mk target/linux/zte/image/routers.mk; do
+            if [[ -f $mk ]]; then
+                sed -i 's/[[:space:]]*luci-theme-design[[:space:]]*/ /' "$mk"
+            fi
+        done
         # istore 仅在 small8 源提供：只安装所需包，避免整源引入与 ZWRT 官方包冲突
         if ! grep -q "small8" ./feeds.conf.default; then
             [ -z "$(tail -c 1 ./feeds.conf.default)" ] || echo "" >>./feeds.conf.default
