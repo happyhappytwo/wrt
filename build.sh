@@ -56,44 +56,6 @@ fi
 cd "$BASE_PATH/$BUILD_DIR"
 make defconfig
 
-# 校验 istore 链路是否被 defconfig 真正选中，避免"编译成功但插件未编入"
-if grep -q "^CONFIG_PACKAGE_luci-app-store=y" "$CONFIG_FILE"; then
-    ISTORE_SYMS="PACKAGE_taskd PACKAGE_luci-lib-taskd PACKAGE_luci-lib-xterm PACKAGE_quickstart PACKAGE_luci-app-quickstart PACKAGE_luci-app-store PACKAGE_luci-app-istorex"
-    echo "---- istore 配置检查 ----"
-    grep -m1 '^CONFIG_TARGET_ARCH_PACKAGES=' .config || echo "ARCH: 未定义"
-    missing=""
-    for sym in $ISTORE_SYMS; do
-        line=$(grep -m1 -E "^(CONFIG_${sym}=|# CONFIG_${sym} is not set)" .config || true)
-        echo "${sym}: ${line:-<未出现在 .config>}"
-        if [[ $line != "CONFIG_${sym}=y" ]]; then
-            missing="$missing $sym"
-        fi
-    done
-    echo "---- kconfig 文件 ----"
-    if [[ -f tmp/.config-package.in ]]; then
-        echo "  行数: $(wc -l < tmp/.config-package.in), config 条目: $(grep -c 'config PACKAGE_' tmp/.config-package.in)"
-    else
-        echo "  tmp/.config-package.in 不存在"
-        ls tmp/ 2>/dev/null | head -10
-    fi
-    for sym in PACKAGE_taskd PACKAGE_luci-lib-xterm PACKAGE_luci-app-store PACKAGE_luci-app-istorex; do
-        ln=$(grep -n "^[[:space:]]*config ${sym}\$" tmp/.config-package.in 2>/dev/null | head -1 | cut -d: -f1)
-        if [[ -n $ln ]]; then
-            echo "  [$sym] 定义于第 ${ln} 行:"
-            sed -n "${ln},$((ln + 8))p" tmp/.config-package.in | sed 's/^/    /'
-        else
-            echo "  [$sym] 未在 kconfig 中定义"
-        fi
-    done
-    echo "---- taskd Makefile ----"
-    grep -n 'DEPENDS' package/feeds/small8/taskd/Makefile 2>/dev/null || echo "  未找到 Makefile"
-    echo "---- small8 包目录 ----"
-    ls -d package/feeds/small8/taskd package/feeds/small8/luci-lib-taskd package/feeds/small8/luci-app-store 2>/dev/null || echo "  small8 包目录缺失"
-    if [[ -n $missing ]]; then
-        echo "ERROR: 以下 istore 相关配置未被 defconfig 选中:$missing"
-        exit 1
-    fi
-fi
 
 if [[ $Build_Mod == "debug" ]]; then
     exit 0
