@@ -666,8 +666,8 @@ main() {
     clone_repo
     clean_up
     reset_feeds_conf
-    # ZWRT 已固定官方 feeds，避免通用 small8/qmodem 和软件包补丁污染目标源码
-    if [[ $REPO_URL == *fxfall/ZWRT* ]]; then
+    # ZWRT/ZXWRT 已固定官方 feeds，避免通用 small8/qmodem 和软件包补丁污染目标源码
+    if [[ $REPO_URL == *ZWRT* || $REPO_URL == *ZXWRT* ]]; then
         ./scripts/feeds clean
         ./scripts/feeds update -a
         ./scripts/feeds install -a
@@ -677,6 +677,20 @@ main() {
                 sed -i 's/[[:space:]]*luci-theme-design[[:space:]]*/ /' "$mk"
             fi
         done
+        # istore 相关包以本地包形式注入，避免 small8 feed 直接安装时的 kconfig 依赖问题
+        local small8_dir="$BASE_PATH/.small8-istore"
+        if [[ ! -d $small8_dir ]]; then
+            git clone --depth 1 --filter=blob:none --sparse https://github.com/kenzok8/small-package.git "$small8_dir"
+            git -C "$small8_dir" sparse-checkout set taskd luci-lib-taskd luci-lib-xterm quickstart luci-app-quickstart luci-app-store luci-app-istorex
+        fi
+        mkdir -p package/istore
+        for pkg in taskd luci-lib-taskd luci-lib-xterm quickstart luci-app-quickstart luci-app-store luci-app-istorex; do
+            rm -rf "package/istore/$pkg"
+            cp -a "$small8_dir/$pkg" "package/istore/$pkg"
+        done
+        rm -f package/istore/luci-app-store/Makefile.rej
+        # taskd 只是 procd 脚本，script-utils/coreutils 依赖在 ZWRT 中不可用，收敛到 +procd
+        sed -i 's/^[[:space:]]*DEPENDS:=.*/\tDEPENDS:=+procd/' package/istore/taskd/Makefile
         return
     fi
     update_feeds
