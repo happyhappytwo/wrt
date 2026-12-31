@@ -83,6 +83,15 @@ update_feeds() {
         touch "$BUILD_DIR/include/bpf.mk"
     fi
 
+    # rtl9617c-packages 的 main 已把 rtl9617c-wfo 升到 r27（WFO ABI v5，tx_info 新增 port、
+    # host_ops 新增 account_ni_tx_ack），而本仓库 pin 的源码树还是 rtl9617c 命名的旧版本
+    # （files-6.18 里的 linux/rtl9617c-wfo.h 仍是 ABI v1，没有这些字段）。kmod 以
+    # <linux/rtl9617c-wfo.h> 引用，会优先命中内核树里那份旧头文件，导致编译失败。
+    # 这里把该 feed 固定到 r26（b136438）保证可编译，等源码仓库完成 taurus 迁移再放开。
+    if grep -q "crysister/rtl9617c-packages" "$BUILD_DIR/$FEEDS_CONF"; then
+        sed -i 's#\(crysister/rtl9617c-packages\.git\);main#\1^b136438dd78605779d085fcec04ab7b18d468c20#' "$BUILD_DIR/$FEEDS_CONF"
+    fi
+
     # 更新 feeds
     ./scripts/feeds clean
     ./scripts/feeds update -a || true
